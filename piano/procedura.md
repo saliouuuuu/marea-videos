@@ -22,3 +22,7 @@
 ## Video con un'apertura senza voce
 
 Nella definizione metti `prologo: <fotogrammi>`: la prima scena non ha una riga nel copione e la voce parte dopo. Esempio: `src/video/05-a-occhio`. Alterna questo formato a quello con la voce narrante, così i video non si somigliano.
+
+## Giochi e conti alla rovescia
+
+`npm run ritmo -- <id> <file> --pausa parola.=5.9` mette un silenzio lungo dopo quella parola (scritta come nel copione). Esempio: `src/video/06-trova`. In questi video l'avviso sul ritmo sotto 2 parole al secondo è normale.

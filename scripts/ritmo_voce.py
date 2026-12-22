@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Dà alla voce il ritmo giusto: parole naturali, niente vuoti a metà frase, un respiro dopo ogni battuta.
 
-Uso:  npm run ritmo -- 02-camino voce-originale.mp3 [--velocita 1.0] [--frase 0.45] [--scena 0.85]
+Uso:  npm run ritmo -- 02-camino voce-originale.mp3 [--velocita 1.0] [--frase 0.45] [--scena 0.85] [--pausa secondi.=5.9]
 
 Legge src/video/<id>/copione.txt per sapere dove finiscono frasi e scene.
 Scrive public/voci/<id>.mp3. Va lanciato prima di `npm run voce`.
@@ -28,7 +28,7 @@ def tratti_di_voce(y):
     return tratti
 
 
-def respira(y, righe, audio, frase, scena):
+def respira(y, righe, audio, frase, scena, pause):
     parole = correggi(trascrivi(audio, "small")[0], " ".join(righe))
     fini, n = set(), 0
     for r in righe:
@@ -48,7 +48,9 @@ def respira(y, righe, audio, frase, scena):
         mezzo, vuoto = (b + tratti[k + 1][0]) / 2, tratti[k + 1][0] - b
         i = min(range(len(parole) - 1), key=lambda j: abs((parole[j]["e"] + parole[j + 1]["s"]) / 2 - mezzo))
         t = parole[i]["t"]
-        if i in fini:
+        if t in pause:
+            vuoto = pause[t]
+        elif i in fini:
             vuoto = scena
         elif t[-1] in ".!?":
             vuoto = frase
@@ -65,11 +67,13 @@ if __name__ == "__main__":
     a.add_argument("--velocita", type=float, default=1.0)
     a.add_argument("--frase", type=float, default=0.45)
     a.add_argument("--scena", type=float, default=0.85)
+    a.add_argument("--pausa", action="append", default=[], help="PAROLA=SECONDI: silenzio lungo dopo quella parola del copione")
     o = a.parse_args()
     grezzo = subprocess.run(["ffmpeg", "-v", "error", "-i", str(o.originale), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
     y = np.frombuffer(grezzo, np.float32)
     righe = [r for r in (RADICE / "src/video" / o.id / "copione.txt").read_text("utf8").splitlines() if r.strip()]
-    z = respira(y, righe, o.originale, o.frase * o.velocita, o.scena * o.velocita)
+    z = respira(y, righe, o.originale, o.frase * o.velocita, o.scena * o.velocita,
+                {t: float(v) * o.velocita for t, v in (q.rsplit("=", 1) for q in o.pausa)})
     uscita = RADICE / "public/voci" / f"{o.id}.mp3"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
                     "-af", f"atempo={o.velocita},acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-15:TP=-1.5",

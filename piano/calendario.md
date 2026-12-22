@@ -10,7 +10,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 25/12 | 03-natale | chi lavora in cantiere | affetto, da condividere | pronto |
 | 26/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | pronto |
 | 27/12 | 05-a-occhio | imprese edili | chat senza voce narrante | pronto |
-| 28/12 | 06-cavallo | maneggi | comico assurdo | da fare |
+| 28/12 | 06-trova | idraulici | gioco: trovalo in cinque secondi | pronto |
 | 29/12 | 07-cugino | tutti | luogo comune | da fare |
 | 30/12 | 08-secchio | imprese edili | metafora visiva | da fare |
 | 31/12 | 09-dieci-secondi | tutti | gioco interattivo | da fare |
@@ -19,6 +19,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 03/01 | 12-goccia | tetti e ristrutturazioni | storia in prima persona | da fare |
 | 04/01 | 13-cantina | cantine | paradosso | da fare |
 | 05/01 | 14-non-farlo | tutti | contro sé stessi | da fare |
+| 06/01 | 15-cavallo | maneggi | comico assurdo | da fare |
 
 ---
 
@@ -91,26 +92,18 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Il messaggio più assurdo che vi ha mandato un cliente? (senza nomi)
 **Storia** Domanda aperta: "Il preventivo più assurdo che ti hanno chiesto?"
 
-## 06-cavallo · 28/12
+## 06-trova · 28/12
 
-**Copione**
-```
-Oggi, al maneggio, risponde il cavallo.
-Quanto costa una lezione? Hiii! Siete aperti domenica? Hiii!
-Se orari e prezzi li sai solo tu, chi ti cerca ne sa quanto prima.
-Mettili su un sito, e lascia il cavallo al suo lavoro. Scrivimi: BOZZA!
-```
-**Scene** 1) Un cavallo con le cuffie da centralino alla scrivania. 2) Fumetti di domande, il cavallo mangia l'agenda. 3) Una famiglia fissa il telefono perplessa. 4) Pagina del maneggio con orari e "Prenota", poi finale.
 **Descrizione**
-> Il cavallo si impegna. Ma non è un centralino.
+> Lo hai trovato in cinque secondi? È lì, giuro.
 >
-> Realizzo siti web per maneggi e centri ippici: orari, lezioni, contatti in un posto solo.
+> Il problema di tanti idraulici bravi è questo: ci sono, ma chi ha il bagno allagato non li vede.
 >
-> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Mandalo a chi passa le domeniche in scuderia.
+> Realizzo siti web per idraulici e artigiani. Prima la bozza, gratis. Scrivimi BOZZA in privato. Mandalo a un amico e vedi se lo trova.
 
-**Hashtag** #maneggio #equitazione #centroippico #cavalli
-**Commento da fissare** Come si chiama il vostro centralinista?
-**Storia** Domanda aperta: "Il nome del tuo cavallo?"
+**Hashtag** #idraulico #termoidraulica #artigiani #sitiweb
+**Commento da fissare** Chi l'ha trovato? Scrivi il colore del casco.
+**Storia** Sondaggio: "Trovato in 5 secondi?" Sì / Neanche per sogno
 
 ## 07-cugino · 29/12
 
@@ -279,6 +272,27 @@ Prima guarda la bozza. Poi decidi. Scrivimi: BOZZA!
 **Hashtag** #sitiweb #piccoleimprese #artigiani #impresaedile
 **Commento da fissare** Cosa ti ha frenato finora dal fare un sito?
 **Storia** Domanda aperta: "Hai mai pagato qualcosa senza vederlo prima?"
+
+## 15-cavallo · 06/01
+
+**Copione**
+```
+Oggi, al maneggio, risponde il cavallo.
+Quanto costa una lezione? Hiii! Siete aperti domenica? Hiii!
+Se orari e prezzi li sai solo tu, chi ti cerca ne sa quanto prima.
+Mettili su un sito, e lascia il cavallo al suo lavoro. Scrivimi: BOZZA!
+```
+**Scene** 1) Un cavallo con le cuffie da centralino alla scrivania. 2) Fumetti di domande, il cavallo mangia l'agenda. 3) Una famiglia fissa il telefono perplessa. 4) Pagina del maneggio con orari e "Prenota", poi finale.
+**Descrizione**
+> Il cavallo si impegna. Ma non è un centralino.
+>
+> Realizzo siti web per maneggi e centri ippici: orari, lezioni, contatti in un posto solo.
+>
+> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Mandalo a chi passa le domeniche in scuderia.
+
+**Hashtag** #maneggio #equitazione #centroippico #cavalli
+**Commento da fissare** Come si chiama il vostro centralinista?
+**Storia** Domanda aperta: "Il nome del tuo cavallo?"
 
 ---
 
