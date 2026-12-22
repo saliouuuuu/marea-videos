@@ -77,8 +77,8 @@ if __name__ == "__main__":
         print("ATTENZIONE: la voce non sembra leggere questo copione.", file=sys.stderr)
     ritmo = len(parole) / durata
     print(f"Ritmo: {ritmo:.1f} parole al secondo")
-    if ritmo < 3:
-        print("ATTENZIONE: troppo lento per un Reel. Usa `npm run ritmo` o asciuga il copione.", file=sys.stderr)
+    if not 2 <= ritmo <= 3:
+        print("ATTENZIONE: il ritmo giusto sta tra 2 e 3 parole al secondo, pause comprese.", file=sys.stderr)
     for p in parole:
         p["s"], p["e"] = round(p["s"], 3), round(p["e"], 3)
     scene, n = [], 0

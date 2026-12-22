@@ -23,6 +23,6 @@ export const scenaDemo: DefScena = {
 /** Logo e "Scrivimi BOZZA": chiude ogni video. */
 export const scenaFinale = (p: {cappello?: Cappello; cerotto?: boolean} = {}): DefScena => ({
   C: () => <Finale {...p} />,
-  zitti: invito,
+  zitti: (q) => invito(q) - 7, // il logo comincia a salire dove stavano i sottotitoli
   suoni: (q) => [{da: invito(q) + 14, nome: 'ding', volume: 0.2}],
 });

@@ -9,10 +9,10 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 24/12 | 02-camino | imprese edili | assurdo, Natale | pronto |
 | 25/12 | 03-natale | chi lavora in cantiere | affetto, da condividere | pronto |
 | 26/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | pronto |
-| 27/12 | 05-secchio | imprese edili | metafora visiva | da fare |
+| 27/12 | 05-a-occhio | imprese edili | chat senza voce narrante | da fare |
 | 28/12 | 06-cavallo | maneggi | comico assurdo | da fare |
 | 29/12 | 07-cugino | tutti | luogo comune | da fare |
-| 30/12 | 08-a-occhio | imprese edili | "è successo anche a me" | da fare |
+| 30/12 | 08-secchio | imprese edili | metafora visiva | da fare |
 | 31/12 | 09-dieci-secondi | tutti | gioco interattivo | da fare |
 | 01/01 | 10-proposito | artigiani | finale ribaltato | da fare |
 | 02/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
@@ -78,26 +78,28 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Chi è arrivato alla fine scriva "asciutta".
 **Storia** Barra con l'emoji: "Quanto sei paziente?"
 
-## 05-secchio · 27/12
+## 05-a-occhio · 27/12
+
+**Formato diverso dagli altri:** niente voce narrante né omino per le prime scene. Una chat a tutto schermo con i suoi suoni (tasti, notifica, "sta scrivendo..."), che si legge come se fosse il proprio telefono. La comicità sta nelle attese. La voce entra solo sull'invito finale. Serve un `voce.json` con i tempi scritti a mano.
 
 **Copione**
 ```
-Il tetto perde? No. Sono i tuoi clienti.
-Ti cercano, non ti trovano, e se ne vanno. Uno alla volta.
-E tu metti il secchio: un volantino, un amico, il passaparola.
-Il secchio non ripara il buco. Un sito sì. Scrivimi: BOZZA!
+Quanto costa un bagno? Così, a occhio.
+Due foto mosse. Nessuna misura. E la risposta la vuole entro stasera.
+Prova così: un sito con i tuoi lavori, e un modulo che chiede metri, foto e zona.
+Rispondi una volta sola, e bene. Scrivimi: BOZZA!
 ```
-**Scene** 1) Dal soffitto gocciolano omini minuscoli in un secchio. 2) Gli omini scivolano verso la porta accanto. 3) Lo stickman corre con secchi sempre più grandi. 4) Tappa il buco con una finestra del browser, poi finale.
+**Scene** 1) Chat a tutto schermo, il messaggio compare al fotogramma zero. 2) Arrivano foto sfocate, l'occhio del muratore trema. 3) La chat diventa un modulo ordinato. 4) Finale.
 **Descrizione**
-> Il passaparola funziona. Finché qualcuno passa parola.
+> "Così, a occhio." Tre parole che ogni impresa edile conosce.
 >
-> Un sito web lavora anche quando nessuno parla di te: i tuoi lavori, i servizi, il numero da chiamare.
+> Un sito web fatto bene fa le domande al posto tuo: metri, foto, zona. Tu fai il preventivo.
 >
-> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Salvalo per quando rallenta il lavoro.
+> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Mandalo a chi riceve questi messaggi.
 
-**Hashtag** #impresaedile #ristrutturazioni #artigiani #sitiweb
-**Commento da fissare** Da dove arriva l'ultimo cliente che hai preso?
-**Storia** Domanda aperta: "Come ti trovano i clienti oggi?"
+**Hashtag** #ristrutturazionebagno #impresaedile #preventivo #muratore
+**Commento da fissare** Il messaggio più assurdo che vi ha mandato un cliente? (senza nomi)
+**Storia** Domanda aperta: "Il preventivo più assurdo che ti hanno chiesto?"
 
 ## 06-cavallo · 28/12
 
@@ -141,26 +143,26 @@ Con Marea prima vedi la bozza, poi decidi. Scrivimi: BOZZA!
 **Commento da fissare** Taggate il cugino. Con affetto.
 **Storia** Sondaggio: "Hai un cugino che fa i siti?" → Sì / Sono io il cugino
 
-## 08-a-occhio · 30/12
+## 08-secchio · 30/12
 
 **Copione**
 ```
-Quanto costa un bagno? Così, a occhio.
-Due foto mosse. Nessuna misura. E la risposta la vuole entro stasera.
-Prova così: un sito con i tuoi lavori, e un modulo che chiede metri, foto e zona.
-Rispondi una volta sola, e bene. Scrivimi: BOZZA!
+Il tetto perde? No. Sono i tuoi clienti.
+Ti cercano, non ti trovano, e se ne vanno. Uno alla volta.
+E tu metti il secchio: un volantino, un amico, il passaparola.
+Il secchio non ripara il buco. Un sito sì. Scrivimi: BOZZA!
 ```
-**Scene** 1) Chat a tutto schermo, il messaggio compare al fotogramma zero. 2) Arrivano foto sfocate, l'occhio del muratore trema. 3) La chat diventa un modulo ordinato. 4) Finale.
+**Scene** 1) Dal soffitto gocciolano omini minuscoli in un secchio. 2) Gli omini scivolano verso la porta accanto. 3) Lo stickman corre con secchi sempre più grandi. 4) Tappa il buco con una finestra del browser, poi finale.
 **Descrizione**
-> "Così, a occhio." Tre parole che ogni impresa edile conosce.
+> Il passaparola funziona. Finché qualcuno passa parola.
 >
-> Un sito web fatto bene fa le domande al posto tuo: metri, foto, zona. Tu fai il preventivo.
+> Un sito web lavora anche quando nessuno parla di te: i tuoi lavori, i servizi, il numero da chiamare.
 >
-> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Mandalo a chi riceve questi messaggi.
+> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Salvalo per quando rallenta il lavoro.
 
-**Hashtag** #ristrutturazionebagno #impresaedile #preventivo #muratore
-**Commento da fissare** Il messaggio più assurdo che vi ha mandato un cliente? (senza nomi)
-**Storia** Domanda aperta: "Il preventivo più assurdo che ti hanno chiesto?"
+**Hashtag** #impresaedile #ristrutturazioni #artigiani #sitiweb
+**Commento da fissare** Da dove arriva l'ultimo cliente che hai preso?
+**Storia** Domanda aperta: "Come ti trovano i clienti oggi?"
 
 ## 09-dieci-secondi · 31/12
 

@@ -47,7 +47,7 @@ const dividi = ({parole: PAROLE, scene: SCENE}: Tempi, intera: boolean) => {
     return {
       righe,
       da: parole[0].da,
-      a: Math.min(gruppi[i + 1]?.[0].da ?? Infinity, parole[parole.length - 1].a + 12),
+      a: Math.min(gruppi[i + 1]?.[0].da ?? Infinity, parole[parole.length - 1].a + 20),
       corpo: Math.min([170, 104, 92][righe.length - 1], 1330 / Math.max(...righe.map(lungo))),
     };
   });
