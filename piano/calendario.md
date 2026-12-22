@@ -8,7 +8,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 23/12 | 01-martello | imprese edili | dolore, sorpresa | pronto |
 | 24/12 | 02-camino | imprese edili | assurdo, Natale | pronto |
 | 25/12 | 03-natale | chi lavora in cantiere | affetto, da condividere | pronto |
-| 26/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | da fare |
+| 26/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | pronto |
 | 27/12 | 05-secchio | imprese edili | metafora visiva | da fare |
 | 28/12 | 06-cavallo | maneggi | comico assurdo | da fare |
 | 29/12 | 07-cugino | tutti | luogo comune | da fare |
@@ -67,14 +67,6 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 
 ## 04-vernice · 26/12
 
-**Copione**
-```
-Scommetto che non resisti fino alla fine.
-Questa vernice si sta asciugando. Tutto qui.
-Ah, e ogni tanto squilla un telefono. Non il tuo. Quello di chi ha un sito.
-Sei ancora qui? Hai pazienza. I tuoi clienti no. Scrivimi: BOZZA!
-```
-**Scene** 1) Lo stickman seduto fissa una parete arancione bagnata, barra "vernice asciutta" che avanza. 2) Una mosca si posa e resta incollata. 3) Dietro di lui passa un collega col telefono che squilla, sempre più carico di lavoro. 4) Finale.
 **Descrizione**
 > Il video più noioso di Instagram. Sei arrivato alla fine?
 >
