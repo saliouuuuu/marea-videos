@@ -1,20 +1,21 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {Scritta, Simbolo} from '../componenti/Logo';
-import {Ombra, Stickman, inPiedi, posa, salta} from '../componenti/Stickman';
-import {quando} from '../tempi';
+import {Cappello, Ombra, Stickman, inPiedi, posa, salta} from '../componenti/Stickman';
+import {Quando, useScena} from '../tempi';
 import {C, FONT, H, W, esce, molla, va} from '../tema';
 
 const TERRA = 1838;
 const K = 1.2;
 
 /** Da qui i sottotitoli lasciano il posto alla scritta grande. */
-export const invito = () => quando(3, /scriv/i, 0.6);
+export const invito = (quando: Quando) => quando(/scriv/i, 0.6);
 
-export const Finale: React.FC = () => {
+export const Finale: React.FC<{cappello?: Cappello; cerotto?: boolean}> = ({cappello, cerotto}) => {
   const f = useCurrentFrame();
-  const scrivimi = invito();
-  const bozza = Math.max(quando(3, /bozza/i, 0.75, true), scrivimi + 6);
+  const {quando} = useScena();
+  const scrivimi = invito(quando);
+  const bozza = Math.max(quando(/bozza/i, 0.75, true), scrivimi + 6);
   const sale = va(f, scrivimi - 6, scrivimi + 8, 0, 1);
   const lettere = Math.round(va(f, bozza - 1, bozza + 9, 0, 5, (n) => n));
   const battito = f > bozza + 16 ? 1 + Math.max(0, Math.sin(((f - bozza - 16) / 24) * Math.PI * 2)) * 0.025 : 1;
@@ -36,7 +37,7 @@ export const Finale: React.FC = () => {
         <path d={`M0 ${H}V1700${Array.from({length: 28}, (_, i) => `L${i * 40} ${1700 + Math.sin(i / 3 - f / 13) * 22}`).join('')}V${H}Z`} fill={C.salvia} />
         <Ombra x={540} y={TERRA + 14} r={135 - salto} />
         <g transform={`translate(0 ${-salto})`}>
-          <Stickman p={p} k={K} faccia={f > scrivimi ? 'felice' : 'sereno'} sguardo={f > scrivimi ? [0, 0] : [0, -1]} gomiti={[-1, f > scrivimi ? 1 : -1]} cerotto pollice={0.6} pollicesu={f > scrivimi} />
+          <Stickman p={p} k={K} faccia={f > scrivimi ? 'felice' : 'sereno'} sguardo={f > scrivimi ? [0, 0] : [0, -1]} gomiti={[-1, f > scrivimi ? 1 : -1]} cappello={cappello} cerotto={cerotto} pollice={cerotto ? 0.6 : 0} pollicesu={f > scrivimi} />
         </g>
       </svg>
       <div style={{position: 'absolute', left: 0, width: W, top: 540 - sale * 250, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 34, transform: `scale(${1 - sale * 0.14})`, transformOrigin: '50% 0'}}>
