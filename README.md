@@ -4,10 +4,9 @@ Video per Reels e TikTok fatti con [Remotion](https://remotion.dev): 1080×1920,
 
 **Video pronto:** `out/marea-martello.mp4` · **Fotogrammi:** `out/fotogrammi/`
 
-> La voce attuale (`public/voce-guida-provvisoria.mp3`) è sintetica e serve solo da guida.
-> Prima di pubblicare va sostituita con `voce1.mp3`.
+> La voce (`public/voce1.mp3`) è sintetica: ElevenLabs, generata con Higgsfield.
 
-## Mettere la voce vera
+## Cambiare la voce
 
 1. Copia il file in `public/voce1.mp3`.
 2. Una volta sola: `npm install` e `pip install faster-whisper numpy` (serve anche `ffmpeg`).
@@ -51,4 +50,4 @@ Testi tra x 140–940 e y 270–1248 (`SICURA` in `src/tema.ts`): 14% in alto e 
 - Logo: tracciato vettoriale dei file originali, in `src/data/logo.json`.
 - Font Archivo: licenza OFL, in `public/fonts/`.
 - Effetti sonori: sintetizzati da `scripts/genera_effetti.py`.
-- Voce guida: modello Kokoro-82M (Apache 2.0).
+- Voce: ElevenLabs tramite Higgsfield.
