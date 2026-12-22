@@ -1,6 +1,6 @@
 # Calendario Instagram
 
-Un Reel al giorno. Stato: `da fare` → `pronto` (MP4 e copertina in `out/`) → `pubblicato`.
+Un Reel al giorno, pubblicato alle 14:00. Il video si prepara nella mezz'ora prima, alle 14:00 arriva il promemoria. Stato: `da fare` → `pronto` (MP4 e copertina in `out/`) → `pubblicato`.
 Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge già sul fotogramma zero.
 
 | Data | Video | Per chi | Leva | Stato |

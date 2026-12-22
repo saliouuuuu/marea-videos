@@ -1,6 +1,6 @@
 # Procedura del video quotidiano
 
-1. `./scripts/prepara.sh`. Prendi dal calendario il primo video `da fare` (i video pronti precedono la pubblicazione di due giorni).
+1. `./scripts/prepara.sh`. Prendi dal calendario il video **di oggi** (ora di Roma). Se è già `pronto`, salta alla consegna. Deve essere consegnato prima delle 14:00, l'ora di pubblicazione.
 2. Crea `src/video/<id>/copione.txt`: una riga per scena. Puoi migliorare il copione, non inventare dati, recensioni o clienti.
 3. **Voce** in `public/voci/<id>.mp3`.
    - ElevenLabs tramite Higgsfield: `text2speech_v2`, variante `elevenlabs`, voce preset `6b528d43-c056-4a2f-9d82-1591a7ba13b0` (la stessa dei primi video), testo del copione con "bozza" minuscolo. Prima il preventivo: massimo 1 credito a video.
