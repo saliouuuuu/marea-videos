@@ -75,6 +75,10 @@ if __name__ == "__main__":
     print(f"Parole riconosciute come da copione: {quota:.0%}")
     if quota < 0.8:
         print("ATTENZIONE: la voce non sembra leggere questo copione.", file=sys.stderr)
+    ritmo = len(parole) / durata
+    print(f"Ritmo: {ritmo:.1f} parole al secondo")
+    if ritmo < 3:
+        print("ATTENZIONE: troppo lento per un Reel. Usa `npm run ritmo` o asciuga il copione.", file=sys.stderr)
     for p in parole:
         p["s"], p["e"] = round(p["s"], 3), round(p["e"], 3)
     scene, n = [], 0

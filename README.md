@@ -12,6 +12,7 @@ Video verticali 1080×1920 a 30 fps per Instagram, in Remotion. Ogni video ha vo
 |---|---|
 | `./scripts/prepara.sh` | installa ciò che serve (serve anche `ffmpeg`) |
 | `npm run studio` | anteprima nel browser |
+| `npm run ritmo -- 02-camino originale.mp3` | taglia i silenzi e dà alla voce un ritmo da UGC |
 | `npm run voce -- 02-camino` | ricava dalla voce i tempi delle parole e delle scene |
 | `npm run voce-gratis -- 02-camino` | crea la voce senza costi, sul computer |
 | `npm run fotogrammi -- 02-camino --margini` | foglio di prova con l'area sicura |

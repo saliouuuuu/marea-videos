@@ -208,9 +208,9 @@ const Coppa: React.FC<{x: number; y: number; k: number; gira: number}> = ({x, y,
 const LaPrima: React.FC = () => {
   const f = useCurrentFrame();
   const {quando, durata} = useScena();
-  const prima = Math.max(quando(/^prima$/i, 0.5), 12);
-  const libera = Math.min(Math.max(quando(/trova/i, 0.8), prima + 12), durata - 12);
-  // Il concorrente sale sulla scala appena si dice "la prima".
+  // Il concorrente è già sulla scala mentre si dice "non la più brava", e arriva su "la prima".
+  const libera = Math.min(Math.max(quando(/^prima/i, 0.65), 24), durata - 14);
+  const prima = Math.round(libera * 0.3);
   const sale = va(f, prima - 5, libera - 3, 0, 1);
   const fuori = va(f, libera, libera + 9, 0, 1, molla);
   const scala = va(f, prima - 11, prima - 2, 900, 0, esce);
@@ -278,7 +278,7 @@ export const camino: DefVideo = {
         {da: q(/chiama/i, 0.7) + 8, nome: 'squillo', volume: 0.1},
       ],
     },
-    {C: LaPrima, suoni: (q, durata) => [{da: Math.min(q(/trova/i, 0.8), durata - 12), nome: 'pop', volume: 0.4}, {da: q(/trova/i, 0.8) + 5, nome: 'giu', volume: 0.2}]},
+    {C: LaPrima, suoni: (q, durata) => [{da: Math.min(q(/^prima/i, 0.65), durata - 14), nome: 'pop', volume: 0.4}, {da: Math.min(q(/^prima/i, 0.65), durata - 14) + 5, nome: 'giu', volume: 0.2}]},
     scenaFinale({cappello: 'babbo'}),
   ],
 };
