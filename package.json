@@ -1,0 +1,28 @@
+{
+  "name": "marea-videos",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "voce": "python3 scripts/sincronizza_voce.py",
+    "fotogrammi": "node scripts/fotogrammi.mjs",
+    "render": "remotion render Martello out/marea-martello.mp4",
+    "controllo": "tsc --noEmit",
+    "margini": "node scripts/controlla_margini.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.551",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/fonts": "^4.0.551",
+    "@remotion/renderer": "^4.0.551",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "typescript": "^5.9.3"
+  }
+}
