@@ -18,3 +18,7 @@
 7. `npm run margini -- <id>` (deve dire 0) e `npm run render -- <id>` (crea MP4 e copertina, segnala i difetti). Guarda anche la copertina.
 8. Aggiorna lo stato in `calendario.md`. Se restano meno di 4 video `da fare`, scrivine altri 7 nello stesso formato, diversi per pubblico e leva, tenendo conto dei risultati che l'utente ha riferito.
 9. Commit e push, poi consegna: MP4, copertina, descrizione con hashtag, commento da fissare, storia. Messaggio corto, leggibile dal telefono.
+
+## Video con un'apertura senza voce
+
+Nella definizione metti `prologo: <fotogrammi>`: la prima scena non ha una riga nel copione e la voce parte dopo. Esempio: `src/video/05-a-occhio`. Alterna questo formato a quello con la voce narrante, così i video non si somigliano.

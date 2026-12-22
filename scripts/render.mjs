@@ -4,7 +4,7 @@ import {id} from './comune.mjs';
 
 const file = `out/${id}.mp4`;
 execFileSync('npx', ['remotion', 'render', id, file, '--log=error'], {stdio: ['ignore', 'inherit', 'ignore']});
-execFileSync('npx', ['remotion', 'still', `${id}-copertina`, `out/${id}.jpg`, '--image-format=jpeg', '--jpeg-quality=92', '--log=error'], {stdio: ['ignore', 'inherit', 'ignore']});
+execFileSync('npx', ['remotion', 'still', `${id}-copertina`, `out/${id}.jpg`, '--frame=-1', '--image-format=jpeg', '--jpeg-quality=92', '--log=error'], {stdio: ['ignore', 'inherit', 'ignore']});
 const v = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_streams', '-show_format', '-of', 'json', file]));
 const s = v.streams.find((q) => q.codec_type === 'video');
 const audio = spawnSync('ffmpeg', ['-hide_banner', '-i', file, '-af', 'ebur128=peak=true', '-f', 'null', '-']).stderr.toString();

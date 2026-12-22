@@ -20,6 +20,8 @@ export type DefVideo = {
   scene: DefScena[];
   attesa?: number;
   coda?: number;
+  /** Fotogrammi di una prima scena senza voce, che non ha una riga nel copione. */
+  prologo?: number;
   /** Copertina Instagram: titolo (se manca, resta il testo della scena) e fotogramma di sfondo. */
   titolo?: string;
   fotoCopertina?: number;
@@ -33,7 +35,7 @@ const ANTICIPO = 10;
 export type VideoProps = {def: DefVideo; margini: boolean; misura?: boolean; copertina?: boolean};
 
 export const Video: React.FC<VideoProps> = ({def, margini, misura, copertina}) => {
-  const tempi = useMemo(() => creaTempi(def.voce, def.attesa, def.coda), [def]);
+  const tempi = useMemo(() => creaTempi(def.voce, def.attesa, def.coda, def.prologo), [def]);
   if (tempi.scene.length !== def.scene.length) throw new Error(`${def.id}: ${tempi.scene.length} righe nel copione, ${def.scene.length} scene`);
   const contesti = useMemo(() => tempi.scene.map(({da, a}, i) => ({quando: tempi.quandoIn(i), durata: a - da})), [tempi]);
   const suoni = def.scene.flatMap((s, i) => [

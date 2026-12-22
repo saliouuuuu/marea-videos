@@ -9,7 +9,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 24/12 | 02-camino | imprese edili | assurdo, Natale | pronto |
 | 25/12 | 03-natale | chi lavora in cantiere | affetto, da condividere | pronto |
 | 26/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | pronto |
-| 27/12 | 05-a-occhio | imprese edili | chat senza voce narrante | da fare |
+| 27/12 | 05-a-occhio | imprese edili | chat senza voce narrante | pronto |
 | 28/12 | 06-cavallo | maneggi | comico assurdo | da fare |
 | 29/12 | 07-cugino | tutti | luogo comune | da fare |
 | 30/12 | 08-secchio | imprese edili | metafora visiva | da fare |
@@ -80,16 +80,6 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 
 ## 05-a-occhio · 27/12
 
-**Formato diverso dagli altri:** niente voce narrante né omino per le prime scene. Una chat a tutto schermo con i suoi suoni (tasti, notifica, "sta scrivendo..."), che si legge come se fosse il proprio telefono. La comicità sta nelle attese. La voce entra solo sull'invito finale. Serve un `voce.json` con i tempi scritti a mano.
-
-**Copione**
-```
-Quanto costa un bagno? Così, a occhio.
-Due foto mosse. Nessuna misura. E la risposta la vuole entro stasera.
-Prova così: un sito con i tuoi lavori, e un modulo che chiede metri, foto e zona.
-Rispondi una volta sola, e bene. Scrivimi: BOZZA!
-```
-**Scene** 1) Chat a tutto schermo, il messaggio compare al fotogramma zero. 2) Arrivano foto sfocate, l'occhio del muratore trema. 3) La chat diventa un modulo ordinato. 4) Finale.
 **Descrizione**
 > "Così, a occhio." Tre parole che ogni impresa edile conosce.
 >

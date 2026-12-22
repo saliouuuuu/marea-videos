@@ -10,12 +10,14 @@ export type Parola = {t: string; da: number; a: number};
  */
 export type Quando = (parola: RegExp, quota: number, ultima?: boolean) => number;
 
-/** `attesa`: fotogrammi prima della voce. `coda`: fotogrammi dopo. */
-export const creaTempi = (voce: DatiVoce, attesa = 6, coda = 45) => {
+/** `attesa`: fotogrammi prima della voce. `coda`: fotogrammi dopo. `prologo`: durata di una prima scena senza voce. */
+export const creaTempi = (voce: DatiVoce, pausa = 6, coda = 45, prologo = 0) => {
+  const attesa = pausa + prologo;
   const parole: Parola[] = voce.parole.map((p) => ({t: p.t, da: Math.round(p.s * FPS) + attesa, a: Math.round(p.e * FPS) + attesa}));
   const durata = Math.ceil(voce.durata * FPS) + attesa + coda;
   // Stacchi: poco prima della prima parola di ogni scena.
-  const inizi = voce.scene.map((s, i) => (i === 0 ? 0 : Math.round(s * FPS) + attesa - 6));
+  const parlate = voce.scene.map((s, i) => (i === 0 ? prologo : Math.round(s * FPS) + attesa - 6));
+  const inizi = prologo ? [0, ...parlate] : parlate;
   const scene = inizi.map((da, i) => ({da, a: inizi[i + 1] ?? durata}));
   const quandoIn = (n: number): Quando => (parola, quota, ultima = false) => {
     const {da, a} = scene[n];
