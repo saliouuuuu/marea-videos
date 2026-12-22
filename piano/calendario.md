@@ -99,6 +99,8 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 >
 > Il problema di tanti idraulici bravi è questo: ci sono, ma chi ha il bagno allagato non li vede.
 >
+> Chi ha un'urgenza prende il telefono e cerca. Se non ti trova, chiama un altro. Anche se tu sei più bravo.
+>
 > Realizzo siti web per idraulici e artigiani. Prima la bozza, gratis. Scrivimi BOZZA in privato. Mandalo a un amico e vedi se lo trova.
 
 **Hashtag** #idraulico #termoidraulica #artigiani #sitiweb

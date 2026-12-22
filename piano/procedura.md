@@ -26,3 +26,5 @@ Nella definizione metti `prologo: <fotogrammi>`: la prima scena non ha una riga 
 ## Giochi e conti alla rovescia
 
 `npm run ritmo -- <id> <file> --pausa parola.=5.9` mette un silenzio lungo dopo quella parola (scritta come nel copione). Esempio: `src/video/06-trova`. In questi video l'avviso sul ritmo sotto 2 parole al secondo è normale.
+
+Quando l'idea è forte può durare di più (fino a 40 secondi): prima il gioco, poi la spiegazione, con una scena nuova ogni 5-8 secondi.
