@@ -7,7 +7,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 |---|---|---|---|---|
 | 23/12 | 01-martello | imprese edili | dolore, sorpresa | pronto |
 | 24/12 | 02-camino | imprese edili | assurdo, Natale | pronto |
-| 25/12 | 03-natale | chi lavora in cantiere | affetto, da condividere | da fare |
+| 25/12 | 03-natale | chi lavora in cantiere | affetto, da condividere | pronto |
 | 26/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | da fare |
 | 27/12 | 05-secchio | imprese edili | metafora visiva | da fare |
 | 28/12 | 06-cavallo | maneggi | comico assurdo | da fare |
@@ -54,13 +54,6 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 
 ## 03-natale · 25/12
 
-**Copione**
-```
-Oggi non ti vendo niente.
-Posa il telefono. La betoniera può aspettare.
-Buon Natale a chi costruisce le case degli altri.
-```
-**Scene** 1) Lo stickman muratore spegne un cartello "OFFERTA". 2) Addobba la betoniera come un albero: lucine, palline, casco in punta. 3) La betoniera gira illuminata, neve, tutti a tavola dietro una finestra. Poi solo il logo: niente "Scrivimi BOZZA".
 **Descrizione**
 > Niente offerte, oggi.
 >
