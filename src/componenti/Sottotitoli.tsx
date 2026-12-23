@@ -54,29 +54,30 @@ const dividi = ({parole: PAROLE, scene: SCENE}: Tempi, intera: boolean) => {
 };
 
 /** Titolo della copertina: due righe equilibrate, ultima parola in evidenza. */
-const Titolo: React.FC<{testo: string}> = ({testo}) => {
+const Titolo: React.FC<{testo: string; colore: string}> = ({testo, colore}) => {
   const parole = testo.split(' ');
   const tagli = parole.map((_, n) => [parole.slice(0, n), parole.slice(n)]).filter((r) => r[1].length);
   const lunga = (r: string[][]) => Math.max(...r.map((q) => q.join(' ').length));
   const righe = tagli.reduce((a, b) => (lunga(b) < lunga(a) ? b : a)).filter((r) => r.length);
   return (
-    <div style={{position: 'absolute', left: SICURA.x, width: SICURA.w, top: SICURA.y + 8, height: 240, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', fontFamily: FONT, fontWeight: 850, fontStretch: '88%', fontSize: Math.min(128, 1400 / lunga(righe)), lineHeight: 1.06, letterSpacing: '-0.02em', color: C.nero, whiteSpace: 'pre'}}>
+    <div style={{position: 'absolute', left: SICURA.x, width: SICURA.w, top: SICURA.y + 8, height: 240, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', fontFamily: FONT, fontWeight: 850, fontStretch: '88%', fontSize: Math.min(128, 1400 / lunga(righe)), lineHeight: 1.06, letterSpacing: '-0.02em', color: colore, whiteSpace: 'pre'}}>
       {righe.map((r, i) => {
         const ultima = i === righe.length - 1;
-        return <div key={i}>{(ultima ? r.slice(0, -1) : r).join(' ')}{ultima && <span style={{background: C.arancio, borderRadius: 18, padding: '0 14px', marginLeft: 16}}>{r[r.length - 1]}</span>}</div>;
+        return <div key={i}>{(ultima ? r.slice(0, -1) : r).join(' ')}{ultima && <span style={{background: C.arancio, color: C.nero, borderRadius: 18, padding: '0 14px', marginLeft: 16}}>{r[r.length - 1]}</span>}</div>;
       })}
     </div>
   );
 };
 
 /** `finoA`: da quel fotogramma tacciono, perché la scritta finale dice le stesse parole. */
-export const Sottotitoli: React.FC<{tempi: Tempi; finoA: number; copertina: boolean; titolo?: string}> = ({tempi, finoA, copertina, titolo}) => {
+export const Sottotitoli: React.FC<{tempi: Tempi; finoA: number; copertina: boolean; titolo?: string; buio?: number[]}> = ({tempi, finoA, copertina, titolo, buio = []}) => {
   const f = useCurrentFrame();
   const schermate = useMemo(() => dividi(tempi, copertina), [tempi, copertina]);
   // Con `copertina` la prima frase è già tutta leggibile sul fotogramma zero.
   const prima = copertina && f < schermate[0].da;
   const s = prima ? schermate[0] : schermate.find((q) => f >= q.da && f < q.a);
-  if (titolo) return <Titolo testo={titolo} />;
+  const colore = buio.includes(tempi.scene.findIndex((q) => f < q.a)) ? C.crema : C.nero;
+  if (titolo) return <Titolo testo={titolo} colore={colore} />;
   if (!s || f >= finoA) return null;
   const piena = copertina && s === schermate[0];
   const entrata = piena ? 1 : va(f, s.da - 1, s.da + 5, 0.86, 1, molla);
@@ -86,7 +87,7 @@ export const Sottotitoli: React.FC<{tempi: Tempi; finoA: number; copertina: bool
         position: 'absolute', left: SICURA.x, width: SICURA.w, top: SICURA.y + 8, minHeight: 216,
         display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center',
         fontFamily: FONT, fontWeight: 850, fontStretch: '88%', fontSize: s.corpo, lineHeight: 1.08, letterSpacing: '-0.02em',
-        color: C.nero, transform: `scale(${entrata})`,
+        color: colore, transform: `scale(${entrata})`,
       }}
     >
       {s.righe.map((riga, r) => (
@@ -99,7 +100,7 @@ export const Sottotitoli: React.FC<{tempi: Tempi; finoA: number; copertina: bool
                 key={i}
                 style={{
                   padding: '0 11px', borderRadius: 18, whiteSpace: 'nowrap',
-                  background: viva ? C.arancio : 'transparent', opacity: piena || f >= p.da ? 1 : 0.42,
+                  background: viva ? C.arancio : 'transparent', color: viva ? C.nero : colore, opacity: piena || f >= p.da ? 1 : 0.42,
                 }}
               >
                 {p.t.replace(/'/g, '’')}

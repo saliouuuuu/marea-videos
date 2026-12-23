@@ -27,6 +27,10 @@ export type DefVideo = {
   fotoCopertina?: number;
   /** false se la prima scena ha già il suo gancio scritto sul fotogramma zero. */
   copertina?: boolean;
+  /** Scene al buio (indici da 0): lì i sottotitoli sono chiari. */
+  buio?: number[];
+  /** Stacchi secchi tra le scene, senza l'onda. */
+  netto?: boolean;
 };
 
 /** La marea parte prima dello stacco, così a stacco avvenuto la scena è già leggibile. */
@@ -39,7 +43,7 @@ export const Video: React.FC<VideoProps> = ({def, margini, misura, copertina}) =
   if (tempi.scene.length !== def.scene.length) throw new Error(`${def.id}: ${tempi.scene.length} righe nel copione, ${def.scene.length} scene`);
   const contesti = useMemo(() => tempi.scene.map(({da, a}, i) => ({quando: tempi.quandoIn(i), durata: a - da})), [tempi]);
   const suoni = def.scene.flatMap((s, i) => [
-    ...(i ? [{da: tempi.scene[i].da - ANTICIPO, nome: 'onda', volume: 0.3}] : []),
+    ...(i && !def.netto ? [{da: tempi.scene[i].da - ANTICIPO, nome: 'onda', volume: 0.3}] : []),
     ...(s.suoni?.(contesti[i].quando, contesti[i].durata) ?? []).map((q) => ({...q, da: q.da + tempi.scene[i].da})),
   ]);
   const finoA = Math.min(...def.scene.map((s, i) => (s.zitti ? tempi.scene[i].da + s.zitti(contesti[i].quando) : Infinity)));
@@ -47,12 +51,12 @@ export const Video: React.FC<VideoProps> = ({def, margini, misura, copertina}) =
     <AbsoluteFill data-tela>
       {def.scene.map(({C: Scena}, i) => {
         const {da, a} = tempi.scene[i];
-        const prima = i ? ANTICIPO : 0;
+        const prima = i && !def.netto ? ANTICIPO : 0;
         // Due Sequence: quella esterna tiene la marea, quella interna riporta la scena al suo tempo zero.
         return (
           <Sequence key={i} from={da - prima} durationInFrames={a - da + prima + 8} name={`Scena ${i + 1}`}>
             <ContestoScena.Provider value={contesti[i]}>
-              <Marea attiva={i > 0}>
+              <Marea attiva={prima > 0}>
                 <Sequence from={prima} layout="none" name="contenuto" showInTimeline={false}><Scena /></Sequence>
                 {/* Mentre sale la marea la scena è ferma sul suo primo fotogramma. */}
                 {prima > 0 && (
@@ -63,7 +67,7 @@ export const Video: React.FC<VideoProps> = ({def, margini, misura, copertina}) =
           </Sequence>
         );
       })}
-      <Sottotitoli tempi={tempi} finoA={finoA} copertina={def.copertina ?? true} titolo={copertina ? def.titolo : undefined} />
+      <Sottotitoli tempi={tempi} finoA={finoA} copertina={def.copertina ?? true} titolo={copertina ? def.titolo : undefined} buio={def.buio} />
       {misura && <Misura />}
       {margini && <div style={{position: 'absolute', left: SICURA.x, top: SICURA.y, width: SICURA.w, height: SICURA.h, outline: '6px dashed magenta'}} />}
       <Sequence from={tempi.attesa} name="Voce" layout="none"><Audio src={staticFile(def.voce.audio)} /></Sequence>

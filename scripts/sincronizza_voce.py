@@ -23,7 +23,7 @@ def trascrivi(audio, modello):
         check=True, capture_output=True).stdout
     onda = np.frombuffer(grezzo, np.float32)
     segmenti, _ = WhisperModel(modello, compute_type="int8").transcribe(onda, language="it", word_timestamps=True,
-        initial_prompt="Marea crea siti per imprese. Guarda: un cliente ti cerca, ti trova e ti chiama. Scrivimi BOZZA!")
+        initial_prompt="Marea crea siti per imprese. Guarda: un cliente ti cerca, ti trova e ti chiama. Commenta: BOZZA!")
     parole = []
     for s in segmenti:
         for w in s.words:

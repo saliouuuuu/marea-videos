@@ -10,8 +10,8 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 25/12 | 03-natale | chi lavora in cantiere | affetto, da condividere | pronto |
 | 26/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | pronto |
 | 27/12 | 05-a-occhio | imprese edili | chat senza voce narrante | pronto |
-| 28/12 | 17-non-chiamato | chi ha un'impresa | domanda, racconto calmo | pronto |
-| 29/12 | 07-cugino | tutti | il video stesso è fatto male | pronto |
+| 28/12 | 18-non-esisto | chi ha un'impresa | il sito parla in prima persona | pronto |
+| 29/12 | 17-non-chiamato | chi ha un'impresa | domanda, racconto calmo | pronto |
 | 30/12 | 08-mignolo | imprese edili | dolore spiegato, poi la svolta | pronto |
 | 31/12 | 06-trova | idraulici | gioco: trovalo in cinque secondi | pronto |
 | 01/01 | 10-proposito | artigiani | finale ribaltato | da fare |
@@ -22,6 +22,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 06/01 | 15-cavallo | maneggi | comico assurdo | da fare |
 | 07/01 | 16-secchio | imprese edili | metafora visiva | da fare |
 | 08/01 | 09-dieci-secondi | tutti | gioco interattivo | da fare |
+| 09/01 | 07-cugino | tutti | il video stesso è fatto male | pronto |
 
 ---
 
@@ -109,7 +110,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Chi l'ha trovato? Scrivi il colore del casco.
 **Storia** Sondaggio: "Trovato in 5 secondi?" Sì / Neanche per sogno
 
-## 07-cugino · 29/12
+## 07-cugino · 09/01
 
 **Descrizione**
 > Muratore a testa in giù, logo da mettere, una papera. Però era gratis.
@@ -144,7 +145,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 Hai dieci secondi. Trova la tua impresa su Google.
 Scrivi il tuo lavoro e la tua città. Non il tuo nome: quello lo sai solo tu.
 Tre. Due. Uno.
-Trovata? Buon anno. Non trovata? Buon anno, e scrivimi: BOZZA!
+Trovata? Buon anno. Non trovata? Buon anno, e commenta: BOZZA!
 ```
 **Scene** 1) Conto alla rovescia enorme e barra di ricerca vuota. 2) Si scrive "muratore + la tua città". 3) Tre, due, uno a tutto schermo. 4) Fuochi d'artificio, poi finale.
 **Descrizione**
@@ -152,7 +153,7 @@ Trovata? Buon anno. Non trovata? Buon anno, e scrivimi: BOZZA!
 >
 > Cerca su Google il tuo lavoro e la tua città, senza scrivere il nome dell'impresa. È quello che fa un cliente che non ti conosce.
 >
-> Se non ti trovi, scrivimi BOZZA in privato. Salvalo e rifallo tra un mese.
+> Se non ti trovi, commenta BOZZA. Salvalo e rifallo tra un mese.
 
 **Hashtag** #piccoleimprese #artigiani #google #sitiweb
 **Commento da fissare** Trovata o non trovata? Siate onesti.
@@ -165,7 +166,7 @@ Trovata? Buon anno. Non trovata? Buon anno, e scrivimi: BOZZA!
 Proposito per l'anno nuovo: lavorare di meno.
 Meno telefonate per dire dove sei. Meno messaggi per mandare le stesse foto.
 Meno, avete un sito? No, ma se vuole le spiego.
-Il lavoro vero resta. Il resto lo fa il sito. Scrivimi: BOZZA!
+Il lavoro vero resta. Il resto lo fa il sito. Commenta: BOZZA!
 ```
 **Scene** 1) Lo stickman sull'amaca tra due ponteggi. 2) Il telefono vibra e l'amaca oscilla. 3) Cancella voci da una lista sul muro. 4) Finale.
 **Descrizione**
@@ -173,7 +174,7 @@ Il lavoro vero resta. Il resto lo fa il sito. Scrivimi: BOZZA!
 >
 > Dove sei, cosa fai, le foto dei lavori: un sito web lo dice una volta per tutte.
 >
-> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato.
+> Prima vedi la bozza, gratis. Commenta BOZZA.
 
 **Hashtag** #artigiani #impresaedile #buonanno #sitiweb
 **Commento da fissare** Qual è la domanda a cui rispondi più spesso?
@@ -186,7 +187,7 @@ Il lavoro vero resta. Il resto lo fa il sito. Scrivimi: BOZZA!
 Questo cane sta scegliendo il suo albergo.
 Vuole vedere il prato. Vuole vedere la cuccia. Vuole sapere chi gli dà la pappa.
 Qui non c'è neanche una foto. Avanti il prossimo.
-Fagli vedere dove dorme. Scrivimi: BOZZA!
+Fagli vedere dove dorme. Commenta: BOZZA!
 ```
 **Scene** 1) Un cane con gli occhiali scorre il telefono in poltrona. 2) Prato, cuccia, ciotola compaiono nei suoi fumetti. 3) Pagina vuota, il cane scorre via con la zampa. 4) Finale.
 **Descrizione**
@@ -194,7 +195,7 @@ Fagli vedere dove dorme. Scrivimi: BOZZA!
 >
 > Realizzo siti web per pensioni per animali: gli spazi, le regole, i contatti, tutto prima della telefonata.
 >
-> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Mandalo a chi non parte mai senza il cane.
+> Prima vedi la bozza, gratis. Commenta BOZZA. Mandalo a chi non parte mai senza il cane.
 
 **Hashtag** #pensionepercani #dogsitter #cani #sitiweb
 **Commento da fissare** Il vostro cane quante stelle pretende?
@@ -207,7 +208,7 @@ Fagli vedere dove dorme. Scrivimi: BOZZA!
 Sono le undici di sera, e piove. In camera.
 Mi serve qualcuno che ripari i tetti. Adesso cerco.
 Questo non ha foto. Questo non ha il numero. Questo sì.
-Domani mattina chiamo lui. Potevi essere tu. Scrivimi: BOZZA!
+Domani mattina chiamo lui. Potevi essere tu. Commenta: BOZZA!
 ```
 **Scene** 1) In soggettiva: soffitto, macchia, goccia che cade verso la camera. 2) Mani che cercano al buio, luce dello schermo. 3) Tre schede scartate o scelte. 4) Finale.
 **Descrizione**
@@ -215,7 +216,7 @@ Domani mattina chiamo lui. Potevi essere tu. Scrivimi: BOZZA!
 >
 > In quel momento vuole due cose: vedere un lavoro fatto e un numero da chiamare. Un sito web gliele dà.
 >
-> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato.
+> Prima vedi la bozza, gratis. Commenta BOZZA.
 
 **Hashtag** #tetti #lattoniere #ristrutturazioni #impresaedile
 **Commento da fissare** La chiamata più tardi che avete ricevuto: a che ora?
@@ -228,7 +229,7 @@ Domani mattina chiamo lui. Potevi essere tu. Scrivimi: BOZZA!
 Questo vino è buonissimo. Peccato che non esista.
 Lo fanno qui, dietro la collina. Ma se lo cerchi, non esce niente.
 Così il turista passa davanti al cancello, e compra al supermercato.
-Fagli trovare il cancello. Scrivimi: BOZZA!
+Fagli trovare il cancello. Commenta: BOZZA!
 ```
 **Scene** 1) Una bottiglia che sfuma mentre lo stickman prova a versarla. 2) Colline, cantina nascosta, ricerca vuota. 3) Un'auto passa davanti al cancello e tira dritto. 4) La bottiglia torna intera, poi finale.
 **Descrizione**
@@ -236,7 +237,7 @@ Fagli trovare il cancello. Scrivimi: BOZZA!
 >
 > Realizzo siti web per cantine con vendita diretta: vini, visite, orari, strada per arrivare.
 >
-> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Mandalo a un vignaiolo.
+> Prima vedi la bozza, gratis. Commenta BOZZA. Mandalo a un vignaiolo.
 
 **Hashtag** #cantina #vinopiemontese #vignaioli #langhe
 **Commento da fissare** La cantina che nessuno conosce e meriterebbe: quale?
@@ -249,7 +250,7 @@ Fagli trovare il cancello. Scrivimi: BOZZA!
 Non farti fare un sito.
 Non se ti chiedono i soldi prima di mostrarti qualcosa.
 Non se non capisci cosa stai comprando.
-Prima guarda la bozza. Poi decidi. Scrivimi: BOZZA!
+Prima guarda la bozza. Poi decidi. Commenta: BOZZA!
 ```
 **Scene** 1) Lo stickman col segnale di stop davanti a un sito. 2) Una mano chiede soldi mostrando una scatola chiusa. 3) Contratto lunghissimo che si srotola. 4) La scatola si apre: dentro c'è la bozza, poi finale.
 **Descrizione**
@@ -257,7 +258,7 @@ Prima guarda la bozza. Poi decidi. Scrivimi: BOZZA!
 >
 > Non pagare per qualcosa che non hai visto. Io preparo prima la bozza, gratis. Se ti piace andiamo avanti, altrimenti no.
 >
-> Scrivimi BOZZA in privato. Salvalo prima di firmare un preventivo.
+> Commenta BOZZA. Salvalo prima di firmare un preventivo.
 
 **Hashtag** #sitiweb #piccoleimprese #artigiani #impresaedile
 **Commento da fissare** Cosa ti ha frenato finora dal fare un sito?
@@ -270,7 +271,7 @@ Prima guarda la bozza. Poi decidi. Scrivimi: BOZZA!
 Oggi, al maneggio, risponde il cavallo.
 Quanto costa una lezione? Hiii! Siete aperti domenica? Hiii!
 Se orari e prezzi li sai solo tu, chi ti cerca ne sa quanto prima.
-Mettili su un sito, e lascia il cavallo al suo lavoro. Scrivimi: BOZZA!
+Mettili su un sito, e lascia il cavallo al suo lavoro. Commenta: BOZZA!
 ```
 **Scene** 1) Un cavallo con le cuffie da centralino alla scrivania. 2) Fumetti di domande, il cavallo mangia l'agenda. 3) Una famiglia fissa il telefono perplessa. 4) Pagina del maneggio con orari e "Prenota", poi finale.
 **Descrizione**
@@ -278,7 +279,7 @@ Mettili su un sito, e lascia il cavallo al suo lavoro. Scrivimi: BOZZA!
 >
 > Realizzo siti web per maneggi e centri ippici: orari, lezioni, contatti in un posto solo.
 >
-> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Mandalo a chi passa le domeniche in scuderia.
+> Prima vedi la bozza, gratis. Commenta BOZZA. Mandalo a chi passa le domeniche in scuderia.
 
 **Hashtag** #maneggio #equitazione #centroippico #cavalli
 **Commento da fissare** Come si chiama il vostro centralinista?
@@ -298,7 +299,7 @@ Clienti veri e lavori reali solo con il loro permesso.
 Il tetto perde? No. Sono i tuoi clienti.
 Ti cercano, non ti trovano, e se ne vanno. Uno alla volta.
 E tu metti il secchio: un volantino, un amico, il passaparola.
-Il secchio non ripara il buco. Un sito sì. Scrivimi: BOZZA!
+Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 ```
 **Scene** 1) Dal soffitto gocciolano omini minuscoli in un secchio. 2) Gli omini scivolano verso la porta accanto. 3) Lo stickman corre con secchi sempre più grandi. 4) Tappa il buco con una finestra del browser, poi finale.
 **Descrizione**
@@ -306,13 +307,13 @@ Il secchio non ripara il buco. Un sito sì. Scrivimi: BOZZA!
 >
 > Un sito web lavora anche quando nessuno parla di te: i tuoi lavori, i servizi, il numero da chiamare.
 >
-> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Salvalo per quando rallenta il lavoro.
+> Prima vedi la bozza, gratis. Commenta BOZZA. Salvalo per quando rallenta il lavoro.
 
 **Hashtag** #impresaedile #ristrutturazioni #artigiani #sitiweb
 **Commento da fissare** Da dove arriva l'ultimo cliente che hai preso?
 **Storia** Domanda aperta: "Come ti trovano i clienti oggi?"
 
-## 17-non-chiamato · 28/12
+## 17-non-chiamato · 29/12
 
 **Descrizione**
 > Scrivimi BOZZA in privato: ti preparo la bozza del tuo sito, gratis.
@@ -324,6 +325,20 @@ Il secchio non ripara il buco. Un sito sì. Scrivimi: BOZZA!
 **Hashtag** #impresa #artigiani #piccoleimprese #sitiweb
 **Commento da fissare** Cerca il nome della tua impresa su Google. Cosa trovi? Scrivilo qui.
 **Storia** Sondaggio: "Se cerco la tua impresa, trovo un sito?" Sì / No
+
+## 18-non-esisto · 28/12
+
+**Descrizione**
+> Commenta BOZZA e lo faccio nascere. La prima bozza è gratis.
+>
+> Il tuo sito ti sta aspettando: vorrebbe mostrare i tuoi lavori, dire in che zone arrivi e dare il tuo numero a chi ti cerca, anche quando sei in cantiere.
+>
+> Per ora non esiste. Basta una parola.
+
+**Hashtag** #sitiweb #artigiani #impresa #piccoleimprese
+**Commento da fissare** Commenta BOZZA qui sotto: ti scrivo io e preparo la prima versione, gratis.
+**Storia** Ripubblica il Reel con la scritta "Lui non esiste ancora" e il sondaggio: "Lo facciamo nascere?" Sì / Certo
+**Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Sta nascendo, ti scrivo in privato" e manda subito il messaggio.
 
 ## Risultati
 

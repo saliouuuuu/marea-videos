@@ -34,7 +34,7 @@ Quando l'idea è forte può durare di più (fino a 40 secondi): prima il gioco, 
 Il primo Reel ha perso metà del pubblico nei primi 3 secondi e quasi tutti prima dell'invito finale. Quindi:
 - entro il primo secondo si muove o compare qualcosa, senza aspettare la fine della frase;
 - dopo il gancio, meno di mezzo secondo di pausa;
-- "Scrivimi BOZZA" sta anche nella prima riga della descrizione, non solo in fondo al video;
+- l'invito è uno solo, **"Commenta BOZZA"** (scelta dell'utente del 23/12, per i video nuovi; quelli già pronti restano com'erano): sta nel video, nel commento fissato e nella prima riga della descrizione, non solo in fondo al video;
 - a ogni nuovo dato dell'utente si aggiorna "Risultati" nel calendario e si confronta la quota a 3 secondi.
 
 ## Voci da racconto (scelte dall'utente il 23/12)

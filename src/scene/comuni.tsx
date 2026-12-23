@@ -19,7 +19,7 @@ export const scenaDemo: DefScena = {
     {da: q(/tocc|scriv|contatt/i, 0.82) + 4, nome: 'squillo', volume: 0.12},
   ],
 };
-/** Logo e "Scrivimi BOZZA": chiude ogni video. */
+/** Logo e "Commenta BOZZA": chiude ogni video. */
 export const scenaFinale = (p: PropFinale = {}): DefScena => ({
   C: () => <Finale {...p} />,
   zitti: (q) => invito(q) - 7, // il logo comincia a salire dove stavano i sottotitoli
