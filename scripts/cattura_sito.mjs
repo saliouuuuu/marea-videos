@@ -1,5 +1,6 @@
 // Fotografa una pagina intera come la vede un telefono, per mostrarla dentro un video.
 // Uso: node scripts/cattura_sito.mjs siti/esempio/nuovo.html public/siti/nuovo.jpg [larghezza 430] [densità 2.5]
+// Una pagina può avere più versioni: 'siti/esempio/bianchi.html?foto=dentista&...'.
 // Accetta anche un indirizzo web: solo siti nostri o con il permesso di chi li possiede.
 import {createRequire} from 'node:module';
 import {mkdirSync} from 'node:fs';
@@ -15,7 +16,8 @@ try { playwright = require('playwright'); } catch { playwright = require(`${exec
 mkdirSync(dirname(uscita), {recursive: true});
 const browser = await playwright.chromium.launch();
 const p = await browser.newPage({viewport: {width: +larghezza, height: 900}, deviceScaleFactor: +densita});
-await p.goto(/^https?:/.test(pagina) ? pagina : pathToFileURL(resolve(pagina)).href, {waitUntil: 'networkidle'});
+const [file, varianti] = pagina.split('?');
+await p.goto(/^https?:/.test(pagina) ? pagina : pathToFileURL(resolve(file)).href + (varianti ? `?${varianti}` : ''), {waitUntil: 'networkidle'});
 await p.evaluate(() => document.fonts.ready);
 await p.screenshot({path: uscita, fullPage: true, ...(uscita.endsWith('.jpg') ? {type: 'jpeg', quality: 90} : {})});
 console.log(uscita, await p.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.scrollHeight]));

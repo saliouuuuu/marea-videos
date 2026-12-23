@@ -1,6 +1,6 @@
 # Diagnosi e piano dei Reel
 
-Stato: **proposta del 23/12, da approvare**. Il video `21-a-o-b` è il primo esempio del formato nuovo. Procedura e copioni già scritti non sono stati cambiati.
+Stato: **stile approvato dall'utente il 23/12** su `21-a-o-b`; `22-tre-secondi` è il secondo. Le sostituzioni nel calendario sono ancora una proposta.
 
 ## Cosa sappiamo davvero
 
@@ -39,7 +39,7 @@ Voti di giudizio, non dati.
 |---|---|---|---|
 | A. Problema | 3 | `17`, `19`, `20` | `Persona`, `Citta`, `Sospettati`, `Sito` |
 | B. Prima e dopo | 2 | `21-a-o-b`; "Rifatto in venti secondi" | `Telefono`, `cattura_sito.mjs` |
-| C. Competenza | 1 | "Tre errori in questa pagina", su un sito di esempio | `Telefono` con lente e tocco |
+| C. Competenza | 1 | `22-tre-secondi`; "Tre errori in questa pagina", su un sito di esempio | `Telefono` con conto, evidenziatore e pezzi che si staccano |
 | D. Offerta | 1 | "Cosa ricevi se commenti BOZZA", con una bozza vera | `Telefono` |
 
 Lo stesso video A o B si rifà per altri mestieri cambiando due pagine in `siti/` e tre foto: ristorante, centro estetico, officina, maneggio.

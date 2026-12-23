@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile, useCurrentFrame} from 'remotion';
 import type {DefVideo} from '../../Video';
 import {Scritta, Simbolo} from '../../componenti/Logo';
-import {Cielo, Goccia, Pagina, Posa, TEL, Telefono, traPose} from '../../componenti/Telefono';
+import {Cielo, Goccia, Pagina, Posa, TEL, Telefono, Tocco, traPose} from '../../componenti/Telefono';
 import {useScena} from '../../tempi';
 import {C, FONT, H, W, esce, molla, va} from '../../tema';
 import voce from './voce.json';
@@ -38,14 +38,6 @@ const Scelta: React.FC = () => {
     </AbsoluteFill>
   );
 };
-
-/** Il dito di chi guarda. */
-const Tocco: React.FC<{f: number; da: number; x: number; y: number}> = ({f, da, x, y}) => (f < da - 12 ? null : (
-  <>
-    <div style={{position: 'absolute', left: x - 46, top: y - 46, width: 92, height: 92, borderRadius: 46, background: '#FFFFFFB8', border: '5px solid #FFFFFF', boxSizing: 'border-box', boxShadow: '0 6px 18px #0005', opacity: va(f, da - 12, da - 7, 0, 1) * va(f, da + 7, da + 14, 1, 0), transform: `translateY(${va(f, da - 12, da - 2, 110, 0, esce)}px) scale(${f >= da && f < da + 5 ? 0.78 : 1})`}} />
-    {f >= da && <div style={{position: 'absolute', left: x - 60, top: y - 60, width: 120, height: 120, borderRadius: 60, border: '8px solid #FFFFFF', boxSizing: 'border-box', opacity: va(f, da, da + 14, 0.9, 0), transform: `scale(${va(f, da, da + 14, 0.5, 2.2, esce)})`}} />}
-  </>
-));
 
 const LaB: React.FC = () => {
   const f = useCurrentFrame();

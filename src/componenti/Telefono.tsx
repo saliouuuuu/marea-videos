@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
-import {C, H, W} from '../tema';
+import {C, H, W, esce, va} from '../tema';
 
 /** Misure del telefono prima della scala: schermo 430x900 più il bordo. */
 export const TEL = {w: 458, h: 928, bordo: 14, barra: 46};
@@ -40,6 +40,14 @@ export const Pagina: React.FC<{file: string; scorri?: number; zoom?: number; cx?
     <div style={{position: 'absolute', left: 0, top: 0, width: 430, height: TEL.barra, background: barra}} />
   </>
 );
+
+/** Il dito di chi guarda: arriva, tocca al fotogramma `da` e si alza. */
+export const Tocco: React.FC<{f: number; da: number; x: number; y: number}> = ({f, da, x, y}) => (f < da - 12 ? null : (
+  <>
+    <div style={{position: 'absolute', left: x - 46, top: y - 46, width: 92, height: 92, borderRadius: 46, background: '#FFFFFFB8', border: '5px solid #FFFFFF', boxSizing: 'border-box', boxShadow: '0 6px 18px #0005', opacity: va(f, da - 12, da - 7, 0, 1) * va(f, da + 7, da + 14, 1, 0), transform: `translateY(${va(f, da - 12, da - 2, 110, 0, esce)}px) scale(${f >= da && f < da + 5 ? 0.78 : 1})`}} />
+    {f >= da && <div style={{position: 'absolute', left: x - 60, top: y - 60, width: 120, height: 120, borderRadius: 60, border: '8px solid #FFFFFF', boxSizing: 'border-box', opacity: va(f, da, da + 14, 0.9, 0), transform: `scale(${va(f, da, da + 14, 0.5, 2.2, esce)})`}} />}
+  </>
+));
 
 const caso = (n: number) => { const q = Math.sin(n * 127.1) * 43758.5453; return q - Math.floor(q); };
 

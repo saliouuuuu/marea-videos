@@ -15,7 +15,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 30/12 | 17-non-chiamato | chi ha un'impresa | domanda, racconto calmo | pronto |
 | 31/12 | 19-navigatore | chi ha un'impresa | il navigatore annuncia il cliente perso | pronto |
 | 01/01 | 10-proposito | artigiani | finale ribaltato | da fare |
-| 02/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
+| 02/01 | 22-tre-secondi | chi ha già un sito | gioco a tempo, poi la spiegazione | pronto |
 | 03/01 | 12-goccia | tetti e ristrutturazioni | storia in prima persona | da fare |
 | 04/01 | 13-cantina | cantine | paradosso | da fare |
 | 05/01 | 14-non-farlo | tutti | contro sé stessi | da fare |
@@ -26,6 +26,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 10/01 | 06-trova | idraulici | gioco: trovalo in cinque secondi | pronto |
 | 11/01 | 08-mignolo | imprese edili | dolore spiegato, poi la svolta | pronto |
 | 12/01 | 18-non-esisto | chi ha un'impresa | il sito parla in prima persona | pronto |
+| 13/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
 
 ---
 
@@ -183,7 +184,7 @@ Il lavoro vero resta. Il resto lo fa il sito. Commenta: BOZZA!
 **Commento da fissare** Qual è la domanda a cui rispondi più spesso?
 **Storia** Domanda aperta: "Cosa vuoi fare di meno quest'anno?"
 
-## 11-cane · 02/01
+## 11-cane · 13/01
 
 **Copione**
 ```
@@ -386,6 +387,22 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Quanti secondi ci hai messo a scegliere? Se il tuo sito somiglia ad A, commenta BOZZA.
 **Storia** Ripubblica il Reel con il sondaggio: "Tu quale chiami?" → A / B
 **Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Ti scrivo adesso" e in privato chiedi nome dell'impresa, mestiere e zona.
+
+## 22-tre-secondi · 02/01
+
+**Descrizione**
+> Commenta BOZZA e ti mostro come sarebbe il sito della tua impresa. Gratis.
+>
+> "Passione e qualità" va bene per un idraulico, un dentista e una pizzeria. Quindi non dice niente di nessuno.
+>
+> Apri il tuo sito dal telefono e conta fino a tre. Si capisce cosa fai, dove, e come chiamarti?
+>
+> Impresa inventata, siti di esempio.
+
+**Hashtag** #sitiweb #artigiani #piccoleimprese #idraulico
+**Commento da fissare** Qual è la prima frase sul tuo sito? Scrivila qui sotto, oppure commenta BOZZA.
+**Storia** Ripubblica il Reel con il box domande: "Che lavoro fai, in tre parole?"
+**Dopo la pubblicazione** Chi scrive la sua frase è un contatto: rispondi con una versione più chiara (mestiere e città) e proponi la bozza.
 
 ## Risultati
 
