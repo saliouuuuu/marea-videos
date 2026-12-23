@@ -12,7 +12,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 27/12 | 05-a-occhio | imprese edili | chat senza voce narrante | pronto |
 | 28/12 | 06-trova | idraulici | gioco: trovalo in cinque secondi | pronto |
 | 29/12 | 07-cugino | tutti | il video stesso è fatto male | pronto |
-| 30/12 | 08-secchio | imprese edili | metafora visiva | da fare |
+| 30/12 | 08-mignolo | imprese edili | dolore spiegato, poi la svolta | pronto |
 | 31/12 | 09-dieci-secondi | tutti | gioco interattivo | da fare |
 | 01/01 | 10-proposito | artigiani | finale ribaltato | da fare |
 | 02/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
@@ -20,6 +20,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 04/01 | 13-cantina | cantine | paradosso | da fare |
 | 05/01 | 14-non-farlo | tutti | contro sé stessi | da fare |
 | 06/01 | 15-cavallo | maneggi | comico assurdo | da fare |
+| 07/01 | 16-secchio | imprese edili | metafora visiva | da fare |
 
 ---
 
@@ -120,26 +121,20 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Quanti errori hai contato? Tagga il cugino.
 **Storia** Sondaggio: "Chi ti ha fatto il sito?" Un professionista / Mio cugino
 
-## 08-secchio · 30/12
+## 08-mignolo · 30/12
 
-**Copione**
-```
-Il tetto perde? No. Sono i tuoi clienti.
-Ti cercano, non ti trovano, e se ne vanno. Uno alla volta.
-E tu metti il secchio: un volantino, un amico, il passaparola.
-Il secchio non ripara il buco. Un sito sì. Scrivimi: BOZZA!
-```
-**Scene** 1) Dal soffitto gocciolano omini minuscoli in un secchio. 2) Gli omini scivolano verso la porta accanto. 3) Lo stickman corre con secchi sempre più grandi. 4) Tappa il buco con una finestra del browser, poi finale.
 **Descrizione**
-> Il passaparola funziona. Finché qualcuno passa parola.
+> Il mignolo sullo spigolo lo senti subito. Il cliente che non ti ha trovato, no.
 >
-> Un sito web lavora anche quando nessuno parla di te: i tuoi lavori, i servizi, il numero da chiamare.
+> Ti ha cercato, non c'eri, ha chiamato un altro. E a te non è arrivato nessun avviso.
 >
-> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Salvalo per quando rallenta il lavoro.
+> Con un sito può trovare i tuoi lavori, i servizi e il numero da chiamare. Prima vedi la bozza, gratis: scrivimi BOZZA in privato.
+>
+> Mandalo a chi ha appena preso uno spigolo.
 
-**Hashtag** #impresaedile #ristrutturazioni #artigiani #sitiweb
-**Commento da fissare** Da dove arriva l'ultimo cliente che hai preso?
-**Storia** Domanda aperta: "Come ti trovano i clienti oggi?"
+**Hashtag** #impresaedile #artigiani #ristrutturazioni #sitiweb
+**Commento da fissare** Fa più male il mignolo sullo spigolo o la martellata sul dito?
+**Storia** Sondaggio: "Cosa fa più male?" Mignolo sullo spigolo / Cliente perso
 
 ## 09-dieci-secondi · 31/12
 
@@ -294,3 +289,24 @@ Mettili su un sito, e lascia il cavallo al suo lavoro. Scrivimi: BOZZA!
 
 Noleggio attrezzature ("Hai appena noleggiato un escavatore al buio"), location per eventi (gli sposi arrivano nel posto sbagliato), fattoria didattica (la mucca fa la guida), quiz "quale dei due muri è storto?", "Costruisco un sito come una casa" in 20 secondi.
 Clienti veri e lavori reali solo con il loro permesso.
+
+## 16-secchio · 07/01
+
+**Copione**
+```
+Il tetto perde? No. Sono i tuoi clienti.
+Ti cercano, non ti trovano, e se ne vanno. Uno alla volta.
+E tu metti il secchio: un volantino, un amico, il passaparola.
+Il secchio non ripara il buco. Un sito sì. Scrivimi: BOZZA!
+```
+**Scene** 1) Dal soffitto gocciolano omini minuscoli in un secchio. 2) Gli omini scivolano verso la porta accanto. 3) Lo stickman corre con secchi sempre più grandi. 4) Tappa il buco con una finestra del browser, poi finale.
+**Descrizione**
+> Il passaparola funziona. Finché qualcuno passa parola.
+>
+> Un sito web lavora anche quando nessuno parla di te: i tuoi lavori, i servizi, il numero da chiamare.
+>
+> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Salvalo per quando rallenta il lavoro.
+
+**Hashtag** #impresaedile #ristrutturazioni #artigiani #sitiweb
+**Commento da fissare** Da dove arriva l'ultimo cliente che hai preso?
+**Storia** Domanda aperta: "Come ti trovano i clienti oggi?"

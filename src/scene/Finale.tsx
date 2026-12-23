@@ -11,7 +11,10 @@ const K = 1.2;
 /** Da qui i sottotitoli lasciano il posto alla scritta grande. */
 export const invito = (quando: Quando) => quando(/scriv/i, 0.6);
 
-export const Finale: React.FC<{cappello?: Cappello; cerotto?: boolean}> = ({cappello, cerotto}) => {
+/** `omino`: chi chiude il video al posto dello stickman. */
+export type PropFinale = {cappello?: Cappello; cerotto?: boolean; omino?: (f: number, scrivimi: number, salto: number) => React.ReactNode};
+
+export const Finale: React.FC<PropFinale> = ({cappello, cerotto, omino}) => {
   const f = useCurrentFrame();
   const {quando} = useScena();
   const scrivimi = invito(quando);
@@ -36,9 +39,9 @@ export const Finale: React.FC<{cappello?: Cappello; cerotto?: boolean}> = ({capp
         <path d={`M0 ${H}V1560${Array.from({length: 28}, (_, i) => `L${i * 40} ${1560 + Math.sin(i / 3.4 + f / 16) * 26}`).join('')}V${H}Z`} fill={C.salviaChiara} />
         <path d={`M0 ${H}V1700${Array.from({length: 28}, (_, i) => `L${i * 40} ${1700 + Math.sin(i / 3 - f / 13) * 22}`).join('')}V${H}Z`} fill={C.salvia} />
         <Ombra x={540} y={TERRA + 14} r={135 - salto} />
-        <g transform={`translate(0 ${-salto})`}>
+        {omino ? omino(f, scrivimi, salto) : <g transform={`translate(0 ${-salto})`}>
           <Stickman p={p} k={K} faccia={f > scrivimi ? 'felice' : 'sereno'} sguardo={f > scrivimi ? [0, 0] : [0, -1]} gomiti={[-1, f > scrivimi ? 1 : -1]} cappello={cappello} cerotto={cerotto} pollice={cerotto ? 0.6 : 0} pollicesu={f > scrivimi} />
-        </g>
+        </g>}
       </svg>
       <div style={{position: 'absolute', left: 0, width: W, top: 540 - sale * 250, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 34, transform: `scale(${1 - sale * 0.14})`, transformOrigin: '50% 0'}}>
         <Simbolo f={f - 5} larghezza={520} />

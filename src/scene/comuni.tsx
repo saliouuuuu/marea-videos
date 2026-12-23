@@ -1,7 +1,6 @@
 import type {DefScena} from '../Video';
-import type {Cappello} from '../componenti/Stickman';
 import {Demo} from './Demo';
-import {Finale, invito} from './Finale';
+import {Finale, PropFinale, invito} from './Finale';
 import {Ricerca} from './Ricerca';
 
 /** Scene pronte, con i loro suoni, da infilare in qualunque video. */
@@ -21,7 +20,7 @@ export const scenaDemo: DefScena = {
   ],
 };
 /** Logo e "Scrivimi BOZZA": chiude ogni video. */
-export const scenaFinale = (p: {cappello?: Cappello; cerotto?: boolean} = {}): DefScena => ({
+export const scenaFinale = (p: PropFinale = {}): DefScena => ({
   C: () => <Finale {...p} />,
   zitti: (q) => invito(q) - 7, // il logo comincia a salire dove stavano i sottotitoli
   suoni: (q) => [{da: invito(q) + 14, nome: 'ding', volume: 0.2}],

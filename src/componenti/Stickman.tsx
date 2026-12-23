@@ -61,7 +61,7 @@ export const inPiedi = (x: number, terra: number, k: number): Posa => ({
   martello: 0,
 });
 
-const arto = (a: P, b: P, l1: number, l2: number, verso: 1 | -1): P => {
+export const arto = (a: P, b: P, l1: number, l2: number, verso: 1 | -1): P => {
   const dx = b[0] - a[0];
   const dy = b[1] - a[1];
   const d = Math.max(Math.hypot(dx, dy), 1);
