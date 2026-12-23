@@ -98,11 +98,13 @@ const Dubbi: React.FC = () => {
   const {quando} = useScena();
   const t = [quando(/^lavora/i, 0.05), quando(/^che/i, 0.35), quando(/^mi$/i, 0.65)];
   const n = t.filter((q) => f >= q).length;
+  // Qui parla lei: la bocca si muove con la sua voce.
+  const parla = t.some((q) => f >= q && f < q + 24) && Math.floor(f / 4) % 2 === 0;
   const peso = t.reduce((s, q) => s + va(f, q, q + 14, 0, 1), 0);
   return (
     <AbsoluteFill style={{background: SFONDO}}>
       <Tela>
-        <Persona a={CLIENTE} x={540} terra={2170} k={1.12} bocca={n > 1 ? 'triste' : 'dritta'} sopracciglia={peso * 0.35} palpebre={0.12 + peso * 0.06} sguardo={[[0.5, 0.8], [-0.6, -0.8], [0.6, -0.8], [0, 0.2]][n] as [number, number]} testa={-3 + peso * 3.4 + oscilla(f, 1.5, 50)} manoS={[-165, -330]} manoD={[195, -470]} gomiti={[1, 1]}
+        <Persona a={CLIENTE} x={540} terra={2170} k={1.12} bocca={parla ? 'fischio' : n > 1 ? 'triste' : 'dritta'} sopracciglia={peso * 0.35} palpebre={0.12 + peso * 0.06} sguardo={[[0.5, 0.8], [-0.6, -0.8], [0.6, -0.8], [0, 0.2]][n] as [number, number]} testa={-3 + peso * 3.4 + oscilla(f, 1.5, 50)} manoS={[-165, -330]} manoD={[195, -470]} gomiti={[1, 1]}
           oggetto={<g transform="rotate(-8)"><rect x={-40} y={-104} width={80} height={150} rx={15} fill={C.nero} /><rect x={-32} y={-92} width={64} height={124} rx={7} fill="#EAF3F6" /></g>} />
       </Tela>
       <Percorso passo={va(f, -6, 12, 0, 1)} />

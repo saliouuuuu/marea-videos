@@ -6,7 +6,7 @@
    - Si parte con una reazione ("Oh no", "Ahia", "Aspetta"), frasi corte, "tu", punti esclamativi dove la voce deve salire. Niente parole che nessuno dice a voce.
    - La scena cambia mentre la voce parla, non dopo. Non inventare dati, recensioni o clienti.
 3. **Voce**, stile UGC.
-   - ElevenLabs tramite Higgsfield: `text2speech_v2`, variante `elevenlabs`, voce preset "Kevin" `f1373f24-3b96-433f-9a68-e595810ef608`, testo del copione con "bozza" minuscolo. Prima il preventivo: massimo 1 credito a video.
+   - Prima scelta: Julian e Nora, vedi "Voci da racconto" in fondo. Riserva, ElevenLabs tramite Higgsfield: `text2speech_v2`, variante `elevenlabs`, voce preset "Kevin" `f1373f24-3b96-433f-9a68-e595810ef608`, testo del copione con "bozza" minuscolo. Prima il preventivo: massimo 1 credito a video.
    - Se i crediti non bastano: `npm run voce-gratis -- <id>` e dillo nel messaggio. Mai comprare crediti o cambiare abbonamento.
    - Sempre, dopo: `npm run ritmo -- <id> <file originale>`: parole a velocità naturale, mezzo secondo dopo ogni frase, quasi uno tra le scene. Mai accelerare la voce: l'utente l'ha trovata troppo veloce. Con la voce gratuita copia prima l'mp3 altrove e usalo come originale.
    - Nei respiri l'immagine continua: è lì che cade la battuta visiva.
@@ -37,6 +37,10 @@ Il primo Reel ha perso metà del pubblico nei primi 3 secondi e quasi tutti prim
 - "Scrivimi BOZZA" sta anche nella prima riga della descrizione, non solo in fondo al video;
 - a ogni nuovo dato dell'utente si aggiorna "Risultati" nel calendario e si confronta la quota a 3 secondi.
 
-## Voce da racconto
+## Voci da racconto (scelte dall'utente il 23/12)
 
-Per i video diretti e calmi: `qwen_audio_tts`, voce preset "Harrison" `573e5163-59b3-4926-aab1-951ef2985f81`, `language` it, 44100 Hz, `instruction` "Calm, warm, intimate Italian storyteller. Relaxed pace, expressive intonation, rising on questions." Circa 0,2 crediti a video. Evita "gli": lo pronuncia "li". Poi `ritmo` con `--frase 0.25 --scena 0.36`. Esempio: `src/video/17-non-chiamato`.
+`qwen_audio_tts`, `voice_type` preset, `language` it, 44100 Hz, circa 0,2 crediti a video:
+- narratore **Julian** `95429266-c0ac-4137-a209-63b8812b0f23`, `instruction` "Calm, warm, intimate Italian storyteller. Relaxed pace, expressive intonation, rising on questions."
+- cliente **Nora** `d081b915-6623-4a44-bacf-80d0f1c90a03`, `instruction` "A doubtful Italian customer thinking aloud. Hesitant, natural, clearly rising on each question."
+
+Per i video nuovi si usano queste due, insieme (lui racconta, lei fa il cliente) o da sole; Kevin non piace. Si generano separate e si uniscono nel silenzio tra due frasi, a volume pari. Evita "gli": lo pronunciano "li". Poi `ritmo` con `--frase 0.25 --scena 0.36`. Esempio: `src/video/17-non-chiamato`.
