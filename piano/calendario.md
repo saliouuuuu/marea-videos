@@ -11,7 +11,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 26/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | pronto |
 | 27/12 | 05-a-occhio | imprese edili | chat senza voce narrante | pronto |
 | 28/12 | 06-trova | idraulici | gioco: trovalo in cinque secondi | pronto |
-| 29/12 | 07-cugino | tutti | luogo comune | da fare |
+| 29/12 | 07-cugino | tutti | il video stesso è fatto male | pronto |
 | 30/12 | 08-secchio | imprese edili | metafora visiva | da fare |
 | 31/12 | 09-dieci-secondi | tutti | gioco interattivo | da fare |
 | 01/01 | 10-proposito | artigiani | finale ribaltato | da fare |
@@ -109,24 +109,16 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 
 ## 07-cugino · 29/12
 
-**Copione**
-```
-Mio cugino me lo fa gratis.
-Giorno uno: ci penso io. Giorno trenta: ci penso io. Giorno trecento: chi?
-Il muro storto lo vedi subito. Il sito mai finito lo vedono solo i clienti.
-Con Marea prima vedi la bozza, poi decidi. Scrivimi: BOZZA!
-```
-**Scene** 1) Il cugino con occhiali da sole e cazzuola al contrario. 2) Il calendario perde i fogli, il muro resta a tre mattoni. 3) Il muro crolla appena lo si tocca. 4) Finale.
 **Descrizione**
-> Tutti abbiamo un cugino che fa i siti.
+> Muratore a testa in giù, logo da mettere, una papera. Però era gratis.
 >
-> Io faccio una cosa diversa: prima ti mostro la bozza, gratis. Se non ti piace, amici come prima.
+> Un video fatto male fa ridere. Un sito fatto male no: chi lo apre lo chiude, e chiama un altro.
 >
-> Scrivimi BOZZA in privato. Mandalo al cugino. Lui sa.
+> Realizzo siti web per imprese e artigiani. Prima ti mostro la bozza, gratis. Scrivimi BOZZA in privato. Mandalo a tuo cugino, con affetto.
 
-**Hashtag** #sitiweb #artigiani #piccoleimprese #impresaedile
-**Commento da fissare** Taggate il cugino. Con affetto.
-**Storia** Sondaggio: "Hai un cugino che fa i siti?" → Sì / Sono io il cugino
+**Hashtag** #sitiweb #impresaedile #artigiani #piccoleimprese
+**Commento da fissare** Quanti errori hai contato? Tagga il cugino.
+**Storia** Sondaggio: "Chi ti ha fatto il sito?" Un professionista / Mio cugino
 
 ## 08-secchio · 30/12
 

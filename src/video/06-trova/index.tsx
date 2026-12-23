@@ -2,6 +2,7 @@ import React, {useMemo} from 'react';
 import {AbsoluteFill, Sequence, random, useCurrentFrame} from 'remotion';
 import type {DefVideo} from '../../Video';
 import {Faccia, Martello, Posa, Raggi, Stickman, inPiedi, oscilla, posa, salta} from '../../componenti/Stickman';
+import {Papera} from '../../componenti/Papera';
 import {scenaFinale} from '../../scene/comuni';
 import {useScena} from '../../tempi';
 import {C, FONT, H, W, entra, esce, molla, morbido, va} from '../../tema';
@@ -119,13 +120,6 @@ const Bagno: React.FC<{f: number; acqua: number}> = ({f, acqua}) => (
   </g>
 );
 
-const Papera: React.FC<{x: number; y: number; f: number}> = ({x, y, f}) => (
-  <g transform={`translate(${x + oscilla(f, 24, 70)} ${y}) rotate(${oscilla(f, 9, 26)})`} {...contorno} strokeWidth={9}>
-    <path d="M-74 -34Q-60 34 0 34Q72 34 76 -24Q40 -6 18 -34Z" fill="#F2C14E" /><circle cx={30} cy={-62} r={42} fill="#F2C14E" />
-    <path d="M66 -70L104 -58L66 -46Z" fill={C.arancio} /><circle cx={40} cy={-70} r={5} fill={C.nero} />
-  </g>
-);
-
 const Allagato: React.FC = () => {
   const f = useCurrentFrame();
   const {durata} = useScena();
@@ -142,7 +136,7 @@ const Allagato: React.FC = () => {
           <circle cx={-5} cy={-8} r={17} fill="none" strokeWidth={8} /><path d="M8 6L22 22" strokeWidth={9} />
         </g>
         <path d={onda(acqua - 14, f, 2)} fill="#8CC6DB" opacity={0.75} />
-        <Papera x={200} y={papera} f={f} />
+        <Papera x={200 + oscilla(f, 24, 70)} y={papera} gira={oscilla(f, 9, 26)} />
         <path d={onda(acqua + 16, f, 0)} fill="#6FB1CC" opacity={0.82} />
       </svg>
       <div style={{position: 'absolute', left: 170, top: 640, width: 560, boxSizing: 'border-box', borderRadius: '44px 44px 44px 10px', border: `9px solid ${C.nero}`, background: C.bianco, padding: '22px 34px 26px', transform: `scale(${va(f, 4, 11, 0, 1, molla)})`, transformOrigin: '30% 100%'}}>
@@ -216,7 +210,7 @@ const Cerca: React.FC = () => {
           </g>
         )}
         <path d={onda(acqua - 14, f, 2)} fill="#8CC6DB" opacity={0.75} />
-        <Papera x={560} y={acqua + 30} f={f} />
+        <Papera x={560 + oscilla(f, 24, 70)} y={acqua + 30} gira={oscilla(f, 9, 26)} />
         <path d={onda(acqua + 24, f, 0)} fill="#6FB1CC" opacity={0.82} />
       </svg>
       <div style={{position: 'absolute', left: 160, top: 548, width: 760, height: 540, boxSizing: 'border-box', borderRadius: 40, border: `9px solid ${C.nero}`, background: C.bianco, transform: `scale(${va(f, prende + 4, prende + 12, 0, 1, molla)})`, transformOrigin: '42% 130%'}}>
