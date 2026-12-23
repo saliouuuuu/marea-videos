@@ -8,6 +8,7 @@ import {cugino} from './07-cugino';
 import {mignolo} from './08-mignolo';
 import {nonChiamato} from './17-non-chiamato';
 import {nonEsisto} from './18-non-esisto';
+import {navigatore} from './19-navigatore';
 
 /** Ogni video nuovo si aggiunge qui. */
-export const VIDEO = [martello, camino, natale, vernice, aOcchio, trova, cugino, mignolo, nonChiamato, nonEsisto];
+export const VIDEO = [martello, camino, natale, vernice, aOcchio, trova, cugino, mignolo, nonChiamato, nonEsisto, navigatore];

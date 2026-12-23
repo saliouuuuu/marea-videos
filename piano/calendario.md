@@ -10,10 +10,10 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 25/12 | 03-natale | chi lavora in cantiere | affetto, da condividere | pronto |
 | 26/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | pronto |
 | 27/12 | 05-a-occhio | imprese edili | chat senza voce narrante | pronto |
-| 28/12 | 18-non-esisto | chi ha un'impresa | il sito parla in prima persona | pronto |
-| 29/12 | 17-non-chiamato | chi ha un'impresa | domanda, racconto calmo | pronto |
-| 30/12 | 08-mignolo | imprese edili | dolore spiegato, poi la svolta | pronto |
-| 31/12 | 06-trova | idraulici | gioco: trovalo in cinque secondi | pronto |
+| 28/12 | 19-navigatore | chi ha un'impresa | il navigatore annuncia il cliente perso | pronto |
+| 29/12 | 18-non-esisto | chi ha un'impresa | il sito parla in prima persona | pronto |
+| 30/12 | 17-non-chiamato | chi ha un'impresa | domanda, racconto calmo | pronto |
+| 31/12 | 08-mignolo | imprese edili | dolore spiegato, poi la svolta | pronto |
 | 01/01 | 10-proposito | artigiani | finale ribaltato | da fare |
 | 02/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
 | 03/01 | 12-goccia | tetti e ristrutturazioni | storia in prima persona | da fare |
@@ -23,6 +23,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 07/01 | 16-secchio | imprese edili | metafora visiva | da fare |
 | 08/01 | 09-dieci-secondi | tutti | gioco interattivo | da fare |
 | 09/01 | 07-cugino | tutti | il video stesso è fatto male | pronto |
+| 10/01 | 06-trova | idraulici | gioco: trovalo in cinque secondi | pronto |
 
 ---
 
@@ -95,7 +96,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Il messaggio più assurdo che vi ha mandato un cliente? (senza nomi)
 **Storia** Domanda aperta: "Il preventivo più assurdo che ti hanno chiesto?"
 
-## 06-trova · 31/12
+## 06-trova · 10/01
 
 **Descrizione**
 > Lo hai trovato in cinque secondi? È lì, giuro.
@@ -123,7 +124,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Quanti errori hai contato? Tagga il cugino.
 **Storia** Sondaggio: "Chi ti ha fatto il sito?" Un professionista / Mio cugino
 
-## 08-mignolo · 30/12
+## 08-mignolo · 31/12
 
 **Descrizione**
 > Il mignolo sullo spigolo lo senti subito. Il cliente che non ti ha trovato, no.
@@ -313,7 +314,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Da dove arriva l'ultimo cliente che hai preso?
 **Storia** Domanda aperta: "Come ti trovano i clienti oggi?"
 
-## 17-non-chiamato · 29/12
+## 17-non-chiamato · 30/12
 
 **Descrizione**
 > Scrivimi BOZZA in privato: ti preparo la bozza del tuo sito, gratis.
@@ -326,7 +327,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Cerca il nome della tua impresa su Google. Cosa trovi? Scrivilo qui.
 **Storia** Sondaggio: "Se cerco la tua impresa, trovo un sito?" Sì / No
 
-## 18-non-esisto · 28/12
+## 18-non-esisto · 29/12
 
 **Descrizione**
 > Commenta BOZZA e lo faccio nascere. La prima bozza è gratis.
@@ -339,6 +340,20 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Commenta BOZZA qui sotto: ti scrivo io e preparo la prima versione, gratis.
 **Storia** Ripubblica il Reel con la scritta "Lui non esiste ancora" e il sondaggio: "Lo facciamo nascere?" Sì / Certo
 **Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Sta nascendo, ti scrivo in privato" e manda subito il messaggio.
+
+## 19-navigatore · 28/12
+
+**Descrizione**
+> Commenta BOZZA e ricalcoliamo il percorso. La prima bozza è gratis.
+>
+> Un cliente ti cerca. Se non trova un sito, non si ferma ad aspettare: svolta dal primo che gli mostra foto e numero.
+>
+> Fagli trovare la strada giusta. La tua.
+
+**Hashtag** #sitiweb #impresa #artigiani #piccoleimprese
+**Commento da fissare** Commenta BOZZA: ti scrivo io e preparo la prima versione del tuo sito, gratis.
+**Storia** Ripubblica il Reel con la scritta "Tra 200 metri..." e il sondaggio: "I clienti ti trovano?" Sì / Ricalcolo
+**Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Percorso ricalcolato, ti scrivo in privato" e manda subito il messaggio.
 
 ## Risultati
 
