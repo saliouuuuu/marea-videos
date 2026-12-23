@@ -28,3 +28,15 @@ Nella definizione metti `prologo: <fotogrammi>`: la prima scena non ha una riga 
 `npm run ritmo -- <id> <file> --pausa parola.=5.9` mette un silenzio lungo dopo quella parola (scritta come nel copione). Esempio: `src/video/06-trova`. In questi video l'avviso sul ritmo sotto 2 parole al secondo è normale.
 
 Quando l'idea è forte può durare di più (fino a 40 secondi): prima il gioco, poi la spiegazione, con una scena nuova ogni 5-8 secondi.
+
+## Cosa dicono i numeri
+
+Il primo Reel ha perso metà del pubblico nei primi 3 secondi e quasi tutti prima dell'invito finale. Quindi:
+- entro il primo secondo si muove o compare qualcosa, senza aspettare la fine della frase;
+- dopo il gancio, meno di mezzo secondo di pausa;
+- "Scrivimi BOZZA" sta anche nella prima riga della descrizione, non solo in fondo al video;
+- a ogni nuovo dato dell'utente si aggiorna "Risultati" nel calendario e si confronta la quota a 3 secondi.
+
+## Voce da racconto
+
+Per i video diretti e calmi: `qwen_audio_tts`, voce preset "Harrison" `573e5163-59b3-4926-aab1-951ef2985f81`, `language` it, 44100 Hz, `instruction` "Calm, warm, intimate Italian storyteller. Relaxed pace, expressive intonation, rising on questions." Circa 0,2 crediti a video. Evita "gli": lo pronuncia "li". Poi `ritmo` con `--frase 0.25 --scena 0.36`. Esempio: `src/video/17-non-chiamato`.

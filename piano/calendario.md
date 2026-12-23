@@ -10,10 +10,10 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 25/12 | 03-natale | chi lavora in cantiere | affetto, da condividere | pronto |
 | 26/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | pronto |
 | 27/12 | 05-a-occhio | imprese edili | chat senza voce narrante | pronto |
-| 28/12 | 06-trova | idraulici | gioco: trovalo in cinque secondi | pronto |
+| 28/12 | 17-non-chiamato | chi ha un'impresa | domanda, racconto calmo | pronto |
 | 29/12 | 07-cugino | tutti | il video stesso è fatto male | pronto |
 | 30/12 | 08-mignolo | imprese edili | dolore spiegato, poi la svolta | pronto |
-| 31/12 | 09-dieci-secondi | tutti | gioco interattivo | da fare |
+| 31/12 | 06-trova | idraulici | gioco: trovalo in cinque secondi | pronto |
 | 01/01 | 10-proposito | artigiani | finale ribaltato | da fare |
 | 02/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
 | 03/01 | 12-goccia | tetti e ristrutturazioni | storia in prima persona | da fare |
@@ -21,6 +21,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 05/01 | 14-non-farlo | tutti | contro sé stessi | da fare |
 | 06/01 | 15-cavallo | maneggi | comico assurdo | da fare |
 | 07/01 | 16-secchio | imprese edili | metafora visiva | da fare |
+| 08/01 | 09-dieci-secondi | tutti | gioco interattivo | da fare |
 
 ---
 
@@ -93,7 +94,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Il messaggio più assurdo che vi ha mandato un cliente? (senza nomi)
 **Storia** Domanda aperta: "Il preventivo più assurdo che ti hanno chiesto?"
 
-## 06-trova · 28/12
+## 06-trova · 31/12
 
 **Descrizione**
 > Lo hai trovato in cinque secondi? È lì, giuro.
@@ -136,7 +137,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Fa più male il mignolo sullo spigolo o la martellata sul dito?
 **Storia** Sondaggio: "Cosa fa più male?" Mignolo sullo spigolo / Cliente perso
 
-## 09-dieci-secondi · 31/12
+## 09-dieci-secondi · 08/01
 
 **Copione**
 ```
@@ -310,3 +311,20 @@ Il secchio non ripara il buco. Un sito sì. Scrivimi: BOZZA!
 **Hashtag** #impresaedile #ristrutturazioni #artigiani #sitiweb
 **Commento da fissare** Da dove arriva l'ultimo cliente che hai preso?
 **Storia** Domanda aperta: "Come ti trovano i clienti oggi?"
+
+## 17-non-chiamato · 28/12
+
+**Descrizione**
+> Scrivimi BOZZA in privato: ti preparo la bozza del tuo sito, gratis.
+>
+> Zero chiamate perse non vuol dire zero clienti persi. C'è chi ti cerca, non trova foto, zone o numero, e chiama un altro. Tu non lo vieni a sapere.
+>
+> Salvalo e prova adesso: cerca il nome della tua impresa come farebbe un cliente.
+
+**Hashtag** #impresa #artigiani #piccoleimprese #sitiweb
+**Commento da fissare** Cerca il nome della tua impresa su Google. Cosa trovi? Scrivilo qui.
+**Storia** Sondaggio: "Se cerco la tua impresa, trovo un sito?" Sì / No
+
+## Risultati
+
+- 23/12, 01-martello, primi dati dopo la pubblicazione: resta circa il 47% a 3 secondi, il 42% a 5, il 24% a 8, il 4% alla fine. Origine: Tab Reels 91,4%, Esplora 8,6%.
