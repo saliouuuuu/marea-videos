@@ -6,10 +6,11 @@
    - Si parte con una reazione ("Oh no", "Ahia", "Aspetta"), frasi corte, "tu", punti esclamativi dove la voce deve salire. Niente parole che nessuno dice a voce.
    - La scena cambia mentre la voce parla, non dopo. Non inventare dati, recensioni o clienti.
 3. **Voce**, stile UGC.
-   - Prima scelta: Julian e Nora, vedi "Voci da racconto" in fondo. Riserva, ElevenLabs tramite Higgsfield: `text2speech_v2`, variante `elevenlabs`, voce preset "Kevin" `f1373f24-3b96-433f-9a68-e595810ef608`, testo del copione con "bozza" minuscolo. Prima il preventivo: massimo 1 credito a video.
-- **Voce naturale (chiesta dall'utente il 23/12):** `qwen_audio_tts` e `text2speech_v2` elevenlabs bocciati, suonano robotici. Si prova `elevenlabs_v4` con stability 0,3, indicazioni di recitazione tra parentesi quadre in inglese e testo parlato ("eh sì", "vabbè", "però"), circa 2 crediti a video; in attesa del parere dell'utente. Niente `npm run ritmo`, che toglie i respiri: solo `silenceremove` di ffmpeg oltre 0,42 s a -45 dB, poi `loudnorm`.
+   - **Voce di tutti i video, scelta dall'utente il 23/12 ("perfetta, naturale, umana"):** Julian `95429266-c0ac-4137-a209-63b8812b0f23` su `elevenlabs_v4`, stability 0.3, tutto in `dialogue`. Il testo si apre con `[casual, ironic, native Italian accent]` e ha altre indicazioni dove cambia il tono: `[sighs]`, `[surprised]`, `[whispers]`, `[warm]`. La cliente, quando serve, è Nora `d081b915-6623-4a44-bacf-80d0f1c90a03` nello stesso `dialogue`. "Bozza" minuscolo. Circa 1-3 crediti a video: prima il preventivo.
+   - Testo parlato, non scritto: "eh sì", "vabbè", "mmh", "ma dai", "però". Bocciati perché robotici: `qwen_audio_tts` e `text2speech_v2`.
+   - Poi `./scripts/pulisci_voce.sh <id> <file>`: accorcia solo i silenzi vuoti e sincronizza. **Mai** `npm run ritmo` su questa voce: toglie i respiri.
    - Se i crediti non bastano: `npm run voce-gratis -- <id>` e dillo nel messaggio. Mai comprare crediti o cambiare abbonamento.
-   - Sempre, dopo: `npm run ritmo -- <id> <file originale>`: parole a velocità naturale, mezzo secondo dopo ogni frase, quasi uno tra le scene. Mai accelerare la voce: l'utente l'ha trovata troppo veloce. Con la voce gratuita copia prima l'mp3 altrove e usalo come originale.
+   - Solo con la voce gratuita: `npm run ritmo -- <id> <file originale>`: parole a velocità naturale, mezzo secondo dopo ogni frase, quasi uno tra le scene. Mai accelerare la voce: l'utente l'ha trovata troppo veloce. Con la voce gratuita copia prima l'mp3 altrove e usalo come originale.
    - Nei respiri l'immagine continua: è lì che cade la battuta visiva.
 4. `npm run voce -- <id>`: parole riconosciute almeno all'80%, ritmo tra 2 e 3 parole al secondo, pause comprese.
 5. Scrivi `src/video/<id>/index.tsx` e aggiungilo a `src/video/index.ts`. Scene nuove, disegnate per quel copione: personaggio in `componenti/Stickman`, tempi con `useScena().quando(/parola/, quota)`, chiusura con `scenaFinale()`. Modello da seguire: `02-camino`.
@@ -38,10 +39,12 @@ Il primo Reel ha perso metà del pubblico nei primi 3 secondi e quasi tutti prim
 - l'invito è uno solo, **"Commenta BOZZA"** (scelta dell'utente del 23/12, per i video nuovi; quelli già pronti restano com'erano): sta nel video, nel commento fissato e nella prima riga della descrizione, non solo in fondo al video;
 - a ogni nuovo dato dell'utente si aggiorna "Risultati" nel calendario e si confronta la quota a 3 secondi.
 
-## Voci da racconto (scelte dall'utente il 23/12)
+## Come si tiene attaccato chi guarda
 
-`qwen_audio_tts`, `voice_type` preset, `language` it, 44100 Hz, circa 0,2 crediti a video:
-- narratore **Julian** `95429266-c0ac-4137-a209-63b8812b0f23`, `instruction` "Calm, warm, intimate Italian storyteller. Relaxed pace, expressive intonation, rising on questions."
-- cliente **Nora** `d081b915-6623-4a44-bacf-80d0f1c90a03`, `instruction` "A doubtful Italian customer thinking aloud. Hesitant, natural, clearly rising on each question."
-
-Per i video nuovi si usano queste due, insieme (lui racconta, lei fa il cliente) o da sole; Kevin non piace. Si generano separate e si uniscono nel silenzio tra due frasi, a volume pari. Evita "gli": lo pronunciano "li". Poi `ritmo` con `--frase 0.25 --scena 0.36`. Esempio: `src/video/17-non-chiamato`.
+Da ricerca del 23/12 (blog di settore, non dati ufficiali) e dai numeri del primo Reel:
+- **gancio** nei primi 3 secondi: una promessa chiara con una domanda aperta;
+- **qualcosa che avanza a vista**: sospettati che si eliminano, metri che calano, un conto alla rovescia;
+- **ogni 3-5 secondi una piccola risposta** che apre la domanda dopo; il finale deve valere l'attesa;
+- **indizio in vista dal primo fotogramma**, così si riguarda il video;
+- **l'ultimo fotogramma uguale al primo**, così il video ricomincia senza stacco.
+Esempio completo: `src/video/20-quattro`.
