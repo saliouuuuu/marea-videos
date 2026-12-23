@@ -1,6 +1,6 @@
 // npm run fotogrammi -- 02-camino                     12 fotogrammi distribuiti sul video
 // npm run fotogrammi -- 02-camino 0,40,90 --margini   fotogrammi scelti, con l'area sicura disegnata
-// Crea provini/<id>/fNNNN.png e il foglio provini/<id>.png
+// Crea provini/<id>/NN-fNNNN.jpg e il foglio provini/<id>.png
 import {execFileSync} from 'node:child_process';
 import {mkdirSync, rmSync} from 'node:fs';
 import {renderStill} from '@remotion/renderer';
@@ -16,9 +16,9 @@ rmSync(cartella, {recursive: true, force: true});
 mkdirSync(cartella, {recursive: true});
 const coda = lista.map((f, i) => [Math.min(f, n - 1), i]);
 await Promise.all([0, 1, 2].map(async () => {
-  for (let v; (v = coda.shift()); ) await renderStill({...base, scale: 0.5, frame: v[0], output: `${cartella}/${String(v[1]).padStart(2, '0')}-f${v[0]}.png`});
+  for (let v; (v = coda.shift()); ) await renderStill({...base, imageFormat: 'jpeg', jpegQuality: 92, scale: 0.5, frame: v[0], output: `${cartella}/${String(v[1]).padStart(2, '0')}-f${v[0]}.jpg`});
 }));
 const colonne = Math.min(6, lista.length);
-execFileSync('ffmpeg', ['-v', 'error', '-y', '-pattern_type', 'glob', '-i', `${cartella}/*.png`,
+execFileSync('ffmpeg', ['-v', 'error', '-y', '-pattern_type', 'glob', '-i', `${cartella}/*.jpg`,
   '-vf', `scale=330:-1,tile=${colonne}x${Math.ceil(lista.length / colonne)}:padding=8`, '-frames:v', '1', `provini/${id}.png`]);
 console.log(`provini/${id}.png: fotogrammi ${lista.join(', ')} di ${n}`);

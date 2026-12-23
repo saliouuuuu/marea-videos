@@ -10,10 +10,10 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 25/12 | 03-natale | chi lavora in cantiere | affetto, da condividere | pronto |
 | 26/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | pronto |
 | 27/12 | 05-a-occhio | imprese edili | chat senza voce narrante | pronto |
-| 28/12 | 19-navigatore | chi ha un'impresa | il navigatore annuncia il cliente perso | pronto |
+| 28/12 | 21-a-o-b | chi ha un'impresa | due siti a confronto, finale a sorpresa | pronto |
 | 29/12 | 20-quattro | chi ha un'impresa | giallo: chi ha rubato il cliente? | pronto |
-| 30/12 | 18-non-esisto | chi ha un'impresa | il sito parla in prima persona | pronto |
-| 31/12 | 17-non-chiamato | chi ha un'impresa | domanda, racconto calmo | pronto |
+| 30/12 | 17-non-chiamato | chi ha un'impresa | domanda, racconto calmo | pronto |
+| 31/12 | 19-navigatore | chi ha un'impresa | il navigatore annuncia il cliente perso | pronto |
 | 01/01 | 10-proposito | artigiani | finale ribaltato | da fare |
 | 02/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
 | 03/01 | 12-goccia | tetti e ristrutturazioni | storia in prima persona | da fare |
@@ -25,6 +25,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 09/01 | 07-cugino | tutti | il video stesso è fatto male | pronto |
 | 10/01 | 06-trova | idraulici | gioco: trovalo in cinque secondi | pronto |
 | 11/01 | 08-mignolo | imprese edili | dolore spiegato, poi la svolta | pronto |
+| 12/01 | 18-non-esisto | chi ha un'impresa | il sito parla in prima persona | pronto |
 
 ---
 
@@ -315,7 +316,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Da dove arriva l'ultimo cliente che hai preso?
 **Storia** Domanda aperta: "Come ti trovano i clienti oggi?"
 
-## 17-non-chiamato · 31/12
+## 17-non-chiamato · 30/12
 
 **Descrizione**
 > Scrivimi BOZZA in privato: ti preparo la bozza del tuo sito, gratis.
@@ -328,7 +329,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Cerca il nome della tua impresa su Google. Cosa trovi? Scrivilo qui.
 **Storia** Sondaggio: "Se cerco la tua impresa, trovo un sito?" Sì / No
 
-## 18-non-esisto · 30/12
+## 18-non-esisto · 12/01
 
 **Descrizione**
 > Commenta BOZZA e lo faccio nascere. La prima bozza è gratis.
@@ -342,7 +343,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Storia** Ripubblica il Reel con la scritta "Lui non esiste ancora" e il sondaggio: "Lo facciamo nascere?" Sì / Certo
 **Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Sta nascendo, ti scrivo in privato" e manda subito il messaggio.
 
-## 19-navigatore · 28/12
+## 19-navigatore · 31/12
 
 **Descrizione**
 > Commenta BOZZA e ricalcoliamo il percorso. La prima bozza è gratis.
@@ -369,6 +370,22 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Chi si è accorto subito che erano in tre? E se il posto vuoto è il tuo, commenta BOZZA.
 **Storia** Ripubblica il Reel con la scritta "Chi è stato?" e il quiz: "Il concorrente / Il prezzo / La sfortuna / Il quarto"
 **Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Caso riaperto, ti scrivo in privato" e manda subito il messaggio.
+
+## 21-a-o-b · 28/12
+
+**Descrizione**
+> Commenta BOZZA e ti mostro come sarebbe il sito della tua impresa. Gratis.
+>
+> A o B? Il nome si leggeva dal primo secondo.
+>
+> Stessa gente, stesso numero, stessi tetti. Chi non ti conosce vede solo il sito, e sceglie da lì.
+>
+> Impresa inventata, siti di esempio.
+
+**Hashtag** #sitiweb #impresaedile #artigiani #piccoleimprese
+**Commento da fissare** Quanti secondi ci hai messo a scegliere? Se il tuo sito somiglia ad A, commenta BOZZA.
+**Storia** Ripubblica il Reel con il sondaggio: "Tu quale chiami?" → A / B
+**Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Ti scrivo adesso" e in privato chiedi nome dell'impresa, mestiere e zona.
 
 ## Risultati
 

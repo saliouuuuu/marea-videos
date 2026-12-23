@@ -6,7 +6,7 @@ import {Sottotitoli} from './componenti/Sottotitoli';
 import {ContestoScena, DatiVoce, Quando, creaTempi} from './tempi';
 import {SICURA} from './tema';
 
-export type Suono = {da: number; nome: 'colpo' | 'boing' | 'onda' | 'pop' | 'tasto' | 'giu' | 'squillo' | 'ding'; volume: number};
+export type Suono = {da: number; nome: 'colpo' | 'boing' | 'onda' | 'pop' | 'tasto' | 'giu' | 'squillo' | 'ding' | 'goccia' | 'pioggia'; volume: number};
 export type DefScena = {
   C: React.FC;
   /** Effetti sonori, con i fotogrammi contati dall'inizio della scena. */

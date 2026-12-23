@@ -4,6 +4,7 @@ Video verticali 1080×1920 a 30 fps per Instagram, in Remotion. Ogni video ha vo
 
 - **Cosa pubblicare e quando:** [`piano/calendario.md`](piano/calendario.md), con copioni, descrizioni, hashtag, commento da fissare e storia.
 - **Come nasce ogni video:** [`piano/procedura.md`](piano/procedura.md).
+- **Diagnosi e formati proposti:** [`piano/strategia.md`](piano/strategia.md).
 - **Video finiti:** `out/<id>.mp4` e copertina `out/<id>.jpg`.
 
 ## Comandi
@@ -18,6 +19,7 @@ Video verticali 1080×1920 a 30 fps per Instagram, in Remotion. Ogni video ha vo
 | `npm run fotogrammi -- 02-camino --margini` | foglio di prova con l'area sicura |
 | `npm run margini -- 02-camino` | misura ogni testo e fallisce se uno esce dai margini |
 | `npm run render -- 02-camino` | crea MP4 e copertina e ne controlla formato e volume |
+| `node scripts/cattura_sito.mjs siti/esempio/nuovo.html public/siti/nuovo.jpg` | fotografa una pagina come la vede un telefono, per il componente `Telefono` |
 
 Senza indicare un video, i comandi usano l'ultimo.
 
