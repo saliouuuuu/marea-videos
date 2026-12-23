@@ -7,7 +7,7 @@
    - La scena cambia mentre la voce parla, non dopo. Non inventare dati, recensioni o clienti.
 3. **Voce**, stile UGC.
    - Prima scelta: Julian e Nora, vedi "Voci da racconto" in fondo. Riserva, ElevenLabs tramite Higgsfield: `text2speech_v2`, variante `elevenlabs`, voce preset "Kevin" `f1373f24-3b96-433f-9a68-e595810ef608`, testo del copione con "bozza" minuscolo. Prima il preventivo: massimo 1 credito a video.
-- **Voce naturale (chiesta dall'utente il 23/12):** niente `qwen_audio_tts`, suona robotica. Si usa `text2speech_v2` variante `elevenlabs` (o il motore che l'utente sceglie), circa 1-2 crediti a video. Niente `npm run ritmo`, che toglie i respiri: solo `silenceremove` di ffmpeg oltre 0,42 s a -45 dB, poi `loudnorm`.
+- **Voce naturale (chiesta dall'utente il 23/12):** `qwen_audio_tts` e `text2speech_v2` elevenlabs bocciati, suonano robotici. Si prova `elevenlabs_v4` con stability 0,3, indicazioni di recitazione tra parentesi quadre in inglese e testo parlato ("eh sì", "vabbè", "però"), circa 2 crediti a video; in attesa del parere dell'utente. Niente `npm run ritmo`, che toglie i respiri: solo `silenceremove` di ffmpeg oltre 0,42 s a -45 dB, poi `loudnorm`.
    - Se i crediti non bastano: `npm run voce-gratis -- <id>` e dillo nel messaggio. Mai comprare crediti o cambiare abbonamento.
    - Sempre, dopo: `npm run ritmo -- <id> <file originale>`: parole a velocità naturale, mezzo secondo dopo ogni frase, quasi uno tra le scene. Mai accelerare la voce: l'utente l'ha trovata troppo veloce. Con la voce gratuita copia prima l'mp3 altrove e usalo come originale.
    - Nei respiri l'immagine continua: è lì che cade la battuta visiva.

@@ -80,6 +80,8 @@ const Annuncio: React.FC = () => {
   const f = useCurrentFrame();
   const {quando, durata} = useScena();
   const perdi = quando(/^perdi/i, 0.6);
+  const eh = quando(/^eh$/i, 1);
+  const su = va(f, eh - 3, eh + 4, 0, 84);
   const s = va(f, 0, durata, 0, S1, retta);
   const cam = misto(segui(DA_TE, s, 17, 10, 12), segui(DA_TE, s), va(f, 0, durata, 0, 1));
   const metri = Math.round(va(f, 0, durata, 200, 120, retta) / 10) * 10;
@@ -87,8 +89,8 @@ const Annuncio: React.FC = () => {
     <AbsoluteFill>
       <Citta f={f} cam={cam} auto={DA_TE(s)} percorso={{punti: punti(DA_TE, s + 3, 118), colore: BLU}} />
       <Segno cam={cam} dove={SOPRA_TUA} nome="La tua impresa" colore={BLU} />
-      <Pannello colore={VERDE} alto={346} />
-      <Manovra verso={f < perdi ? 'dritto' : 'no'} colore={f < perdi ? BLU : C.rosso} scritta={`${metri} m`} y={622} f={f < perdi ? 99 : f - perdi} />
+      <Pannello colore={VERDE} alto={346 - su} />
+      <Manovra verso={f < perdi ? 'dritto' : 'no'} colore={f < perdi ? BLU : C.rosso} scritta={`${metri} m`} y={622 - su} f={f < perdi ? 99 : f - perdi} />
     </AbsoluteFill>
   );
 };
@@ -214,7 +216,7 @@ const Inversione: React.FC = () => {
 const Destinazione: React.FC = () => {
   const f = useCurrentFrame();
   const {quando} = useScena();
-  const dest = quando(/^destinazione/i, 0.35), tua = quando(/^tua/i, 0.6), invito = quando(/^impresa/i, 0.7) + 16;
+  const dest = quando(/^così/i, 0.2), tua = quando(/^tua/i, 0.6), invito = quando(/^impresa/i, 0.7) + 16;
   const arrivo = tua + 2;
   const s = va(f, 0, arrivo, 3 * Math.PI + 12, FINE, (n) => 1 - (1 - n) ** 1.7);
   const luce = va(f, dest, dest + 14, 0, 1);
