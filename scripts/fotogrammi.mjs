@@ -1,20 +1,24 @@
-// npm run fotogrammi                    un fotogramma per scena in out/fotogrammi
-// npm run fotogrammi -- 12,40 --margini fotogrammi scelti, con l'area sicura disegnata
-import {mkdirSync} from 'node:fs';
+// npm run fotogrammi -- 02-camino                     12 fotogrammi distribuiti sul video
+// npm run fotogrammi -- 02-camino 0,40,90 --margini   fotogrammi scelti, con l'area sicura disegnata
+// Crea provini/<id>/NN-fNNNN.jpg e il foglio provini/<id>.png
+import {execFileSync} from 'node:child_process';
+import {mkdirSync, rmSync} from 'node:fs';
 import {renderStill} from '@remotion/renderer';
-import {apri, voce} from './comune.mjs';
+import {apri, id} from './comune.mjs';
 
 const args = process.argv.slice(2);
-const scelti = args.find((a) => /^[\d,]+$/.test(a));
-const cartella = args.find((a) => a.startsWith('--in='))?.slice(5) ?? 'out/fotogrammi';
-mkdirSync(cartella, {recursive: true});
 const base = await apri({margini: args.includes('--margini')});
-const inizi = [...voce.scene, voce.durata];
-const lista = scelti
-  ? scelti.split(',').map((n) => [Number(n), `f${n.padStart(4, '0')}`])
-  : [0.12, 0.86, 0.86, 1].map((q, i) => [Math.round((inizi[i] + (inizi[i + 1] - inizi[i]) * q) * 30) + 12 + (i === 3 ? 20 : 0), `scena-${i + 1}`]);
-const coda = [...lista];
+const n = base.composition.durationInFrames;
+const scelti = args.find((a) => /^\d+(,\d+)*$/.test(a));
+const lista = scelti ? scelti.split(',').map(Number) : Array.from({length: 12}, (_, i) => Math.round(((n - 1) * i) / 11));
+const cartella = `provini/${id}`;
+rmSync(cartella, {recursive: true, force: true});
+mkdirSync(cartella, {recursive: true});
+const coda = lista.map((f, i) => [Math.min(f, n - 1), i]);
 await Promise.all([0, 1, 2].map(async () => {
-  for (let v; (v = coda.shift()); ) await renderStill({...base, frame: Math.min(v[0], base.composition.durationInFrames - 1), output: `${cartella}/${v[1]}.png`});
+  for (let v; (v = coda.shift()); ) await renderStill({...base, imageFormat: 'jpeg', jpegQuality: 92, scale: 0.5, frame: v[0], output: `${cartella}/${String(v[1]).padStart(2, '0')}-f${v[0]}.jpg`});
 }));
-console.log(lista.map(([n, nome]) => `${nome}: fotogramma ${n}`).join('\n'));
+const colonne = Math.min(6, lista.length);
+execFileSync('ffmpeg', ['-v', 'error', '-y', '-pattern_type', 'glob', '-i', `${cartella}/*.jpg`,
+  '-vf', `scale=330:-1,tile=${colonne}x${Math.ceil(lista.length / colonne)}:padding=8`, '-frames:v', '1', `provini/${id}.png`]);
+console.log(`provini/${id}.png: fotogrammi ${lista.join(', ')} di ${n}`);

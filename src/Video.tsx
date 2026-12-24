@@ -1,70 +1,81 @@
-import React from 'react';
+import React, {useMemo} from 'react';
 import {AbsoluteFill, Audio, Freeze, Sequence, staticFile} from 'remotion';
 import {Marea} from './componenti/Marea';
 import {Misura} from './componenti/Misura';
 import {Sottotitoli} from './componenti/Sottotitoli';
-import {Demo} from './scene/Demo';
-import {Finale, invito} from './scene/Finale';
-import {Martellata} from './scene/Martellata';
-import {Ricerca} from './scene/Ricerca';
-import {ATTESA, SCENE, VOCE, quando} from './tempi';
+import {ContestoScena, DatiVoce, Quando, creaTempi} from './tempi';
 import {SICURA} from './tema';
 
-const COMPONENTI = [Martellata, Ricerca, Demo, Finale];
+export type Suono = {da: number; nome: 'colpo' | 'boing' | 'onda' | 'pop' | 'tasto' | 'giu' | 'squillo' | 'ding' | 'goccia' | 'pioggia' | 'rintocco' | 'toc' | 'tonfo'; volume: number};
+export type DefScena = {
+  C: React.FC;
+  /** Effetti sonori, con i fotogrammi contati dall'inizio della scena. */
+  suoni?: (quando: Quando, durata: number) => Suono[];
+  /** Da questo fotogramma i sottotitoli tacciono: la scena mostra già le stesse parole. */
+  zitti?: (quando: Quando) => number;
+};
+export type DefVideo = {
+  id: string;
+  voce: DatiVoce;
+  scene: DefScena[];
+  attesa?: number;
+  coda?: number;
+  /** Fotogrammi di una prima scena senza voce, che non ha una riga nel copione. */
+  prologo?: number;
+  /** Copertina Instagram: titolo (se manca, resta il testo della scena) e fotogramma di sfondo. */
+  titolo?: string;
+  fotoCopertina?: number;
+  /** false se la prima scena ha già il suo gancio scritto sul fotogramma zero. */
+  copertina?: boolean;
+  /** Scene al buio (indici da 0): lì i sottotitoli sono chiari. */
+  buio?: number[];
+  /** Stacchi secchi tra le scene, senza l'onda. */
+  netto?: boolean;
+};
+
 /** La marea parte prima dello stacco, così a stacco avvenuto la scena è già leggibile. */
 const ANTICIPO = 10;
 
-const Suono: React.FC<{da: number; nome: string; volume: number}> = ({da, nome, volume}) => (
-  <Sequence from={Math.max(0, Math.round(da))} name={`Suono: ${nome}`} layout="none">
-    <Audio src={staticFile(`sfx/${nome}.wav`)} volume={volume} />
-  </Sequence>
-);
+export type VideoProps = {def: DefVideo; margini: boolean; misura?: boolean; copertina?: boolean};
 
-export type VideoProps = {margini: boolean; misura?: boolean};
-
-export const Video: React.FC<VideoProps> = ({margini, misura}) => {
-  const [s1, s2, s3, s4] = SCENE;
-  const colpo = quando(0, /./, 0.09) - 1;
-  const digita = s2.da + quando(1, /cerc/i, 0.15) - 10;
+export const Video: React.FC<VideoProps> = ({def, margini, misura, copertina}) => {
+  const tempi = useMemo(() => creaTempi(def.voce, def.attesa, def.coda, def.prologo), [def]);
+  if (tempi.scene.length !== def.scene.length) throw new Error(`${def.id}: ${tempi.scene.length} righe nel copione, ${def.scene.length} scene`);
+  const contesti = useMemo(() => tempi.scene.map(({da, a}, i) => ({quando: tempi.quandoIn(i), durata: a - da})), [tempi]);
+  const suoni = def.scene.flatMap((s, i) => [
+    ...(i && !def.netto ? [{da: tempi.scene[i].da - ANTICIPO, nome: 'onda', volume: 0.3}] : []),
+    ...(s.suoni?.(contesti[i].quando, contesti[i].durata) ?? []).map((q) => ({...q, da: q.da + tempi.scene[i].da})),
+  ]);
+  const finoA = Math.min(...def.scene.map((s, i) => (s.zitti ? tempi.scene[i].da + s.zitti(contesti[i].quando) : Infinity)));
   return (
     <AbsoluteFill data-tela>
-      {COMPONENTI.map((Scena, i) => {
-        const da = SCENE[i].da;
-        const prima = i ? ANTICIPO : 0;
+      {def.scene.map(({C: Scena}, i) => {
+        const {da, a} = tempi.scene[i];
+        const prima = i && !def.netto ? ANTICIPO : 0;
         // Due Sequence: quella esterna tiene la marea, quella interna riporta la scena al suo tempo zero.
         return (
-          <Sequence key={i} from={da - prima} durationInFrames={SCENE[i].a - da + prima + 8} name={`Scena ${i + 1}`}>
-            <Marea attiva={i > 0}>
-              <Sequence from={prima} layout="none" name="contenuto" showInTimeline={false}>
-                <Scena />
-              </Sequence>
-              <PrimoFotogramma finoA={prima}><Scena /></PrimoFotogramma>
-            </Marea>
+          <Sequence key={i} from={da - prima} durationInFrames={a - da + prima + 8} name={`Scena ${i + 1}`}>
+            <ContestoScena.Provider value={contesti[i]}>
+              <Marea attiva={prima > 0}>
+                <Sequence from={prima} layout="none" name="contenuto" showInTimeline={false}><Scena /></Sequence>
+                {/* Mentre sale la marea la scena è ferma sul suo primo fotogramma. */}
+                {prima > 0 && (
+                  <Sequence durationInFrames={prima} layout="none" showInTimeline={false}><Freeze frame={0}><Scena /></Freeze></Sequence>
+                )}
+              </Marea>
+            </ContestoScena.Provider>
           </Sequence>
         );
       })}
-      <Sottotitoli finoA={s4.da + invito()} />
+      <Sottotitoli tempi={tempi} finoA={finoA} copertina={def.copertina ?? true} titolo={copertina ? def.titolo : undefined} buio={def.buio} />
       {misura && <Misura />}
       {margini && <div style={{position: 'absolute', left: SICURA.x, top: SICURA.y, width: SICURA.w, height: SICURA.h, outline: '6px dashed magenta'}} />}
-
-      <Sequence from={ATTESA} name="Voce" layout="none"><Audio src={staticFile(VOCE.audio)} /></Sequence>
-      <Suono da={s1.da + colpo} nome="colpo" volume={0.5} />
-      <Suono da={s1.da + colpo + 6} nome="boing" volume={0.16} />
-      {[s2, s3, s4].map((s) => <Suono key={s.da} da={s.da - ANTICIPO} nome="onda" volume={0.3} />)}
-      {Array.from({length: 7}, (_, i) => <Suono key={i} da={digita + i * 4} nome="tasto" volume={0.14} />)}
-      <Suono da={s2.da + quando(1, /^non$/i, 0.5)} nome="giu" volume={0.2} />
-      <Suono da={s2.da + quando(1, /scegl|chiam/i, 0.75) + 8} nome="pop" volume={0.35} />
-      <Suono da={s3.da + quando(2, /tocc|scriv|contatt/i, 0.82)} nome="pop" volume={0.35} />
-      <Suono da={s3.da + quando(2, /tocc|scriv|contatt/i, 0.82) + 4} nome="squillo" volume={0.12} />
-      <Suono da={s4.da + invito() + 14} nome="ding" volume={0.2} />
+      <Sequence from={tempi.attesa} name="Voce" layout="none"><Audio src={staticFile(def.voce.audio)} /></Sequence>
+      {suoni.map((s, i) => (
+        <Sequence key={i} from={Math.max(0, Math.round(s.da))} name={`Suono: ${s.nome}`} layout="none">
+          <Audio src={staticFile(`sfx/${s.nome}.wav`)} volume={s.volume} />
+        </Sequence>
+      ))}
     </AbsoluteFill>
   );
 };
-
-/** Mentre sale la marea la scena è ferma sul suo primo fotogramma. */
-const PrimoFotogramma: React.FC<{finoA: number; children: React.ReactNode}> = ({finoA, children}) =>
-  finoA ? (
-    <Sequence durationInFrames={finoA} layout="none" showInTimeline={false}>
-      <Freeze frame={0}>{children}</Freeze>
-    </Sequence>
-  ) : null;

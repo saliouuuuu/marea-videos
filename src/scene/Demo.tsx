@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {Chiave, Ombra, Raggi, Stickman, inPiedi, oscilla, posa, salta} from '../componenti/Stickman';
-import {quando} from '../tempi';
+import {useScena} from '../tempi';
 import {C, FONT, H, W, esce, molla, morbido, va} from '../tema';
 
 const TERRA = 1840;
@@ -64,9 +64,10 @@ const Sito: React.FC<{f: number; lavori: number; servizi: number}> = ({f, lavori
 
 export const Demo: React.FC = () => {
   const f = useCurrentFrame();
-  const lavori = quando(2, /lavor/i, 0.32);
-  const servizi = Math.max(quando(2, /serviz/i, 0.5), lavori + 12);
-  const tocco = Math.max(quando(2, /tocc|scriv|contatt/i, 0.82), servizi + 24);
+  const {quando} = useScena();
+  const lavori = quando(/lavor/i, 0.32);
+  const servizi = Math.max(quando(/serviz/i, 0.5), lavori + 12);
+  const tocco = Math.max(quando(/tocc|scriv|contatt/i, 0.82), servizi + 24);
 
   const giu = va(f, lavori - 11, lavori + 3, 0, SEZ) + va(f, servizi - 9, servizi + 5, 0, SEZ);
   const pigia = va(f, tocco - 2, tocco + 2, 0, 1) - va(f, tocco + 3, tocco + 9, 0, 1);

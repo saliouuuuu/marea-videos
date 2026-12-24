@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {Martello, Ombra, Posa, Raggi, Stickman, inPiedi, oscilla, posa, salta, smorza} from '../componenti/Stickman';
-import {quando} from '../tempi';
+import {useScena} from '../tempi';
 import {C, FONT, H, SICURA, W, entra, esce, molla, va} from '../tema';
 
 const TERRA = 1660;
@@ -35,9 +35,10 @@ const Banco: React.FC<{botta: number}> = ({botta}) => (
 
 export const Martellata: React.FC = () => {
   const f = useCurrentFrame();
-  const botta = quando(0, /./, 0.09) - 1; // il colpo cade sulla prima parola
-  const calma = Math.max(quando(0, /^ma$/i, 0.5), botta + 34);
-  const fine = Math.max(quando(0, /^più$|^peggio$/i, 0.75), calma + 14);
+  const {quando} = useScena();
+  const botta = quando(/./, 0.09) - 1; // il colpo cade sulla prima parola
+  const calma = Math.max(quando(/^ma$/i, 0.5), botta + 34);
+  const fine = Math.max(quando(/^più$|^peggio$/i, 0.75), calma + 14);
 
   const base: Posa = {
     ...inPiedi(285, TERRA, K), busto: 13, testa: 5,
