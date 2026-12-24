@@ -7,17 +7,21 @@ Stato: **stile approvato dall'utente il 23/12** su `21-a-o-b`; `22-tre-secondi` 
 - I dati Insights sono di **un solo video**, `01-martello`: 47% a 3 secondi, 24% a 8, 4% alla fine. `19`, `17` e `08` non sono ancora usciti: su di loro ci sono giudizi, non numeri.
 - Mancano le misure che contano per vendere: visite al profilo, commenti BOZZA, messaggi, preventivi.
 
-## Fermi a 100 visualizzazioni (24/12)
+## Fermi a 100 visualizzazioni (24/12, corretta con gli Insights)
 
-- **Instagram il primo Reel lo ha mostrato:** 91,4% dalla scheda Reel, 8,6% da Esplora. Quindi quel video non era bloccato: è stato provato su un gruppo piccolo e il 53% è uscito prima dei 3 secondi. Instagram spiega che ogni Reel va prima a un pubblico ridotto e solo i migliori passano a uno più ampio.
-- **Rischio da togliere subito:** Meta chiede l'etichetta AI per l'audio realistico generato. Senza, un Reel può perdere i consigliati finché non viene aggiunta.
-- **Metro di paragone (indicativo, studi di aziende del settore):** mediana di circa 344 visualizzazioni per account piccoli e medi. Cento è sotto.
+La prima ipotesi era il gancio: **i numeri non la confermano**.
+
+- **Il gancio tiene.** Salta entro 3 secondi il 46% (mignolo) e il 57% (martello). Socialinsider riporta una media del 65,5% per account da 1.000 a 5.000 follower.
+- **Lo stile a cartoni non è il colpevole.** I tre cartoni usciti uno alla volta fanno 112, 115 e 129. I due Reel eleganti col telefono del 13/12 ne hanno fatti 20 e 25. Pochi dati, e l'account era appena nato: non prova che i cartoni siano meglio, ma nemmeno il contrario.
+- **Il muro è lo stesso con salti diversi.** Un primo gruppo di circa 110-130 persone nella prima ora, poi zero. Manca il motivo per allargarlo: su 380 persone nessuna ha messo mi piace, commentato, condiviso o seguito.
+- **Il gruppo è fatto di sconosciuti a caso**, tutti non follower, e il video parla a chi ha un'impresa.
 
 Cosa cambia, una cosa alla volta:
-1. Etichetta AI su ogni Reel, e controllo di "Stato dell'account".
-2. Dal 24/12 formato nuovo: `22`, poi `21`. Obiettivo nostro, non ufficiale: superare il 60% a 3 secondi (il primo Reel era al 47%).
-3. **Reel in collaborazione con un'impresa vera**, con il suo permesso: la sua pagina com'è, come diventerebbe, pubblicato come Collab, così esce anche ai suoi follower. È la sola mossa che non dipende dal gruppo di prova, e lascia un caso reale da mostrare. Da approvare.
-4. Se dopo cinque Reel nuovi si resta sotto il 50% a 3 secondi: gancio girato dal vivo, con una persona vera, e grafica dopo.
+1. **Un'azione facile.** `21-a-o-b` chiede una lettera, A o B, prima di BOZZA. È la prova del 26/12: conta quanti commentano.
+2. **Un solo Reel al giorno.**
+3. **Etichetta AI** su ogni Reel: Meta la chiede per l'audio realistico generato, e senza un Reel può perdere i consigliati.
+4. **Le persone giuste:** Reel in Collab con un'impresa vera, con il suo permesso, e i video mandati nei DM alle imprese. Da approvare.
+5. Lo stile non si cambia fino al 30/12. Se anche allora nessuno commenta né condivide, si prova un video girato dal vivo con una persona vera.
 
 ## Diagnosi, in ordine di importanza
 
