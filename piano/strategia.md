@@ -7,6 +7,18 @@ Stato: **stile approvato dall'utente il 23/12** su `21-a-o-b`; `22-tre-secondi` 
 - I dati Insights sono di **un solo video**, `01-martello`: 47% a 3 secondi, 24% a 8, 4% alla fine. `19`, `17` e `08` non sono ancora usciti: su di loro ci sono giudizi, non numeri.
 - Mancano le misure che contano per vendere: visite al profilo, commenti BOZZA, messaggi, preventivi.
 
+## Fermi a 100 visualizzazioni (24/12)
+
+- **Instagram il primo Reel lo ha mostrato:** 91,4% dalla scheda Reel, 8,6% da Esplora. Quindi quel video non era bloccato: è stato provato su un gruppo piccolo e il 53% è uscito prima dei 3 secondi. Instagram spiega che ogni Reel va prima a un pubblico ridotto e solo i migliori passano a uno più ampio.
+- **Rischio da togliere subito:** Meta chiede l'etichetta AI per l'audio realistico generato. Senza, un Reel può perdere i consigliati finché non viene aggiunta.
+- **Metro di paragone (indicativo, studi di aziende del settore):** mediana di circa 344 visualizzazioni per account piccoli e medi. Cento è sotto.
+
+Cosa cambia, una cosa alla volta:
+1. Etichetta AI su ogni Reel, e controllo di "Stato dell'account".
+2. Dal 24/12 formato nuovo: `22`, poi `21`. Obiettivo nostro, non ufficiale: superare il 60% a 3 secondi (il primo Reel era al 47%).
+3. **Reel in collaborazione con un'impresa vera**, con il suo permesso: la sua pagina com'è, come diventerebbe, pubblicato come Collab, così esce anche ai suoi follower. È la sola mossa che non dipende dal gruppo di prova, e lascia un caso reale da mostrare. Da approvare.
+4. Se dopo cinque Reel nuovi si resta sotto il 50% a 3 secondi: gancio girato dal vivo, con una persona vera, e grafica dopo.
+
 ## Diagnosi, in ordine di importanza
 
 1. **Il prodotto si vede poco, e disegnato.** I primi dodici video sono tutti a cartoni e quasi tutti metafore. Chi guarda capisce il problema, non vede che siti fa Marea.

@@ -6,16 +6,16 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | Data | Video | Per chi | Leva | Stato |
 |---|---|---|---|---|
 | 23/12 | 01-martello | imprese edili | dolore, sorpresa | pronto |
-| 24/12 | 02-camino | imprese edili | assurdo, Natale | pronto |
+| 24/12 | 22-tre-secondi | chi ha già un sito | gioco a tempo, poi la spiegazione | pronto |
 | 25/12 | 03-natale | chi lavora in cantiere | affetto, da condividere | pronto |
-| 26/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | pronto |
-| 27/12 | 05-a-occhio | imprese edili | chat senza voce narrante | pronto |
-| 28/12 | 21-a-o-b | chi ha un'impresa | due siti a confronto, finale a sorpresa | pronto |
-| 29/12 | 20-quattro | chi ha un'impresa | giallo: chi ha rubato il cliente? | pronto |
-| 30/12 | 17-non-chiamato | chi ha un'impresa | domanda, racconto calmo | pronto |
+| 26/12 | 21-a-o-b | chi ha un'impresa | due siti a confronto, finale a sorpresa | pronto |
+| 27/12 | 20-quattro | chi ha un'impresa | giallo: chi ha rubato il cliente? | pronto |
+| 28/12 | 17-non-chiamato | chi ha un'impresa | domanda, racconto calmo | pronto |
+| 29/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | pronto |
+| 30/12 | 05-a-occhio | imprese edili | chat senza voce narrante | pronto |
 | 31/12 | 19-navigatore | chi ha un'impresa | il navigatore annuncia il cliente perso | pronto |
 | 01/01 | 10-proposito | artigiani | finale ribaltato | da fare |
-| 02/01 | 22-tre-secondi | chi ha già un sito | gioco a tempo, poi la spiegazione | pronto |
+| 02/01 | 18-non-esisto | chi ha un'impresa | il sito parla in prima persona | pronto |
 | 03/01 | 12-goccia | tetti e ristrutturazioni | storia in prima persona | da fare |
 | 04/01 | 13-cantina | cantine | paradosso | da fare |
 | 05/01 | 14-non-farlo | tutti | contro sé stessi | da fare |
@@ -25,8 +25,9 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 09/01 | 07-cugino | tutti | il video stesso è fatto male | pronto |
 | 10/01 | 06-trova | idraulici | gioco: trovalo in cinque secondi | pronto |
 | 11/01 | 08-mignolo | imprese edili | dolore spiegato, poi la svolta | pronto |
-| 12/01 | 18-non-esisto | chi ha un'impresa | il sito parla in prima persona | pronto |
-| 13/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
+| 12/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
+
+`02-camino` esce come **storia** il 24/12, non come Reel: dal 24/12 i Reel nuovi mostrano siti, non cartoni (vedi "Risultati").
 
 ---
 
@@ -45,7 +46,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Dito nero: chi ce l'ha avuto alzi la mano. Quella buona.
 **Storia** Ripubblica il Reel con sondaggio: "Fa più male?" → Il martello / Il cliente perso
 
-## 02-camino · 24/12
+## 02-camino · storia del 24/12
 
 **Descrizione**
 > Babbo Natale ha un'emergenza e chiama la prima impresa edile che trova.
@@ -73,7 +74,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Tagga chi oggi, finalmente, non ha gli scarponi.
 **Storia** Ripubblica il Reel senza adesivi. Oggi basta così.
 
-## 04-vernice · 26/12
+## 04-vernice · 29/12
 
 **Descrizione**
 > Il video più noioso di Instagram. Sei arrivato alla fine?
@@ -86,7 +87,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Chi è arrivato alla fine scriva "asciutta".
 **Storia** Barra con l'emoji: "Quanto sei paziente?"
 
-## 05-a-occhio · 27/12
+## 05-a-occhio · 30/12
 
 **Descrizione**
 > "Così, a occhio." Tre parole che ogni impresa edile conosce.
@@ -184,7 +185,7 @@ Il lavoro vero resta. Il resto lo fa il sito. Commenta: BOZZA!
 **Commento da fissare** Qual è la domanda a cui rispondi più spesso?
 **Storia** Domanda aperta: "Cosa vuoi fare di meno quest'anno?"
 
-## 11-cane · 13/01
+## 11-cane · 12/01
 
 **Copione**
 ```
@@ -317,7 +318,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Da dove arriva l'ultimo cliente che hai preso?
 **Storia** Domanda aperta: "Come ti trovano i clienti oggi?"
 
-## 17-non-chiamato · 30/12
+## 17-non-chiamato · 28/12
 
 **Descrizione**
 > Scrivimi BOZZA in privato: ti preparo la bozza del tuo sito, gratis.
@@ -330,7 +331,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Cerca il nome della tua impresa su Google. Cosa trovi? Scrivilo qui.
 **Storia** Sondaggio: "Se cerco la tua impresa, trovo un sito?" Sì / No
 
-## 18-non-esisto · 12/01
+## 18-non-esisto · 02/01
 
 **Descrizione**
 > Commenta BOZZA e lo faccio nascere. La prima bozza è gratis.
@@ -358,7 +359,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Storia** Ripubblica il Reel con la scritta "Tra 200 metri..." e il sondaggio: "I clienti ti trovano?" Sì / Ricalcolo
 **Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Percorso ricalcolato, ti scrivo in privato" e manda subito il messaggio.
 
-## 20-quattro · 29/12
+## 20-quattro · 27/12
 
 **Descrizione**
 > Commenta BOZZA e riempiamo quel posto vuoto. La prima bozza è gratis.
@@ -372,7 +373,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Storia** Ripubblica il Reel con la scritta "Chi è stato?" e il quiz: "Il concorrente / Il prezzo / La sfortuna / Il quarto"
 **Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Caso riaperto, ti scrivo in privato" e manda subito il messaggio.
 
-## 21-a-o-b · 28/12
+## 21-a-o-b · 26/12
 
 **Descrizione**
 > Commenta BOZZA e ti mostro come sarebbe il sito della tua impresa. Gratis.
@@ -388,7 +389,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Storia** Ripubblica il Reel con il sondaggio: "Tu quale chiami?" → A / B
 **Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Ti scrivo adesso" e in privato chiedi nome dell'impresa, mestiere e zona.
 
-## 22-tre-secondi · 02/01
+## 22-tre-secondi · 24/12
 
 **Descrizione**
 > Commenta BOZZA e ti mostro come sarebbe il sito della tua impresa. Gratis.
@@ -407,3 +408,4 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 ## Risultati
 
 - 23/12, 01-martello, primi dati dopo la pubblicazione: resta circa il 47% a 3 secondi, il 42% a 5, il 24% a 8, il 4% alla fine. Origine: Tab Reels 91,4%, Esplora 8,6%.
+- 24/12, l'utente riferisce che i Reel restano fermi a circa 100 visualizzazioni. Manca il dettaglio per singolo video.
