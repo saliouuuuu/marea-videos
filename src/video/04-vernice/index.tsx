@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import type {DefVideo} from '../../Video';
-import {Ombra, P, Posa, Stickman, inPiedi, oscilla, posa} from '../../componenti/Stickman';
+import {Ombra, P, Posa, Raggi, Stickman, inPiedi, oscilla, posa, salta} from '../../componenti/Stickman';
 import {scenaFinale} from '../../scene/comuni';
 import {useScena} from '../../tempi';
 import {C, FONT, H, W, esce, molla, va} from '../../tema';
@@ -184,6 +184,59 @@ const Squilla: React.FC = () => {
   );
 };
 
+const COLORI = [C.arancio, C.rosso, '#F2C14E', C.crema, '#7FB069'];
+/** Chi è arrivato fin qui ha vinto la scommessa: secchio d'oro, coriandoli e vernice asciutta. */
+const Vinto: React.FC = () => {
+  const f = useCurrentFrame();
+  const {quando} = useScena();
+  const vinto = quando(/^vinto/i, 0.32);
+  const clienti = quando(/^clienti/i, 0.78);
+  const largo = va(f, vinto - 4, vinto + 8, 1.75, 1, esce);
+  const su = f >= vinto;
+  const salto = su && f < vinto + 34 ? salta(f - vinto, 17, 70) : 0;
+  const base: Posa = {...inPiedi(390, TERRA, 1.3)};
+  const p = posa(f, {...base, testa: -4}, [
+    [vinto - 4, {testa: 4}],
+    [vinto + 6, {testa: 0, manoS: [286, 1046], manoD: [494, 1046]}, molla],
+  ]);
+  // Il cliente aspetta poco: guarda l'ora e scappa.
+  const fuga = va(f, clienti, clienti + 24, 0, 1, (n) => n * n);
+  const corre = f >= clienti;
+  const cx = va(f, vinto + 14, vinto + 28, 1230, 815, esce) + fuga * 560;
+  const passo = corre ? Math.sin(f / 1.5) * 74 : 0;
+  const c: Posa = {
+    ...inPiedi(cx, TERRA, 1.15), busto: corre ? 14 : 0,
+    piedeS: [cx - 40 + passo, TERRA - Math.max(0, passo) * 0.5], piedeD: [cx + 40 - passo, TERRA - Math.max(0, -passo) * 0.5],
+    manoS: [cx - (corre ? 100 - passo : 88), TERRA - (corre ? 330 : 350)], manoD: [cx + (corre ? 100 + passo * 0.6 : 66), TERRA - (corre ? 330 : 236)],
+  };
+  return (
+    <AbsoluteFill style={{background: VERNICE}}>
+      <AbsoluteFill style={{transform: `scale(${largo})`, transformOrigin: '36% 68%'}}>
+        <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute', overflow: 'visible'}}>
+          <Parete f={f + 190} />
+          {su && <rect x={0} y={500} width={W * va(f, vinto, vinto + 14, 0, 1, esce)} height={TERRA - 500} fill={VERNICE} />}
+          <Pavimento />
+          {su && <Raggi x={390} y={930 - salto} r={150 + oscilla(f, 12, 14)} lungo={64} n={16} colore="#FFF1C4" spesso={16} />}
+          <Ombra x={390} y={TERRA + 14} r={140 - salto * 0.5} />
+          <g transform={`translate(0 ${-salto})`}>
+            <Stickman p={p} k={1.3} faccia={su ? 'felice' : 'sorpreso'} gomiti={su ? [-1, 1] : [1, -1]} />
+            {su && <Secchio x={390} y={1040} k={1.3 * va(f, vinto, vinto + 9, 0, 1, molla)} colore="#F2C14E" />}
+          </g>
+          {f > vinto + 12 && cx < 1300 && <><Ombra x={cx} y={TERRA + 14} r={120} /><Stickman p={c} k={1.15} tipo="cliente" faccia={corre ? 'triste' : 'concentrato'} sguardo={corre ? [1, 0] : [-0.8, 0.9]} gomiti={corre ? [1, -1] : [1, 1]} /></>}
+          {corre && fuga < 1 && [0, 1, 2].map((i) => <path key={i} d={`M${cx - 150 - i * 22} ${1330 + i * 96}h${-90 - i * 24}`} {...contorno} strokeWidth={12} />)}
+          {su && Array.from({length: 46}, (_, i) => {
+            const t = f - vinto - (i % 5), a = (i * 137.5 * Math.PI) / 180, v = 16 + ((i * 53) % 22);
+            if (t < 0) return null;
+            const x = 390 + Math.cos(a) * v * t * 0.8, y = 900 + Math.sin(a) * v * t * 0.55 - 16 * t + 0.62 * t * t;
+            return y > 1750 ? null : <rect key={i} x={-11} y={-16} width={22} height={32} rx={4} fill={COLORI[i % 5]} transform={`translate(${x} ${y}) rotate(${i * 40 + t * 15}) scale(1 ${Math.cos(t / 3 + i)})`} />;
+          })}
+        </svg>
+      </AbsoluteFill>
+      {su && <div style={{transform: `scale(${va(f, vinto, vinto + 9, 0.8, 1, molla)})`, transformOrigin: '540px 700px'}}><Barra y={560} valore={va(f, vinto, vinto + 16, 13, 100)} /></div>}
+    </AbsoluteFill>
+  );
+};
+
 export const vernice: DefVideo = {
   id: '04-vernice',
   voce,
@@ -206,6 +259,13 @@ export const vernice: DefVideo = {
         {da: q(/quello/i, 0.6), nome: 'squillo', volume: 0.1},
         {da: q(/quello/i, 0.6) + 7, nome: 'pop', volume: 0.38},
       ],
+    },
+    {
+      C: Vinto,
+      suoni: (q) => {
+        const vinto = q(/^vinto/i, 0.32);
+        return [{da: vinto, nome: 'ding', volume: 0.28}, {da: vinto + 1, nome: 'pop', volume: 0.35}, {da: q(/^clienti/i, 0.78), nome: 'giu', volume: 0.16}];
+      },
     },
     scenaFinale(),
   ],

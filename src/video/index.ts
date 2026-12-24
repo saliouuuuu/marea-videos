@@ -12,6 +12,7 @@ import {navigatore} from './19-navigatore';
 import {quattro} from './20-quattro';
 import {aOB} from './21-a-o-b';
 import {treSecondi} from './22-tre-secondi';
+import {traduttore} from './23-traduttore';
 
 /** Ogni video nuovo si aggiunge qui. */
-export const VIDEO = [martello, camino, natale, vernice, aOcchio, trova, cugino, mignolo, nonChiamato, nonEsisto, navigatore, quattro, aOB, treSecondi];
+export const VIDEO = [martello, camino, natale, vernice, aOcchio, trova, cugino, mignolo, nonChiamato, nonEsisto, navigatore, quattro, aOB, treSecondi, traduttore];

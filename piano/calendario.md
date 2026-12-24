@@ -10,22 +10,23 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 23/12 | 08-mignolo | imprese edili | dolore spiegato, poi la svolta | pubblicato |
 | 23/12 | 17-non-chiamato | chi ha un'impresa | domanda, racconto calmo | pubblicato |
 | 24/12 | 20-quattro | chi ha un'impresa | giallo: chi ha rubato il cliente? | pubblicato (alle 10:51: oggi nessun altro Reel) |
-| 25/12 | 03-natale | chi lavora in cantiere | affetto, da condividere | pronto |
-| 26/12 | 21-a-o-b | chi ha un'impresa | due siti a confronto, finale a sorpresa | pronto |
-| 27/12 | 22-tre-secondi | chi ha già un sito | gioco a tempo, poi la spiegazione | pronto |
-| 28/12 | 19-navigatore | chi ha un'impresa | il navigatore annuncia il cliente perso | pronto |
-| 29/12 | 04-vernice | imbianchini, edili | sfida a chi guarda | pronto |
-| 30/12 | 05-a-occhio | imprese edili | chat senza voce narrante | pronto |
-| 31/12 | 18-non-esisto | chi ha un'impresa | il sito parla in prima persona | pronto |
+| 25/12 | 03-natale | chi lavora in cantiere | affetto, da mandare a chi non stacca mai | pronto |
+| 26/12 | 23-traduttore | chi ha un'impresa | comico: cosa dice il cliente e cosa vuol dire | pronto |
+| 27/12 | 21-a-o-b | chi ha un'impresa | due siti a confronto, finale a sorpresa | pronto |
+| 28/12 | 22-tre-secondi | chi ha già un sito | gioco a tempo, poi la spiegazione | pronto |
+| 29/12 | 19-navigatore | chi ha un'impresa | il navigatore annuncia il cliente perso | pronto |
+| 30/12 | 04-vernice | imbianchini, edili | sfida a chi guarda, con premio finale | pronto |
+| 31/12 | 05-a-occhio | imprese edili | chat senza voce, poi la soluzione | pronto |
 | 01/01 | 10-proposito | artigiani | finale ribaltato | da fare |
-| 02/01 | 07-cugino | tutti | il video stesso è fatto male | pronto |
-| 03/01 | 12-goccia | tetti e ristrutturazioni | storia in prima persona | da fare |
-| 04/01 | 13-cantina | cantine | paradosso | da fare |
-| 05/01 | 14-non-farlo | tutti | contro sé stessi | da fare |
+| 02/01 | 18-non-esisto | chi ha un'impresa | il sito parla in prima persona | pronto |
+| 03/01 | 07-cugino | tutti | il video stesso è fatto male | pronto |
+| 04/01 | 12-goccia | tetti e ristrutturazioni | storia in prima persona | da fare |
+| 05/01 | 13-cantina | cantine | paradosso | da fare |
 | 06/01 | 15-cavallo | maneggi | comico assurdo | da fare |
-| 07/01 | 16-secchio | imprese edili | metafora visiva | da fare |
-| 08/01 | 09-dieci-secondi | tutti | gioco interattivo | da fare |
-| 09/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
+| 07/01 | 14-non-farlo | tutti | contro sé stessi | da fare |
+| 08/01 | 16-secchio | imprese edili | metafora visiva | da fare |
+| 09/01 | 09-dieci-secondi | tutti | gioco interattivo | da fare |
+| 10/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
 
 `02-camino` esce come **storia** il 24/12, non come Reel. **Un solo Reel al giorno**: il secondo pubblicato a due ore dal primo si è fermato a 36.
 
@@ -68,33 +69,33 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 >
 > Solo un augurio a chi passa l'anno a costruire le case degli altri. Buon Natale.
 >
-> Mandalo a qualcuno che lavora in cantiere.
+> Mandalo a uno che non stacca mai. Nemmeno oggi.
 
 **Hashtag** #buonnatale #cantiere #muratore #ediliziaitaliana
-**Commento da fissare** Tagga chi oggi, finalmente, non ha gli scarponi.
+**Commento da fissare** Chi conosci che oggi risponde ancora al telefono di lavoro? Taggalo.
 **Storia** Ripubblica il Reel senza adesivi. Oggi basta così.
 
-## 04-vernice · 29/12
+## 04-vernice · 30/12
 
 **Descrizione**
-> Il video più noioso di Instagram. Sei arrivato alla fine?
+> Il video più noioso di Instagram. Se arrivi alla fine, scrivi "asciutta" nei commenti.
 >
 > Tu hai pazienza. Chi cerca un imbianchino o un'impresa edile no: se non trova te, chiama un altro.
 >
-> Realizzo siti web per imprese. Prima la bozza, gratis. Scrivimi BOZZA in privato.
+> Realizzo siti web per imprese. Commenta BOZZA: il tuo te lo mostro prima, gratis.
 
 **Hashtag** #imbianchino #impresaedile #cantiere #sitiweb
 **Commento da fissare** Chi è arrivato alla fine scriva "asciutta".
 **Storia** Barra con l'emoji: "Quanto sei paziente?"
 
-## 05-a-occhio · 30/12
+## 05-a-occhio · 31/12
 
 **Descrizione**
 > "Così, a occhio." Tre parole che ogni impresa edile conosce.
 >
 > Un sito web fatto bene fa le domande al posto tuo: metri, foto, zona. Tu fai il preventivo.
 >
-> Prima vedi la bozza, gratis. Scrivimi BOZZA in privato. Mandalo a chi riceve questi messaggi.
+> Commenta BOZZA e ti mostro come sarebbe il tuo. Gratis. Mandalo a chi riceve questi messaggi.
 
 **Hashtag** #ristrutturazionebagno #impresaedile #preventivo #muratore
 **Commento da fissare** Il messaggio più assurdo che vi ha mandato un cliente? (senza nomi)
@@ -115,14 +116,14 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Chi l'ha trovato? Scrivi il colore del casco.
 **Storia** Sondaggio: "Trovato in 5 secondi?" Sì / Neanche per sogno
 
-## 07-cugino · 02/01
+## 07-cugino · 03/01
 
 **Descrizione**
 > Muratore a testa in giù, logo da mettere, una papera. Però era gratis.
 >
 > Un video fatto male fa ridere. Un sito fatto male no: chi lo apre lo chiude, e chiama un altro.
 >
-> Realizzo siti web per imprese e artigiani. Prima ti mostro la bozza, gratis. Scrivimi BOZZA in privato. Mandalo a tuo cugino, con affetto.
+> Realizzo siti web per imprese e artigiani. Commenta BOZZA: prima lo vedi, gratis. E manda il video a tuo cugino, con affetto.
 
 **Hashtag** #sitiweb #impresaedile #artigiani #piccoleimprese
 **Commento da fissare** Quanti errori hai contato? Tagga il cugino.
@@ -143,7 +144,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Fa più male il mignolo sullo spigolo o la martellata sul dito?
 **Storia** Sondaggio: "Cosa fa più male?" Mignolo sullo spigolo / Cliente perso
 
-## 09-dieci-secondi · 08/01
+## 09-dieci-secondi · 09/01
 
 **Copione**
 ```
@@ -185,7 +186,7 @@ Il lavoro vero resta. Il resto lo fa il sito. Commenta: BOZZA!
 **Commento da fissare** Qual è la domanda a cui rispondi più spesso?
 **Storia** Domanda aperta: "Cosa vuoi fare di meno quest'anno?"
 
-## 11-cane · 09/01
+## 11-cane · 10/01
 
 **Copione**
 ```
@@ -206,7 +207,7 @@ Fagli vedere dove dorme. Commenta: BOZZA!
 **Commento da fissare** Il vostro cane quante stelle pretende?
 **Storia** Foto di un cane (tuo o di un amico) con sondaggio: "Tre stelle o cinque?"
 
-## 12-goccia · 03/01
+## 12-goccia · 04/01
 
 **Copione**
 ```
@@ -227,7 +228,7 @@ Domani mattina chiamo lui. Potevi essere tu. Commenta: BOZZA!
 **Commento da fissare** La chiamata più tardi che avete ricevuto: a che ora?
 **Storia** Sondaggio: "Alle 23 rispondi?" → Sempre / Dipende da quanto piove
 
-## 13-cantina · 04/01
+## 13-cantina · 05/01
 
 **Copione**
 ```
@@ -248,7 +249,7 @@ Fagli trovare il cancello. Commenta: BOZZA!
 **Commento da fissare** La cantina che nessuno conosce e meriterebbe: quale?
 **Storia** Domanda aperta: "Consigliami una cantina piccola"
 
-## 14-non-farlo · 05/01
+## 14-non-farlo · 07/01
 
 **Copione**
 ```
@@ -297,7 +298,7 @@ Mettili su un sito, e lascia il cavallo al suo lavoro. Commenta: BOZZA!
 Noleggio attrezzature ("Hai appena noleggiato un escavatore al buio"), location per eventi (gli sposi arrivano nel posto sbagliato), fattoria didattica (la mucca fa la guida), quiz "quale dei due muri è storto?", "Costruisco un sito come una casa" in 20 secondi.
 Clienti veri e lavori reali solo con il loro permesso.
 
-## 16-secchio · 07/01
+## 16-secchio · 08/01
 
 **Copione**
 ```
@@ -331,7 +332,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Cerca il nome della tua impresa su Google. Cosa trovi? Scrivilo qui.
 **Storia** Sondaggio: "Se cerco la tua impresa, trovo un sito?" Sì / No
 
-## 18-non-esisto · 31/12
+## 18-non-esisto · 02/01
 
 **Descrizione**
 > Commenta BOZZA e lo faccio nascere. La prima bozza è gratis.
@@ -345,7 +346,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Storia** Ripubblica il Reel con la scritta "Lui non esiste ancora" e il sondaggio: "Lo facciamo nascere?" Sì / Certo
 **Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Sta nascendo, ti scrivo in privato" e manda subito il messaggio.
 
-## 19-navigatore · 28/12
+## 19-navigatore · 29/12
 
 **Descrizione**
 > Commenta BOZZA e ricalcoliamo il percorso. La prima bozza è gratis.
@@ -373,7 +374,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Storia** Ripubblica il Reel con la scritta "Chi è stato?" e il quiz: "Il concorrente / Il prezzo / La sfortuna / Il quarto"
 **Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Caso riaperto, ti scrivo in privato" e manda subito il messaggio.
 
-## 21-a-o-b · 26/12
+## 21-a-o-b · 27/12
 
 **Descrizione**
 > A o B? Scrivi solo la lettera nei commenti.
@@ -391,7 +392,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Storia** Ripubblica il Reel con il sondaggio: "Tu quale chiami?" → A / B
 **Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Ti scrivo adesso" e in privato chiedi nome dell'impresa, mestiere e zona.
 
-## 22-tre-secondi · 27/12
+## 22-tre-secondi · 28/12
 
 **Descrizione**
 > Commenta BOZZA e ti mostro come sarebbe il sito della tua impresa. Gratis.
@@ -406,6 +407,23 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Qual è la prima frase sul tuo sito? Scrivila qui sotto, oppure commenta BOZZA.
 **Storia** Ripubblica il Reel con il box domande: "Che lavoro fai, in tre parole?"
 **Dopo la pubblicazione** Chi scrive la sua frase è un contatto: rispondi con una versione più chiara (mestiere e città) e proponi la bozza.
+
+## 23-traduttore · 26/12
+
+**Descrizione**
+> Qual è la frase peggiore che ti ha detto un cliente? Scrivila qui sotto, la traduco io.
+>
+> "È un lavoretto di cinque minuti." Porta il pigiama.
+> "Ci penso e ti faccio sapere." Addio.
+>
+> La peggiore però è "ti ho cercato online". Se vuoi farti trovare, commenta BOZZA: il tuo sito te lo mostro prima, gratis.
+>
+> Persone e imprese inventate.
+
+**Hashtag** #impresaedile #artigiani #muratore #sitiweb
+**Commento da fissare** Comincio io: "Mio cugino me lo fa a metà." Traduzione: poi ti richiamo per rifarlo. La tua?
+**Storia** Ripubblica il Reel con il box domande: "Scrivimi una frase da cliente, te la traduco"
+**Dopo la pubblicazione** Le foto sono realistiche e fatte con l'AI: accendi l'etichetta AI. Rispondi a ogni frase con una traduzione: ogni risposta è un commento in più e un contatto aperto.
 
 ## Risultati
 

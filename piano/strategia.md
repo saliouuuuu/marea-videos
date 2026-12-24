@@ -17,7 +17,8 @@ La prima ipotesi era il gancio: **i numeri non la confermano**.
 - **Il gruppo è fatto di sconosciuti a caso**, tutti non follower, e il video parla a chi ha un'impresa.
 
 Cosa cambia, una cosa alla volta:
-1. **Un'azione facile.** `21-a-o-b` chiede una lettera, A o B, prima di BOZZA. È la prova del 26/12: conta quanti commentano.
+1. **Un'azione facile.** `23-traduttore` (26/12) chiede la frase peggiore sentita da un cliente, `21-a-o-b` (27/12) una lettera, A o B. BOZZA viene dopo. Conta quanti commentano.
+   I video già pronti sono stati rifatti il 24/12 con lo stesso criterio: `03-natale` e `07-cugino` chiedono di mandarlo a qualcuno, `04-vernice` dà un premio a chi arriva in fondo, e tutti dicono "Commenta BOZZA", mai "Scrivimi".
 2. **Un solo Reel al giorno.**
 3. **Etichetta AI** su ogni Reel: Meta la chiede per l'audio realistico generato, e senza un Reel può perdere i consigliati.
 4. **Le persone giuste:** Reel in Collab con un'impresa vera, con il suo permesso, e i video mandati nei DM alle imprese. Da approvare.

@@ -22,6 +22,9 @@ export const Finale: React.FC<PropFinale> = ({cappello, cerotto, omino}) => {
   // Il primo video, già pubblicato, dice "Scrivimi": la scritta segue la voce.
   const verbo = quando(/scriv/i, -1) < 0 ? 'Commenta' : 'Scrivimi';
   const sale = va(f, scrivimi - 6, scrivimi + 8, 0, 1);
+  // Se la voce dice "gratis" dopo l'invito, si attacca un bollino alla scritta.
+  const gratis = quando(/^gratis/i, -1, true);
+  const bollino = gratis > bozza ? va(f, gratis, gratis + 9, 0, 1, molla) : 0;
   const lettere = Math.round(va(f, bozza - 1, bozza + 9, 0, 5, (n) => n));
   const battito = f > bozza + 16 ? 1 + Math.max(0, Math.sin(((f - bozza - 16) / 24) * Math.PI * 2)) * 0.025 : 1;
 
@@ -56,6 +59,7 @@ export const Finale: React.FC<PropFinale> = ({cappello, cerotto, omino}) => {
             {'BOZZA'.slice(0, lettere) || ' '}
           </div>
           <svg width={90} height={64} viewBox="0 0 90 64" style={{position: 'absolute', left: 325, bottom: -54}}><path d="M0 0H90L45 60Z" fill={C.nero} /></svg>
+          {bollino > 0 && <div style={{position: 'absolute', right: -26, top: -66, padding: '12px 26px 16px', borderRadius: 30, background: C.rosso, color: C.bianco, fontSize: 62, fontWeight: 900, lineHeight: 1, letterSpacing: '-0.02em', transform: `rotate(${8 + (1 - bollino) * 30}deg) scale(${bollino})`}}>Gratis!</div>}
         </div>
       </div>
     </AbsoluteFill>

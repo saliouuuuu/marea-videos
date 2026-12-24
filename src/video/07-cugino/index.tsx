@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import type {DefVideo} from '../../Video';
+import {Aereo} from '../../componenti/Aereo';
 import {Martello, Ombra, Posa, Raggi, Stickman, inPiedi, oscilla, posa, salta} from '../../componenti/Stickman';
 import {Papera} from '../../componenti/Papera';
 import {scenaFinale} from '../../scene/comuni';
@@ -232,10 +233,16 @@ const Pranzo: React.FC = () => {
   const f = useCurrentFrame();
   const {quando} = useScena();
   const pranzo = quando(/^pranzo/i, 0.5) - 10;
+  const manda = quando(/^mandagli/i, 0.2);
+  // L'aereo di carta parte dalla mano, fa il giro della morte e se ne va dal cugino.
+  const t = va(f, manda, manda + 42, 0, 1, (n) => n);
+  const volo = (q: number) => [370 + q * 940, 1540 - q * 330 - Math.sin(q * Math.PI * 2) * 90 + Math.cos(q * Math.PI * 4) * 40];
+  const [ax, ay] = volo(t), [bx, by] = volo(t + 0.02);
   return (
     <AbsoluteFill>
       <fine.C />
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        {f >= manda && t < 1 && <Aereo x={ax} y={ay} gira={(Math.atan2(by - ay, bx - ax) * 180) / Math.PI} k={va(f, manda, manda + 6, 0.4, 1.25)} />}
         {f >= pranzo && <Papera x={va(f, pranzo, pranzo + 18, 1250, 860, esce)} y={1800 - (f < pranzo + 18 ? salta(f - pranzo, 9, 60) : 0)} k={1.5} specchio gira={oscilla(f, 4, 26)} />}
       </svg>
     </AbsoluteFill>
@@ -280,6 +287,6 @@ export const cugino: DefVideo = {
         {da: q(/^piace/i, 0.65), nome: 'ding', volume: 0.24},
       ],
     },
-    {...fine, C: Pranzo, suoni: (q, d) => [...(fine.suoni?.(q, d) ?? []), {da: q(/^pranzo/i, 0.5) - 4, nome: 'boing', volume: 0.16}]},
+    {...fine, C: Pranzo, suoni: (q, d) => [...(fine.suoni?.(q, d) ?? []), {da: q(/^mandagli/i, 0.2), nome: 'onda', volume: 0.2}, {da: q(/^pranzo/i, 0.5) - 4, nome: 'boing', volume: 0.16}]},
   ],
 };

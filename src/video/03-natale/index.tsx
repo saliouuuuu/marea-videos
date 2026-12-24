@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import type {DefVideo} from '../../Video';
+import {Aereo} from '../../componenti/Aereo';
 import {Scritta, Simbolo} from '../../componenti/Logo';
 import {Neve} from '../../componenti/Neve';
 import {Ombra, P, Raggi, Stickman, inPiedi, oscilla, posa, salta} from '../../componenti/Stickman';
@@ -149,9 +150,8 @@ const Finestra: React.FC<{x: number; y: number; w?: number; h?: number; q: numbe
 
 const LeCase: React.FC = () => {
   const f = useCurrentFrame();
-  const {quando, durata} = useScena();
+  const {quando} = useScena();
   const natale = quando(/natale/i, 0.15);
-  const logo = durata - CODA + 14;
   const luce = (n: number) => va(f, natale + n * 6, natale + n * 6 + 5, 0, 1);
   const omino = (x: number, corpo: string, ritardo: number, dentro: 1 | -1) => {
     const p = posa(f, inPiedi(x, 1240, 0.8), [
@@ -192,9 +192,73 @@ const LeCase: React.FC = () => {
         <path d={`M-20 1720H1100V1980H-20Z`} fill={C.bianco} {...contorno} strokeWidth={10} />
         <Neve n={46} />
       </svg>
-      <div style={{position: 'absolute', left: 0, width: W, top: 300, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26, opacity: va(f, logo, logo + 2, 0, 1, entra)}}>
-        <Simbolo f={f - logo} larghezza={430} />
-        <Scritta f={f - logo - 12} larghezza={520} />
+    </AbsoluteFill>
+  );
+};
+
+/** Quello che non stacca nemmeno a tavola: gli arriva il video, sotto forma di aereo di carta. */
+const NonStacca: React.FC = () => {
+  const f = useCurrentFrame();
+  const {quando, durata} = useScena();
+  const parte = quando(/^mandalo/i, 0.2);
+  const arriva = Math.max(quando(/^stacca/i, 0.45), parte + 20);
+  const logo = durata - CODA + 14;
+  const t = va(f, parte, arriva, 0, 1, (n) => n);
+  // L'aereo sale da dove si tocca "condividi" e si pianta nel casco.
+  const via = (q: number): P => [900 * (1 - q) ** 2 + 2 * 1090 * q * (1 - q) + 482 * q * q, 1900 * (1 - q) ** 2 + 2 * 640 * q * (1 - q) + 972 * q * q];
+  const [ax, ay] = via(t), [bx, by] = via(Math.min(1, t + 0.02));
+  const gira = t < 0.98 ? (Math.atan2(by - ay, bx - ax) * 180) / Math.PI : 118;
+  const colpo = f >= arriva ? Math.exp(-(f - arriva) / 5) * Math.cos((f - arriva) * 1.1) : 0;
+  const lavora = f < arriva;
+  const liscia = lavora ? oscilla(f, 74, 17) : 0;
+  const base = inPiedi(400, 1790, 1.5);
+  const p = posa(f, {...base, busto: 7, manoS: [270, 1392], manoD: [660, 1196]}, [
+    [arriva, {}],
+    [arriva + 5, {busto: -5, testa: -12, manoD: [690, 1120], manoS: [230, 1330]}, esce],
+    [arriva + 24, {}],
+    [arriva + 34, {busto: 0, testa: 0, manoS: [190, 960], manoD: [612, 960]}, molla],
+  ]);
+  const mano: P = [p.manoD[0] + liscia, p.manoD[1] - Math.abs(liscia) * 0.25];
+  const posata = f >= arriva + 24;
+  return (
+    <AbsoluteFill style={{background: '#EBC9A4'}}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        {Array.from({length: 12}, (_, i) => <rect key={i} x={i * 92 - 10} y={0} width={44} height={H} fill="#E3BA8F" />)}
+        <path d="M-20 676Q270 776 540 706T1100 686" fill="none" {...contorno} strokeWidth={7} opacity={0.9} />
+        {Array.from({length: 12}, (_, i) => {
+          const x = 30 + i * 93, y = 720 + Math.sin(i * 0.9 + 0.6) * 24;
+          return <circle key={i} cx={x} cy={y + 12} r={17} fill={(i + Math.floor(f / 7)) % 3 ? LUCI[i % 4] : '#F6E7CF'} {...contorno} strokeWidth={6} />;
+        })}
+        <g transform={`translate(${colpo * -10} ${colpo * 8})`}>
+          <Stickman p={{...p, manoD: mano}} k={1.5} faccia={lavora ? 'concentrato' : posata ? 'felice' : 'sorpreso'} sguardo={lavora ? [0.8, 0.8] : [0, -1]} gomiti={posata ? [1, -1] : [1, 1]} casco={{su: Math.max(0, colpo) * 16, gira: colpo * 9}} />
+        </g>
+        <path d="M-20 1440H1100V1980H-20Z" fill={C.bianco} {...contorno} strokeWidth={11} />
+        <path d="M-20 1440H1100V1500Q1053 1548 1006 1500T912 1500T818 1500T724 1500T630 1500T536 1500T442 1500T348 1500T254 1500T160 1500T66 1500T-28 1500Z" fill={C.rosso} {...contorno} strokeWidth={9} />
+        <g transform="translate(330 1700)" {...contorno} strokeWidth={9}>
+          <ellipse rx={190} ry={62} fill={C.crema} /><ellipse cy={-4} rx={136} ry={40} fill={C.bianco} strokeWidth={5} />
+          <path d="M-86 -14L-52 -42H96L74 -14Z" fill="#E2866A" /><path d="M-86 -14H74V30H-86Z" fill="#CF6A4B" /><path d="M74 -14L96 -42V4L74 30Z" fill="#B4573B" />
+          <path d="M-256 70V-30M-280 -70V-30H-232V-70M-256 -70V-30" fill="none" /><path d="M252 70V-10L234 -20Q230 -66 252 -76Z" fill="#C9CEC4" />
+        </g>
+        <g transform="translate(700 1440)" {...contorno} strokeWidth={10}>
+          <ellipse cx={0} cy={4} rx={190} ry={20} fill={C.crema} />
+          <path d="M-118 0L-132 -128H132L118 0Z" fill="#7C4A2A" />
+          {[-88, -44, 0, 44, 88].map((x) => <path key={x} d={`M${x * 1.1} -124L${x} -4`} strokeWidth={5} opacity={0.6} />)}
+          <path d="M-140 -122Q-160 -226 0 -232Q160 -226 140 -122Q70 -100 0 -112Q-70 -100 -140 -122Z" fill="#D79A55" />
+          <path d={`M-138 -150Q-140 -226 0 -232Q140 -226 138 -150Q104 -${lavora ? 118 : 128} 74 -152Q38 -112 4 -150Q-34 -114 -70 -152Q-104 -120 -138 -150Z`} fill="#B9BDB6" />
+        </g>
+        {!posata ? (
+          <g transform={`translate(${mano[0]} ${mano[1]}) rotate(${lavora ? liscia * 0.1 : -20})`} {...contorno} strokeWidth={8}>
+            <path d="M0 -4L34 20" strokeWidth={26} /><path d="M0 -4L34 20" stroke={C.legno} strokeWidth={12} /><path d="M30 14L160 26L44 52Z" fill="#C9CEC4" />
+          </g>
+        ) : (
+          <g transform="translate(905 1440) rotate(4)" {...contorno} strokeWidth={8}><path d="M-60 -14L-20 -14" strokeWidth={24} /><path d="M-60 -14L-20 -14" stroke={C.legno} strokeWidth={11} /><path d="M-26 -28L96 -6L-26 0Z" fill="#C9CEC4" /></g>
+        )}
+        {f >= parte && <Aereo x={t < 1 ? ax : 400 + Math.sin((p.busto * Math.PI) / 180) * 354 + 42 + colpo * -10} y={ay} gira={gira} k={va(f, parte, parte + 8, 1.7, 1.05)} />}
+        {f >= arriva && f < arriva + 11 && <Raggi x={440} y={1010} r={va(f, arriva, arriva + 10, 110, 190, esce)} lungo={48} n={8} da={-90} arco={180} colore={C.arancio} spesso={14} />}
+      </svg>
+      <div style={{position: 'absolute', left: 0, width: W, top: 296, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 20, opacity: va(f, logo, logo + 2, 0, 1, entra)}}>
+        <Simbolo f={f - logo} larghezza={330} />
+        <Scritta f={f - logo - 12} larghezza={400} />
       </div>
     </AbsoluteFill>
   );
@@ -219,6 +283,13 @@ export const natale: DefVideo = {
         ];
       },
     },
-    {C: LeCase, suoni: (q, durata) => [{da: q(/natale/i, 0.15), nome: 'ding', volume: 0.2}, {da: durata - CODA + 14, nome: 'pop', volume: 0.3}]},
+    {C: LeCase, suoni: (q) => [{da: q(/natale/i, 0.15), nome: 'ding', volume: 0.2}]},
+    {
+      C: NonStacca,
+      suoni: (q, durata) => {
+        const parte = q(/^mandalo/i, 0.2), arriva = Math.max(q(/^stacca/i, 0.45), parte + 20);
+        return [{da: parte, nome: 'onda', volume: 0.2}, {da: arriva, nome: 'colpo', volume: 0.22}, {da: arriva + 1, nome: 'boing', volume: 0.2}, {da: durata - CODA + 14, nome: 'pop', volume: 0.3}];
+      },
+    },
   ],
 };

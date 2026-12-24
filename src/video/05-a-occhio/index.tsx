@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import type {DefVideo, Suono} from '../../Video';
-import {Ombra, Stickman, inPiedi, oscilla} from '../../componenti/Stickman';
+import {Ombra, Posa, Stickman, inPiedi, oscilla, posa} from '../../componenti/Stickman';
 import {scenaFinale} from '../../scene/comuni';
 import {useScena} from '../../tempi';
 import {C, FONT, H, W, esce, molla, va} from '../../tema';
@@ -179,14 +179,21 @@ const Modulo: React.FC = () => {
     {nome: 'Foto', da: Math.max(quando(/^foto/i, 0.7), metri + 6)},
     {nome: 'Zona', da: Math.max(quando(/^zona/i, 0.8), metri + 12)},
   ];
-  const su = va(f, 0, 12, 60, 0, molla);
-  const p = {...inPiedi(540, 1830, 1.15), manoS: [380, 1246 + su] as [number, number], manoD: [700, 1246 + su] as [number, number]};
+  // "Eh, lo so": prima è lì che si gratta il casco, poi tira su il sito.
+  const sito = quando(/^domande/i, 0.4);
+  const su = va(f, sito, sito + 13, 1420, 0, molla);
+  const p = posa(f, {...inPiedi(540, 1830, 1.15), manoD: [640, 1330], testa: 7}, [
+    [sito - 4, {}],
+    [sito + 3, {testa: 0, manoS: [380, 1500], manoD: [700, 1500]}],
+    [sito + 13, {manoS: [380, 1246], manoD: [700, 1246]}, molla],
+  ]);
+  const gratta: Posa = f < sito - 4 ? {...p, manoD: [p.manoD[0] + oscilla(f, 9, 7), p.manoD[1]], testa: 7 + oscilla(f, 3, 26)} : p;
   return (
     <AbsoluteFill style={{background: C.cielo, fontFamily: FONT, color: C.nero}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
         <rect y={1830} width={W} height={90} fill={C.salvia} /><path d={`M0 1830H${W}`} stroke={C.nero} strokeWidth={9} />
         <Ombra x={540} y={1842} r={130} />
-        <Stickman p={p} k={1.15} faccia="felice" />
+        <Stickman p={gratta} k={1.15} faccia={f < sito ? 'triste' : 'felice'} sguardo={[0, -0.6]} gomiti={[1, f < sito + 3 ? 1 : -1]} />
       </svg>
       <div style={{position: 'absolute', left: 160, top: 540 + su, width: 760, height: 700, boxSizing: 'border-box', borderRadius: 40, border: `9px solid ${C.nero}`, background: C.bianco, overflow: 'hidden'}}>
         <div style={{height: 108, background: C.salviaChiara, borderBottom: `7px solid ${C.nero}`, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 32px'}}>
@@ -225,6 +232,7 @@ export const aOcchio: DefVideo = {
     {
       C: Modulo,
       suoni: (q) => [
+        {da: q(/^domande/i, 0.4), nome: 'boing', volume: 0.16},
         {da: q(/^metri/i, 0.6), nome: 'pop', volume: 0.35},
         {da: q(/^foto/i, 0.7), nome: 'pop', volume: 0.35},
         {da: q(/^zona/i, 0.8), nome: 'pop', volume: 0.35},
