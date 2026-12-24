@@ -181,7 +181,8 @@ const Modulo: React.FC = () => {
   ];
   // "Eh, lo so": prima è lì che si gratta il casco, poi tira su il sito.
   const sito = quando(/^domande/i, 0.4);
-  const su = va(f, sito, sito + 13, 1420, 0, molla);
+  const su = va(f, sito, sito + 12, 1420, 0, esce);
+  const pronto = 1 - va(su, 0, 14, 0, 1); // le scritte solo a scheda ferma
   const p = posa(f, {...inPiedi(540, 1830, 1.15), manoD: [640, 1330], testa: 7}, [
     [sito - 4, {}],
     [sito + 3, {testa: 0, manoS: [380, 1500], manoD: [700, 1500]}],
@@ -196,6 +197,7 @@ const Modulo: React.FC = () => {
         <Stickman p={gratta} k={1.15} faccia={f < sito ? 'triste' : 'felice'} sguardo={[0, -0.6]} gomiti={[1, f < sito + 3 ? 1 : -1]} />
       </svg>
       <div style={{position: 'absolute', left: 160, top: 540 + su, width: 760, height: 700, boxSizing: 'border-box', borderRadius: 40, border: `9px solid ${C.nero}`, background: C.bianco, overflow: 'hidden'}}>
+        {su < 14 && <div style={{opacity: pronto}}>
         <div style={{height: 108, background: C.salviaChiara, borderBottom: `7px solid ${C.nero}`, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 32px'}}>
           <span style={{fontSize: 46, fontWeight: 850, letterSpacing: '-0.02em'}}>Il tuo bagno</span><span style={{fontSize: 30, fontWeight: 600}}>Sito di esempio</span>
         </div>
@@ -216,6 +218,7 @@ const Modulo: React.FC = () => {
             </div>
           );
         })}
+        </div>}
       </div>
     </AbsoluteFill>
   );
