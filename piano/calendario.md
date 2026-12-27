@@ -10,10 +10,10 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 23/12 | 08-mignolo | imprese edili | dolore spiegato, poi la svolta | pubblicato |
 | 23/12 | 17-non-chiamato | chi ha un'impresa | domanda, racconto calmo | pubblicato |
 | 24/12 | 20-quattro | chi ha un'impresa | giallo: chi ha rubato il cliente? | pubblicato (alle 10:51: oggi nessun altro Reel) |
-| 25/12 | 03-natale | chi lavora in cantiere | affetto, da mandare a chi non stacca mai | pronto |
-| 26/12 | 23-traduttore | chi ha un'impresa | comico: cosa dice il cliente e cosa vuol dire | pronto |
+| 24/12 | 24-funerale | chi lavora col passaparola | funerale comico: la morta bussa | pubblicato |
+| 25/12 | 03-natale | chi lavora in cantiere | affetto, da mandare a chi non stacca mai | non uscito, scaduto |
 | 27/12 | 21-a-o-b | chi ha un'impresa | due siti a confronto, finale a sorpresa | pronto |
-| 28/12 | 24-funerale | chi lavora col passaparola | funerale comico: la morta bussa | pronto |
+| 28/12 | 23-traduttore | chi ha un'impresa | comico: cosa dice il cliente e cosa vuol dire | pronto |
 | 29/12 | 22-tre-secondi | chi ha già un sito | gioco a tempo, poi la spiegazione | pronto |
 | 30/12 | 19-navigatore | chi ha un'impresa | il navigatore annuncia il cliente perso | pronto |
 | 31/12 | 04-vernice | imbianchini, edili | sfida a chi guarda, con premio finale | pronto |
@@ -29,7 +29,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 10/01 | 09-dieci-secondi | tutti | gioco interattivo | da fare |
 | 11/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
 
-`02-camino` esce come **storia** il 24/12, non come Reel. **Un solo Reel al giorno**: il secondo pubblicato a due ore dal primo si è fermato a 36.
+`02-camino` esce come **storia** il 24/12, non come Reel. **Un solo Reel al giorno**, per non bruciare i video pronti. (La vecchia prova, il secondo del giorno fermo a 36, è caduta: 17-non-chiamato è poi salito a 123.)
 
 ---
 
@@ -409,7 +409,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Storia** Ripubblica il Reel con il box domande: "Che lavoro fai, in tre parole?"
 **Dopo la pubblicazione** Chi scrive la sua frase è un contatto: rispondi con una versione più chiara (mestiere e città) e proponi la bozza.
 
-## 23-traduttore · 26/12
+## 23-traduttore · 28/12
 
 **Descrizione**
 > Qual è la frase peggiore che ti ha detto un cliente? Scrivila qui sotto, la traduco io.
@@ -426,7 +426,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Storia** Ripubblica il Reel con il box domande: "Scrivimi una frase da cliente, te la traduco"
 **Dopo la pubblicazione** Le foto sono realistiche e fatte con l'AI: accendi l'etichetta AI. Rispondi a ogni frase con una traduzione: ogni risposta è un commento in più e un contatto aperto.
 
-## 24-funerale · 28/12
+## 24-funerale · 24/12
 
 **Descrizione**
 > È morto il passaparola. Così dicono.
@@ -460,3 +460,21 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 | due Reel precedenti, telefono e stile elegante | 13/12 | 25 e 20 | | | |
 
 Le visualizzazioni arrivano tutte nella prima ora, poi la curva è piatta. Instagram segna i salti di martello e mignolo in verde, "inferiore".
+
+### 27/12, ore 13:30, dagli screenshot dell'utente
+
+Trenta giorni: 666 visualizzazioni, 0 follower. Il 25 e il 26 non è uscito niente.
+
+| Reel | Visualizzazioni | Persone | Tempo medio | Durata | Quota vista | Mi piace |
+|---|---|---|---|---|---|---|
+| 01-martello | 129 | | 5 s (24/12) | 20,4 s | 25% | 0 |
+| 06-trova | 112 | 105 | 8 s | 35,6 s | 22% | 0 |
+| 08-mignolo | 115 | 110 | 6 s | 21,5 s | 28% | 0 |
+| 17-non-chiamato | 123 | 113 | 8 s | 26,0 s | 31% | 0 |
+| 20-quattro | 123 | 116 | 9 s | 36,1 s | 25% | 2 |
+| 24-funerale | 20 | 18 | 6 s | 40,3 s | 15% | 0 |
+
+- Si guardano 5-9 secondi qualunque sia la durata, da 20 a 40. L'invito a commentare arriva dopo il ventesimo: quasi nessuno lo sente.
+- **Regola nuova: 12-15 secondi al massimo, offerta entro il settimo, un'idea sola.**
+- Cinque stili diversi, stesso tetto (112-129). Lo stile da solo non ha spostato le visualizzazioni.
+- 24-funerale si è fermato a 20: è il più lungo ed è uscito la sera della Vigilia. Con un caso solo la causa non si può dire.
