@@ -29,6 +29,6 @@ export const creaTempi = (voce: DatiVoce, pausa = 6, coda = 45, prologo = 0) => 
 };
 export type Tempi = ReturnType<typeof creaTempi>;
 
-export const ContestoScena = createContext<{quando: Quando; durata: number}>({quando: () => 0, durata: 1});
+export const ContestoScena = createContext<{quando: Quando; durata: number; copertina?: boolean}>({quando: () => 0, durata: 1});
 /** Dentro una scena: `const {quando, durata} = useScena()`. */
 export const useScena = () => useContext(ContestoScena);

@@ -1,5 +1,7 @@
 # Procedura del video quotidiano
 
+> **Dal 28/12 lo stile è uno solo, scelto dall'utente il 27/12: il cartone 2D col muratore baffuto.** Copioni e istruzioni in `ganci.md`, pezzi in `src/formati/Cartone.tsx`, modello `src/video/25-mattone`. Durata 12-15 secondi, sito entro il secondo 8. Bocciato: il realistico. Dove i punti qui sotto parlano d'altro stile o di durate più lunghe, vale questa riga.
+
 1. `./scripts/prepara.sh`. Prendi dal calendario il video **di oggi** (ora di Roma). Se è già `pronto`, salta alla consegna. Deve essere consegnato prima delle 14:00, l'ora di pubblicazione.
 2. Crea `src/video/<id>/copione.txt`: una riga per scena. Il copione del calendario è la traccia: riscrivilo **come lo direbbe un amico al telefono**, non come un annuncio.
    - Massimo 200 caratteri in tutto, 13-20 secondi di video. Una sola idea per frase: chi guarda deve avere il tempo di capirla e di ridere.

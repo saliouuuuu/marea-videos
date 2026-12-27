@@ -13,21 +13,24 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 24/12 | 24-funerale | chi lavora col passaparola | funerale comico: la morta bussa | pubblicato |
 | 25/12 | 03-natale | chi lavora in cantiere | affetto, da mandare a chi non stacca mai | non uscito, scaduto |
 | 27/12 | 21-a-o-b | chi ha un'impresa | due siti a confronto, finale a sorpresa | pronto |
-| 28/12 | 23-traduttore | chi ha un'impresa | comico: cosa dice il cliente e cosa vuol dire | pronto |
-| 29/12 | 22-tre-secondi | chi ha già un sito | gioco a tempo, poi la spiegazione | pronto |
-| 30/12 | 19-navigatore | chi ha un'impresa | il navigatore annuncia il cliente perso | pronto |
+| 28/12 | 25-mattone | imprese edili | cartone: il dolore vero è il cantiere col cartello di un altro | pronto |
+| 29/12 | 23-traduttore | chi ha un'impresa | comico: cosa dice il cliente e cosa vuol dire | pronto |
+| 30/12 | 22-tre-secondi | chi ha già un sito | gioco a tempo, poi la spiegazione | pronto |
 | 31/12 | 04-vernice | imbianchini, edili | sfida a chi guarda, con premio finale | pronto |
-| 01/01 | 10-proposito | artigiani | finale ribaltato | da fare |
-| 02/01 | 05-a-occhio | imprese edili | chat senza voce, poi la soluzione | pronto |
-| 03/01 | 18-non-esisto | chi ha un'impresa | il sito parla in prima persona | pronto |
-| 04/01 | 07-cugino | tutti | il video stesso è fatto male | pronto |
-| 05/01 | 12-goccia | tetti e ristrutturazioni | storia in prima persona | da fare |
-| 06/01 | 15-cavallo | maneggi | comico assurdo | da fare |
-| 07/01 | 13-cantina | cantine | paradosso | da fare |
-| 08/01 | 14-non-farlo | tutti | contro sé stessi | da fare |
-| 09/01 | 16-secchio | imprese edili | metafora visiva | da fare |
-| 10/01 | 09-dieci-secondi | tutti | gioco interattivo | da fare |
-| 11/01 | 11-cane | pensioni per animali | comico, tenerezza | da fare |
+| 01/01 | 26-rastrello | chi rimanda il sito | cartone, buoni propositi | da fare |
+| 02/01 | 19-navigatore | chi ha un'impresa | il navigatore annuncia il cliente perso | pronto |
+| 03/01 | 05-a-occhio | imprese edili | chat senza voce, poi la soluzione | pronto |
+| 04/01 | 27-foglio | chi fa preventivi a vuoto | cartone, il cliente sparito | da fare |
+| 05/01 | 18-non-esisto | chi ha un'impresa | il sito parla in prima persona | pronto |
+| 06/01 | 07-cugino | tutti | il video stesso è fatto male | pronto |
+| 07/01 | 28-trapano | imprese edili | cartone, sveglia alle sette | da fare |
+| 08/01 | 29-caffe | artigiani | cartone, il furgone di un altro | da fare |
+| 09/01 | 30-cerotto | chi rimanda | cartone, strappo lento | da fare |
+| 10/01 | 31-schiena | chi lavora da solo | cartone, se ti fermi si ferma tutto | da fare |
+| 11/01 | 32-scossa | elettricisti | cartone, ho già trovato | da fare |
+| 12/01 | 33-secchio | imbianchini | cartone, le foto che non vede nessuno | da fare |
+
+Dal 28/12 la serie nuova è il **cartone col baffuto**: copioni in `ganci.md`, costruzione in `src/formati/Cartone.tsx`. Le schede `riserva` non sono in programma.
 
 `02-camino` esce come **storia** il 24/12, non come Reel. **Un solo Reel al giorno**, per non bruciare i video pronti. (La vecchia prova, il secondo del giorno fermo a 36, è caduta: 17-non-chiamato è poi salito a 123.)
 
@@ -89,7 +92,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Chi è arrivato alla fine scriva "asciutta".
 **Storia** Barra con l'emoji: "Quanto sei paziente?"
 
-## 05-a-occhio · 02/01
+## 05-a-occhio · 03/01
 
 **Descrizione**
 > "Così, a occhio." Tre parole che ogni impresa edile conosce.
@@ -117,7 +120,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Chi l'ha trovato? Scrivi il colore del casco.
 **Storia** Sondaggio: "Trovato in 5 secondi?" Sì / Neanche per sogno
 
-## 07-cugino · 04/01
+## 07-cugino · 06/01
 
 **Descrizione**
 > Muratore a testa in giù, logo da mettere, una papera. Però era gratis.
@@ -145,7 +148,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 **Commento da fissare** Fa più male il mignolo sullo spigolo o la martellata sul dito?
 **Storia** Sondaggio: "Cosa fa più male?" Mignolo sullo spigolo / Cliente perso
 
-## 09-dieci-secondi · 10/01
+## 09-dieci-secondi · riserva
 
 **Copione**
 ```
@@ -166,7 +169,7 @@ Trovata? Buon anno. Non trovata? Buon anno, e commenta: BOZZA!
 **Commento da fissare** Trovata o non trovata? Siate onesti.
 **Storia** Sondaggio: "Ti sei trovato?" → Sì / Buon anno lo stesso
 
-## 10-proposito · 01/01
+## 10-proposito · riserva
 
 **Copione**
 ```
@@ -187,7 +190,7 @@ Il lavoro vero resta. Il resto lo fa il sito. Commenta: BOZZA!
 **Commento da fissare** Qual è la domanda a cui rispondi più spesso?
 **Storia** Domanda aperta: "Cosa vuoi fare di meno quest'anno?"
 
-## 11-cane · 11/01
+## 11-cane · riserva
 
 **Copione**
 ```
@@ -208,7 +211,7 @@ Fagli vedere dove dorme. Commenta: BOZZA!
 **Commento da fissare** Il vostro cane quante stelle pretende?
 **Storia** Foto di un cane (tuo o di un amico) con sondaggio: "Tre stelle o cinque?"
 
-## 12-goccia · 05/01
+## 12-goccia · riserva
 
 **Copione**
 ```
@@ -229,7 +232,7 @@ Domani mattina chiamo lui. Potevi essere tu. Commenta: BOZZA!
 **Commento da fissare** La chiamata più tardi che avete ricevuto: a che ora?
 **Storia** Sondaggio: "Alle 23 rispondi?" → Sempre / Dipende da quanto piove
 
-## 13-cantina · 07/01
+## 13-cantina · riserva
 
 **Copione**
 ```
@@ -250,7 +253,7 @@ Fagli trovare il cancello. Commenta: BOZZA!
 **Commento da fissare** La cantina che nessuno conosce e meriterebbe: quale?
 **Storia** Domanda aperta: "Consigliami una cantina piccola"
 
-## 14-non-farlo · 08/01
+## 14-non-farlo · riserva
 
 **Copione**
 ```
@@ -271,7 +274,7 @@ Prima guarda la bozza. Poi decidi. Commenta: BOZZA!
 **Commento da fissare** Cosa ti ha frenato finora dal fare un sito?
 **Storia** Domanda aperta: "Hai mai pagato qualcosa senza vederlo prima?"
 
-## 15-cavallo · 06/01
+## 15-cavallo · riserva
 
 **Copione**
 ```
@@ -299,7 +302,7 @@ Mettili su un sito, e lascia il cavallo al suo lavoro. Commenta: BOZZA!
 Noleggio attrezzature ("Hai appena noleggiato un escavatore al buio"), location per eventi (gli sposi arrivano nel posto sbagliato), fattoria didattica (la mucca fa la guida), quiz "quale dei due muri è storto?", "Costruisco un sito come una casa" in 20 secondi.
 Clienti veri e lavori reali solo con il loro permesso.
 
-## 16-secchio · 09/01
+## 16-secchio · riserva
 
 **Copione**
 ```
@@ -333,7 +336,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Cerca il nome della tua impresa su Google. Cosa trovi? Scrivilo qui.
 **Storia** Sondaggio: "Se cerco la tua impresa, trovo un sito?" Sì / No
 
-## 18-non-esisto · 03/01
+## 18-non-esisto · 05/01
 
 **Descrizione**
 > Commenta BOZZA e lo faccio nascere. La prima bozza è gratis.
@@ -347,7 +350,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Storia** Ripubblica il Reel con la scritta "Lui non esiste ancora" e il sondaggio: "Lo facciamo nascere?" Sì / Certo
 **Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Sta nascendo, ti scrivo in privato" e manda subito il messaggio.
 
-## 19-navigatore · 30/12
+## 19-navigatore · 02/01
 
 **Descrizione**
 > Commenta BOZZA e ricalcoliamo il percorso. La prima bozza è gratis.
@@ -393,7 +396,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Storia** Ripubblica il Reel con il sondaggio: "Tu quale chiami?" → A / B
 **Dopo la pubblicazione** A ogni BOZZA: rispondi sotto con "Ti scrivo adesso" e in privato chiedi nome dell'impresa, mestiere e zona.
 
-## 22-tre-secondi · 29/12
+## 22-tre-secondi · 30/12
 
 **Descrizione**
 > Commenta BOZZA e ti mostro come sarebbe il sito della tua impresa. Gratis.
@@ -409,7 +412,7 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Storia** Ripubblica il Reel con il box domande: "Che lavoro fai, in tre parole?"
 **Dopo la pubblicazione** Chi scrive la sua frase è un contatto: rispondi con una versione più chiara (mestiere e città) e proponi la bozza.
 
-## 23-traduttore · 28/12
+## 23-traduttore · 29/12
 
 **Descrizione**
 > Qual è la frase peggiore che ti ha detto un cliente? Scrivila qui sotto, la traduco io.
@@ -443,6 +446,22 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Il tuo ultimo cliente da dove è arrivato? Passaparola o online?
 **Storia** Ripubblica il Reel con il sondaggio: "Il tuo ultimo cliente?" Passaparola / Online
 **Dopo la pubblicazione** Accendi l'etichetta AI: persone e riprese sembrano vere. Usalo anche nei DM: quando un'impresa risponde "io lavoro col passaparola", mandale questo video.
+
+## 25-mattone · 28/12
+
+**Descrizione**
+> Il mattone passa. Il cantiere sotto casa col cartello di un altro, no.
+>
+> Quando qualcuno cerca un'impresa nella tua zona, deve trovare i tuoi lavori, non solo il tuo numero sul furgone.
+>
+> Commenta BOZZA: ti mostro come sarebbe il tuo sito. Gratis.
+>
+> Mandalo a chi va in cantiere in ciabatte.
+
+**Hashtag** #impresaedile #muratore #cantiere #sitiweb
+**Commento da fissare** Ti è mai successo di vedere un altro lavorare sotto casa tua? Racconta.
+**Storia** Ripubblica il Reel con il sondaggio: "Cosa fa più male?" Il mattone / Il cartello di un altro
+**Dopo la pubblicazione** Accendi l'etichetta AI: la voce è generata. Primo episodio del cartone: confrontare tempo medio e commenti con i sei Reel di prima.
 
 ## Risultati
 

@@ -30,3 +30,22 @@ a = t(4.4); r = rng.normal(size=a.size); salva("pioggia", (r-np.convolve(r,np.on
 a = t(3.2); salva("rintocco", sum(v*np.sin(2*np.pi*196*r*a+i)*np.exp(-a*d) for i, (r, v, d) in enumerate(((.5,.7,.9),(1,1,1.1),(1.19,.55,1.6),(1.5,.4,2.1),(2,.6,2.4),(2.52,.25,3.4),(3.01,.2,4.5),(4.1,.12,7))))*np.minimum(a/.004,1)*np.minimum((3.2-a)/.6,1))
 a = t(.22); salva("toc", (np.sin(2*np.pi*(185*a+3*(1-np.exp(-a*60))))*np.exp(-a*34)+.55*np.sin(2*np.pi*430*a)*np.exp(-a*55)+.35*rng.normal(size=a.size)*np.exp(-a*260))*np.minimum(a/.001,1))
 a = t(.9); r = rng.normal(size=a.size); salva("tonfo", np.sin(2*np.pi*(52*a+9*(1-np.exp(-a*22))))*np.exp(-a*6.5)+.5*np.sin(2*np.pi*118*a)*np.exp(-a*16)+.5*np.convolve(r,np.ones(24)/24,"same")*3*np.exp(-a*20))
+# Suoni da cartone animato.
+a = t(1.7); f0 = 1750*np.exp(-a*.95)+45*np.sin(2*np.pi*7*a)
+salva("caduta", np.sin(2*np.pi*np.cumsum(f0)/SR)*np.minimum(a/.5,1)*np.minimum((1.7-a)/.03,1))
+def note(d, seq, voce):
+    x = np.zeros(int(SR*d))
+    for s, l, f, v in seq:
+        b = t(l); i = int(s*SR); y = voce(b, f, l)*v; n = min(y.size, x.size-i); x[i:i+n] += y[:n]
+    return x
+nota = lambda n: 440*2**((n-69)/12)
+fischio = lambda b, f, l: np.sin(2*np.pi*np.cumsum(f*(1-.05*np.exp(-b*40))+f*.011*np.sin(2*np.pi*6*b))/SR)*np.minimum(b/.03,1)*np.minimum((l-b)/.05,1)
+salva("fischietta", note(1.5, [(s, l, nota(n), 1) for s, l, n in ((0,.17,79),(.19,.17,76),(.38,.17,79),(.57,.34,84),(.95,.17,83),(1.14,.32,79))], fischio))
+trombone = lambda b, f, l: np.tanh(1.6*sum(np.sin(2*np.pi*k*np.cumsum(f*(1+.012*np.sin(2*np.pi*5.5*b)*(b > .15)))/SR)/k*np.exp(-k*(.16+.2*np.abs(np.sin(2*np.pi*3*b)))) for k in range(1, 9)))*np.minimum(b/.04,1)*np.minimum((l-b)/.08,1)
+salva("trombone", note(1.55, [(0,.27,nota(58),1),(.29,.27,nota(57),1),(.58,.27,nota(56),1),(.87,.68,nota(55),1)], trombone))
+pizzico = lambda b, f, l: (np.sin(2*np.pi*f*b)+.5*np.sin(4*np.pi*f*b)*np.exp(-b*9)+.22*np.sin(6*np.pi*f*b)*np.exp(-b*16))*np.exp(-b*(5+f/160))*np.minimum(b/.003,1)
+Q = .24; bassi = (48,43,45,40,41,48,43,43); accordi = ((64,67),(62,67),(64,69),(64,67),(65,69),(64,67),(62,67),(65,71))
+mel = (76,0,79,76,84,0,83,81, 79,0,76,79,81,79,77,74, 77,0,81,77,79,0,76,72, 74,76,77,79,83,0,84,0)
+seq = [(i*4*Q, .6, nota(n), .9) for i, n in enumerate(bassi)]+[(i*4*Q+2*Q, .6, nota(n-5 if n > 43 else n+7), .7) for i, n in enumerate(bassi)]
+seq += [(i*4*Q+k*Q, .3, nota(n), .3) for i, c in enumerate(accordi) for k in (1, 3) for n in c]+[(i*Q, .45, nota(n), .5) for i, n in enumerate(mel) if n]
+salva("marcetta", note(len(mel)*Q+.4, seq, pizzico))

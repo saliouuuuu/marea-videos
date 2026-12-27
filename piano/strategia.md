@@ -22,7 +22,9 @@ Cosa cambia, una cosa alla volta:
 2. **Un solo Reel al giorno.**
 3. **Etichetta AI** su ogni Reel: Meta la chiede per l'audio realistico generato, e senza un Reel può perdere i consigliati.
 4. **Le persone giuste:** Reel in Collab con un'impresa vera, con il suo permesso, e i video mandati nei DM alle imprese. Da approvare.
-5. Lo stile non si cambia fino al 30/12. Se anche allora nessuno commenta né condivide, si prova un video girato dal vivo con una persona vera.
+5. **27/12, l'utente sceglie il cartone 2D col baffuto come stile fisso** (tra cartone, 3D a blocchi, mappa e pixel; bocciato il realistico). Il format e i copioni sono in `ganci.md`.
+6. **Video da 12-15 secondi.** Sui sei Reel usciti si guardano 5-9 secondi qualunque sia la durata: l'offerta deve arrivare entro il secondo 8.
+7. Si giudica dopo 5 episodi del cartone, confrontando tempo medio, commenti e condivisioni. Se restano a zero, il problema non è lo stile: si passa a un video con una persona vera e alla Collab.
 
 ## Diagnosi, in ordine di importanza
 

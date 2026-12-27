@@ -3,10 +3,11 @@ import {AbsoluteFill, Audio, Freeze, Sequence, staticFile} from 'remotion';
 import {Marea} from './componenti/Marea';
 import {Misura} from './componenti/Misura';
 import {Sottotitoli} from './componenti/Sottotitoli';
+import {TitoloCartone} from './formati/Cartone';
 import {ContestoScena, DatiVoce, Quando, creaTempi} from './tempi';
 import {SICURA} from './tema';
 
-export type Suono = {da: number; nome: 'colpo' | 'boing' | 'onda' | 'pop' | 'tasto' | 'giu' | 'squillo' | 'ding' | 'goccia' | 'pioggia' | 'rintocco' | 'toc' | 'tonfo'; volume: number};
+export type Suono = {da: number; nome: 'colpo' | 'boing' | 'onda' | 'pop' | 'tasto' | 'giu' | 'squillo' | 'ding' | 'goccia' | 'pioggia' | 'rintocco' | 'toc' | 'tonfo' | 'caduta' | 'fischietta' | 'trombone' | 'marcetta'; volume: number};
 export type DefScena = {
   C: React.FC;
   /** Effetti sonori, con i fotogrammi contati dall'inizio della scena. */
@@ -24,6 +25,8 @@ export type DefVideo = {
   prologo?: number;
   /** Copertina Instagram: titolo (se manca, resta il testo della scena) e fotogramma di sfondo. */
   titolo?: string;
+  /** Titolo della copertina a righe, bianco col bordo nero e ultima riga gialla: per il format cartone. */
+  titoloCartone?: string[];
   fotoCopertina?: number;
   /** false se la prima scena ha già il suo gancio scritto sul fotogramma zero. */
   copertina?: boolean;
@@ -41,7 +44,7 @@ export type VideoProps = {def: DefVideo; margini: boolean; misura?: boolean; cop
 export const Video: React.FC<VideoProps> = ({def, margini, misura, copertina}) => {
   const tempi = useMemo(() => creaTempi(def.voce, def.attesa, def.coda, def.prologo), [def]);
   if (tempi.scene.length !== def.scene.length) throw new Error(`${def.id}: ${tempi.scene.length} righe nel copione, ${def.scene.length} scene`);
-  const contesti = useMemo(() => tempi.scene.map(({da, a}, i) => ({quando: tempi.quandoIn(i), durata: a - da})), [tempi]);
+  const contesti = useMemo(() => tempi.scene.map(({da, a}, i) => ({quando: tempi.quandoIn(i), durata: a - da, copertina})), [tempi, copertina]);
   const suoni = def.scene.flatMap((s, i) => [
     ...(i && !def.netto ? [{da: tempi.scene[i].da - ANTICIPO, nome: 'onda', volume: 0.3}] : []),
     ...(s.suoni?.(contesti[i].quando, contesti[i].durata) ?? []).map((q) => ({...q, da: q.da + tempi.scene[i].da})),
@@ -68,6 +71,7 @@ export const Video: React.FC<VideoProps> = ({def, margini, misura, copertina}) =
         );
       })}
       <Sottotitoli tempi={tempi} finoA={finoA} copertina={def.copertina ?? true} titolo={copertina ? def.titolo : undefined} buio={def.buio} />
+      {copertina && def.titoloCartone && <TitoloCartone righe={def.titoloCartone} />}
       {misura && <Misura />}
       {margini && <div style={{position: 'absolute', left: SICURA.x, top: SICURA.y, width: SICURA.w, height: SICURA.h, outline: '6px dashed magenta'}} />}
       <Sequence from={tempi.attesa} name="Voce" layout="none"><Audio src={staticFile(def.voce.audio)} /></Sequence>
