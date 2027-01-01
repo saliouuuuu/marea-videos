@@ -17,7 +17,7 @@ Ogni copione ha **una riga per scena**; la prima riga è il gancio e si legge gi
 | 29/12 | 23-traduttore | chi ha un'impresa | comico: cosa dice il cliente e cosa vuol dire | pronto |
 | 30/12 | 22-tre-secondi | chi ha già un sito | gioco a tempo, poi la spiegazione | pronto |
 | 31/12 | 04-vernice | imbianchini, edili | sfida a chi guarda, con premio finale | pronto |
-| 01/01 | 26-rastrello | chi rimanda il sito | cartone, buoni propositi | da fare |
+| 01/01 | 26-rastrello | chi rimanda il sito | cartone, buoni propositi | pronto |
 | 02/01 | 19-navigatore | chi ha un'impresa | il navigatore annuncia il cliente perso | pronto |
 | 03/01 | 05-a-occhio | imprese edili | chat senza voce, poi la soluzione | pronto |
 | 04/01 | 27-foglio | chi fa preventivi a vuoto | cartone, il cliente sparito | da fare |
@@ -462,6 +462,22 @@ Il secchio non ripara il buco. Un sito sì. Commenta: BOZZA!
 **Commento da fissare** Ti è mai successo di vedere un altro lavorare sotto casa tua? Racconta.
 **Storia** Ripubblica il Reel con il sondaggio: "Cosa fa più male?" Il mattone / Il cartello di un altro
 **Dopo la pubblicazione** Accendi l'etichetta AI: la voce è generata. Primo episodio del cartone: confrontare tempo medio e commenti con i sei Reel di prima.
+
+## 26-rastrello · 01/01
+
+**Descrizione**
+> Ogni anno lo stesso rastrello: "il sito lo faccio a gennaio".
+>
+> È gennaio.
+>
+> Commenta BOZZA: ti mostro come sarebbe il tuo sito. Gratis, e prima che arrivi febbraio.
+>
+> Mandalo a chi rimanda da una vita.
+
+**Hashtag** #impresaedile #artigiani #buonipropositi #sitiweb
+**Commento da fissare** Cosa rimandi ogni anno a gennaio? Scrivilo qui, così stavolta ci sono i testimoni.
+**Storia** Ripubblica il Reel con il sondaggio: "Il sito quest'anno lo fai?" Sì, giuro / A gennaio prossimo
+**Dopo la pubblicazione** Accendi l'etichetta AI: la voce è generata. Secondo episodio del cartone: confrontare tempo medio e commenti con 25-mattone.
 
 ## Risultati
 

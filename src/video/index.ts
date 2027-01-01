@@ -15,6 +15,7 @@ import {treSecondi} from './22-tre-secondi';
 import {traduttore} from './23-traduttore';
 import {funerale} from './24-funerale';
 import {mattone} from './25-mattone';
+import {rastrello} from './26-rastrello';
 
 /** Ogni video nuovo si aggiunge qui. */
-export const VIDEO = [martello, camino, natale, vernice, aOcchio, trova, cugino, mignolo, nonChiamato, nonEsisto, navigatore, quattro, aOB, treSecondi, traduttore, funerale, mattone];
+export const VIDEO = [martello, camino, natale, vernice, aOcchio, trova, cugino, mignolo, nonChiamato, nonEsisto, navigatore, quattro, aOB, treSecondi, traduttore, funerale, mattone, rastrello];

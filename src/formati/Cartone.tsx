@@ -114,7 +114,7 @@ export const Battute: React.FC<{f: number; inizio: number; T: Tempi; battute: Ba
   return (
     <div style={{position: 'absolute', left: 0, right: 0, top: b.y ?? y, textAlign: 'center'}}>
       {b.righe.map(([p, q]) => (
-        <div key={p} style={{...testo, fontSize: b.corpo}}>
+        <div key={p} style={{...testo, fontSize: b.corpo, wordSpacing: '0.1em'}}>
           {T.parole.slice(p, q + 1).map((w, j) => {
             const n = p + j, t = b.da === undefined ? quando(n) - 1 : -9;
             return <React.Fragment key={n}><span style={{display: 'inline-block', color: b.gialle?.includes(n) ? '#FFD52E' : C.bianco, WebkitTextStroke: `${b.corpo * 0.21}px ${C.nero}`, paintOrder: 'stroke fill', opacity: f >= t ? 1 : 0, transform: `scale(${va(f, t, t + 5, 0.6, 1, molla)})`}}>{w.t.replace(/[,.:]$/, '').replace(/'/g, '’')}</span>{n < q ? ' ' : ''}</React.Fragment>;
