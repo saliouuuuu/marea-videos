@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {Ombra, Raggi, Stickman, inPiedi, oscilla, posa, salta} from '../componenti/Stickman';
-import {quando} from '../tempi';
+import {useScena} from '../tempi';
 import {C, FONT, H, W, esce, molla, va} from '../tema';
 
 const TERRA = 1815;
@@ -21,10 +21,11 @@ const Casa: React.FC<{w: number; h: number}> = ({w, h}) => (
 
 export const Ricerca: React.FC = () => {
   const f = useCurrentFrame();
-  const scrive = quando(1, /cerc/i, 0.15);
-  const google = Math.max(quando(1, /google/i, 0.38), scrive + 14);
-  const manca = Math.max(quando(1, /^non$/i, 0.5), google + 8);
-  const sceglie = Math.max(quando(1, /scegl|chiam/i, 0.75), manca + 12);
+  const {quando} = useScena();
+  const scrive = quando(/cerc/i, 0.15);
+  const google = Math.max(quando(/google/i, 0.38), scrive + 14);
+  const manca = Math.max(quando(/^non$/i, 0.5), google + 8);
+  const sceglie = Math.max(quando(/scegl|chiam/i, 0.75), manca + 12);
   const tocco = sceglie + 8;
 
   const lettere = Math.round(va(f, scrive - 12, google, 0, RICERCA.length, (n) => n));

@@ -18,6 +18,7 @@ export type Posa = {
   martello: number; // angolo del manico, 0 = verso l'alto
 };
 export type Faccia = 'sereno' | 'concentrato' | 'dolore' | 'triste' | 'felice' | 'sorpreso';
+export type Cappello = 'casco' | 'babbo' | 'paglia' | 'capelli' | 'nessuno';
 export type Chiave = [number, Partial<Posa>, ((n: number) => number)?];
 
 /** Fonde le pose chiave: ogni chiave eredita dalla precedente ciò che non dice. */
@@ -60,7 +61,7 @@ export const inPiedi = (x: number, terra: number, k: number): Posa => ({
   martello: 0,
 });
 
-const arto = (a: P, b: P, l1: number, l2: number, verso: 1 | -1): P => {
+export const arto = (a: P, b: P, l1: number, l2: number, verso: 1 | -1): P => {
   const dx = b[0] - a[0];
   const dy = b[1] - a[1];
   const d = Math.max(Math.hypot(dx, dy), 1);
@@ -107,12 +108,28 @@ const Viso: React.FC<{faccia: Faccia; sguardo: P; f: number}> = ({faccia, sguard
   );
 };
 
-export const Casco: React.FC = () => (
+export const Casco: React.FC<{colore?: string}> = ({colore = C.arancio}) => (
   <g>
-    <path d="M-68 -12C-68 -62 -38 -84 0 -84S68 -62 68 -12Z" fill={C.arancio} stroke={C.nero} strokeWidth={9} strokeLinejoin="round" />
+    <path d="M-68 -12C-68 -62 -38 -84 0 -84S68 -62 68 -12Z" fill={colore} stroke={C.nero} strokeWidth={9} strokeLinejoin="round" />
     <path d="M-15 -80C-17 -96 17 -96 15 -80L13 -32H-13Z" fill={C.crema} stroke={C.nero} strokeWidth={7} strokeLinejoin="round" />
     <path d="M-80 -12H80" stroke={C.nero} strokeWidth={24} strokeLinecap="round" />
-    <path d="M-79 -13H79" stroke={C.arancio} strokeWidth={9} strokeLinecap="round" />
+    <path d="M-79 -13H79" stroke={colore} strokeWidth={9} strokeLinecap="round" />
+  </g>
+);
+
+export const CappelloBabbo: React.FC<{dondola?: number}> = ({dondola = 0}) => (
+  <g stroke={C.nero} strokeWidth={9} strokeLinejoin="round">
+    <path d={`M-58 -22C-54 -84 -10 -118 44 -104Q84 -92 ${92 + dondola} -40Q66 -70 50 -62Q60 -44 58 -22Z`} fill={C.rosso} />
+    <circle cx={92 + dondola} cy={-30} r={17} fill={C.bianco} />
+    <rect x={-72} y={-36} width={144} height={30} rx={15} fill={C.bianco} />
+  </g>
+);
+
+export const CappelloPaglia: React.FC = () => (
+  <g stroke={C.nero} strokeWidth={9} strokeLinejoin="round">
+    <path d="M-46 -26C-46 -92 46 -92 46 -26Z" fill="#E9C77B" />
+    <path d="M-46 -40H46V-26H-46Z" fill={C.rosso} />
+    <ellipse cx={0} cy={-22} rx={94} ry={14} fill="#E9C77B" />
   </g>
 );
 
@@ -127,7 +144,10 @@ export const Martello: React.FC = () => (
 type Props = {
   p: Posa;
   k?: number; // grandezza
-  tipo?: 'muratore' | 'cliente';
+  tipo?: 'muratore' | 'cliente' | 'babbo';
+  cappello?: Cappello;
+  /** Colore del vestito, se diverso da quello del tipo. */
+  corpo?: string;
   faccia?: Faccia;
   sguardo?: P;
   conMartello?: boolean;
@@ -140,7 +160,7 @@ type Props = {
 };
 
 export const Stickman: React.FC<Props> = ({
-  p, k = 1, tipo = 'muratore', faccia = 'sereno', sguardo = [0, 0], conMartello, casco = {su: 0, gira: 0},
+  p, k = 1, tipo = 'muratore', cappello = tipo === 'muratore' ? 'casco' : tipo === 'babbo' ? 'babbo' : 'capelli', corpo, faccia = 'sereno', sguardo = [0, 0], conMartello, casco = {su: 0, gira: 0},
   pollice = 0, cerotto, pollicesu, gomiti = [1, -1],
 }) => {
   const f = useCurrentFrame();
@@ -162,8 +182,9 @@ export const Stickman: React.FC<Props> = ({
   const ginD = arto(p.anca, p.piedeD, 102 * k, 98 * k, -1);
   const via = (...q: P[]) => 'M' + q.map((r) => r.join(' ')).join('L');
   const muratore = tipo === 'muratore';
+  const babbo = tipo === 'babbo';
   const scarpa = ([x, y]: P, i: number) => (
-    <path key={i} transform={`translate(${x} ${y}) scale(${k})`} d="M-17 -20H13Q40 -14 42 10H-17Z" fill={muratore ? C.legnoScuro : C.crema} stroke={C.nero} strokeWidth={9} strokeLinejoin="round" />
+    <path key={i} transform={`translate(${x} ${y}) scale(${k})`} d="M-17 -20H13Q40 -14 42 10H-17Z" fill={muratore ? C.legnoScuro : babbo ? C.nero : C.crema} stroke={C.nero} strokeWidth={9} strokeLinejoin="round" />
   );
   const mano = ([x, y]: P) => <circle cx={x} cy={y} r={19 * k} fill={C.nero} />;
   return (
@@ -174,7 +195,7 @@ export const Stickman: React.FC<Props> = ({
       <path d={via(p.anca, collo, testa)} {...linea} />
       <path
         d={`M${su(158, -44).join(' ')}L${su(158, 44).join(' ')}L${su(4, 37).join(' ')}L${su(4, -37).join(' ')}Z`}
-        fill={muratore ? C.arancio : '#6E8F96'} stroke={C.nero} strokeWidth={10 * k} strokeLinejoin="round"
+        fill={corpo ?? (muratore ? C.arancio : babbo ? C.rosso : '#6E8F96')} stroke={C.nero} strokeWidth={10 * k} strokeLinejoin="round"
       />
       {muratore && (
         <g stroke={C.crema} strokeWidth={13 * k}>
@@ -185,10 +206,12 @@ export const Stickman: React.FC<Props> = ({
       )}
       <g transform={`translate(${testa.join(' ')}) rotate(${p.busto * 0.5 + p.testa}) scale(${k})`}>
         <circle r={62} fill={C.crema} stroke={C.nero} strokeWidth={12} />
+        {babbo && <path d="M-60 14Q-40 26 -24 22Q0 14 24 22Q40 26 60 14Q66 74 34 88Q18 112 0 116Q-18 112 -34 88Q-66 74 -60 14Z" fill={C.bianco} stroke={C.nero} strokeWidth={9} strokeLinejoin="round" />}
         <Viso faccia={faccia} sguardo={sguardo} f={f} />
-        {muratore ? (
-          <g transform={`translate(0 ${-casco.su}) rotate(${casco.gira})`}><Casco /></g>
-        ) : (
+        {cappello === 'casco' && <g transform={`translate(0 ${-casco.su}) rotate(${casco.gira})`}><Casco colore={corpo} /></g>}
+        {cappello === 'babbo' && <CappelloBabbo dondola={Math.sin(f / 7) * 5} />}
+        {cappello === 'paglia' && <CappelloPaglia />}
+        {cappello === 'capelli' && (
           <path d="M-62 -10C-70 -66 -20 -86 14 -74C48 -78 70 -40 62 -8C50 -34 26 -42 -6 -38C-30 -36 -52 -32 -62 -10Z" fill={C.legnoScuro} stroke={C.nero} strokeWidth={9} strokeLinejoin="round" />
         )}
       </g>

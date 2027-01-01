@@ -4,11 +4,13 @@
   "private": true,
   "scripts": {
     "studio": "remotion studio",
-    "voce": "python3 scripts/sincronizza_voce.py",
+    "ritmo": ".venv/bin/python scripts/ritmo_voce.py",
+    "voce": ".venv/bin/python scripts/sincronizza_voce.py",
+    "voce-gratis": ".venv/bin/python scripts/voce_gratis.py",
     "fotogrammi": "node scripts/fotogrammi.mjs",
-    "render": "remotion render Martello out/marea-martello.mp4",
-    "controllo": "tsc --noEmit",
-    "margini": "node scripts/controlla_margini.mjs"
+    "margini": "node scripts/controlla_margini.mjs",
+    "render": "node scripts/render.mjs",
+    "controllo": "tsc --noEmit"
   },
   "dependencies": {
     "@remotion/bundler": "^4.0.551",
